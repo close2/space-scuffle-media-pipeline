@@ -1,0 +1,1058 @@
+{
+ "welder_drone_walk": {
+  "ref": "welder_drone_idle",
+  "prompt": "The same Welder Drone as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "welder_drone_damaged": {
+  "ref": "welder_drone_idle",
+  "prompt": "The same Welder Drone as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "pulse_bot_walk": {
+  "ref": "pulse_bot_idle",
+  "prompt": "The same Aegis Pulse Bot as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "pulse_bot_damaged": {
+  "ref": "pulse_bot_idle",
+  "prompt": "The same Aegis Pulse Bot as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "rhino_beetle_walk": {
+  "ref": "rhino_beetle_idle",
+  "prompt": "The same Bombardier Rhino-Beetle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "rhino_beetle_damaged": {
+  "ref": "rhino_beetle_idle",
+  "prompt": "The same Bombardier Rhino-Beetle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "psi_grey_walk": {
+  "ref": "psi_grey_idle",
+  "prompt": "The same Psi-Blade Grey as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "psi_grey_damaged": {
+  "ref": "psi_grey_idle",
+  "prompt": "The same Psi-Blade Grey as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "railgun_crawler_walk": {
+  "ref": "railgun_crawler_idle",
+  "prompt": "The same Railgun Crawler as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "railgun_crawler_damaged": {
+  "ref": "railgun_crawler_idle",
+  "prompt": "The same Railgun Crawler as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "flying_saucer_walk": {
+  "ref": "flying_saucer_idle",
+  "prompt": "The same Roswell Flying Saucer as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "flying_saucer_damaged": {
+  "ref": "flying_saucer_idle",
+  "prompt": "The same Roswell Flying Saucer as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "shock_golem_walk": {
+  "ref": "shock_golem_idle",
+  "prompt": "The same Shock Golem as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "shock_golem_damaged": {
+  "ref": "shock_golem_idle",
+  "prompt": "The same Shock Golem as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "jet_jumper_walk": {
+  "ref": "jet_jumper_idle",
+  "prompt": "The same Thruster Hound as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "jet_jumper_damaged": {
+  "ref": "jet_jumper_idle",
+  "prompt": "The same Thruster Hound as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "specter_android_walk": {
+  "ref": "specter_android_idle",
+  "prompt": "The same Null-Wave Android as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "specter_android_damaged": {
+  "ref": "specter_android_idle",
+  "prompt": "The same Null-Wave Android as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "napalm_wheeler_walk": {
+  "ref": "napalm_wheeler_idle",
+  "prompt": "The same Pyre Outrider as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "napalm_wheeler_damaged": {
+  "ref": "napalm_wheeler_idle",
+  "prompt": "The same Pyre Outrider as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "colossus_mech_walk": {
+  "ref": "colossus_mech_idle",
+  "prompt": "The same Titan AA-Walker as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "colossus_mech_damaged": {
+  "ref": "colossus_mech_idle",
+  "prompt": "The same Titan AA-Walker as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "vector_interceptor_walk": {
+  "ref": "vector_interceptor_idle",
+  "prompt": "The same Vector Interceptor as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "vector_interceptor_damaged": {
+  "ref": "vector_interceptor_idle",
+  "prompt": "The same Vector Interceptor as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "repair_shuttle_walk": {
+  "ref": "repair_shuttle_idle",
+  "prompt": "The same Repair Shuttle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "repair_shuttle_damaged": {
+  "ref": "repair_shuttle_idle",
+  "prompt": "The same Repair Shuttle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "sky_bastion_walk": {
+  "ref": "sky_bastion_idle",
+  "prompt": "The same Sky Bastion as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "sky_bastion_damaged": {
+  "ref": "sky_bastion_idle",
+  "prompt": "The same Sky Bastion as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "cloak_gunship_walk": {
+  "ref": "cloak_gunship_idle",
+  "prompt": "The same Cloak Gunship as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "cloak_gunship_damaged": {
+  "ref": "cloak_gunship_idle",
+  "prompt": "The same Cloak Gunship as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "omni_probe_drone_walk": {
+  "ref": "omni_probe_drone_idle",
+  "prompt": "The same Omni-Probe Drone as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "omni_probe_drone_damaged": {
+  "ref": "omni_probe_drone_idle",
+  "prompt": "The same Omni-Probe Drone as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "grav_harvester_walk": {
+  "ref": "grav_harvester_idle",
+  "prompt": "The same Levitation Drone as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "grav_harvester_damaged": {
+  "ref": "grav_harvester_idle",
+  "prompt": "The same Levitation Drone as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "warp_strider_walk": {
+  "ref": "warp_strider_idle",
+  "prompt": "The same Phase Tripod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "warp_strider_damaged": {
+  "ref": "warp_strider_idle",
+  "prompt": "The same Phase Tripod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "prism_weaver_walk": {
+  "ref": "prism_weaver_idle",
+  "prompt": "The same Force-Matrix Grey as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "prism_weaver_damaged": {
+  "ref": "prism_weaver_idle",
+  "prompt": "The same Force-Matrix Grey as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "astral_vagrant_walk": {
+  "ref": "astral_vagrant_idle",
+  "prompt": "The same Astral Projecting Grey as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "astral_vagrant_damaged": {
+  "ref": "astral_vagrant_idle",
+  "prompt": "The same Astral Projecting Grey as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "cerebral_elder_walk": {
+  "ref": "cerebral_elder_idle",
+  "prompt": "The same Mind-Storm Elder as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "cerebral_elder_damaged": {
+  "ref": "cerebral_elder_idle",
+  "prompt": "The same Mind-Storm Elder as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "shadow_visitor_walk": {
+  "ref": "shadow_visitor_idle",
+  "prompt": "The same Cloaked Abductor as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "shadow_visitor_damaged": {
+  "ref": "shadow_visitor_idle",
+  "prompt": "The same Cloaked Abductor as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "void_goliath_walk": {
+  "ref": "void_goliath_idle",
+  "prompt": "The same Hardened Shield Walker as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "void_goliath_damaged": {
+  "ref": "void_goliath_idle",
+  "prompt": "The same Hardened Shield Walker as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tripod_annihilator_walk": {
+  "ref": "tripod_annihilator_idle",
+  "prompt": "The same Thermal Tripod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tripod_annihilator_damaged": {
+  "ref": "tripod_annihilator_idle",
+  "prompt": "The same Thermal Tripod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "stealth_eye_orb_walk": {
+  "ref": "stealth_eye_orb_idle",
+  "prompt": "The same Stealth Eye Orb as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "stealth_eye_orb_damaged": {
+  "ref": "stealth_eye_orb_idle",
+  "prompt": "The same Stealth Eye Orb as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "phase_prism_saucer_walk": {
+  "ref": "phase_prism_saucer_idle",
+  "prompt": "The same Phase Transporter as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "phase_prism_saucer_damaged": {
+  "ref": "phase_prism_saucer_idle",
+  "prompt": "The same Phase Transporter as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "prismatic_saucer_walk": {
+  "ref": "prismatic_saucer_idle",
+  "prompt": "The same Prismatic Saucer as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "prismatic_saucer_damaged": {
+  "ref": "prismatic_saucer_idle",
+  "prompt": "The same Prismatic Saucer as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "mothership_carrier_walk": {
+  "ref": "mothership_carrier_idle",
+  "prompt": "The same Mothership Carrier as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "mothership_carrier_damaged": {
+  "ref": "mothership_carrier_idle",
+  "prompt": "The same Mothership Carrier as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "saucer_interceptor_walk": {
+  "ref": "saucer_interceptor_idle",
+  "prompt": "The same Saucer Interceptor as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body pitched slightly forward, engines tilted back with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "saucer_interceptor_damaged": {
+  "ref": "saucer_interceptor_idle",
+  "prompt": "The same Saucer Interceptor as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "nectar_worker_walk": {
+  "ref": "nectar_worker_idle",
+  "prompt": "The same Forager Ant as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "nectar_worker_damaged": {
+  "ref": "nectar_worker_idle",
+  "prompt": "The same Forager Ant as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "razor_mantis_walk": {
+  "ref": "razor_mantis_idle",
+  "prompt": "The same Razor Mantis as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "razor_mantis_damaged": {
+  "ref": "razor_mantis_idle",
+  "prompt": "The same Razor Mantis as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "volatile_tick_walk": {
+  "ref": "volatile_tick_idle",
+  "prompt": "The same Acid-Burst Beetle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "volatile_tick_damaged": {
+  "ref": "volatile_tick_idle",
+  "prompt": "The same Acid-Burst Beetle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "mortar_stag_walk": {
+  "ref": "mortar_stag_idle",
+  "prompt": "The same Bile-Artillery Beetle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "mortar_stag_damaged": {
+  "ref": "mortar_stag_idle",
+  "prompt": "The same Bile-Artillery Beetle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "thorn_viper_walk": {
+  "ref": "thorn_viper_idle",
+  "prompt": "The same Spine-Spitter Cobra as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "thorn_viper_damaged": {
+  "ref": "thorn_viper_idle",
+  "prompt": "The same Spine-Spitter Cobra as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "burrow_scorpion_walk": {
+  "ref": "burrow_scorpion_idle",
+  "prompt": "The same Subterranean Ambush Scorpion as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "burrow_scorpion_damaged": {
+  "ref": "burrow_scorpion_idle",
+  "prompt": "The same Subterranean Ambush Scorpion as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "sonic_bat_walk": {
+  "ref": "sonic_bat_idle",
+  "prompt": "The same Glaive Wasp as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "sonic_bat_damaged": {
+  "ref": "sonic_bat_idle",
+  "prompt": "The same Glaive Wasp as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "sky_leviathan_walk": {
+  "ref": "sky_leviathan_idle",
+  "prompt": "The same Sky Leviathan as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "sky_leviathan_damaged": {
+  "ref": "sky_leviathan_idle",
+  "prompt": "The same Sky Leviathan as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spore_matriarch_walk": {
+  "ref": "spore_matriarch_idle",
+  "prompt": "The same Spore Matriarch as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spore_matriarch_damaged": {
+  "ref": "spore_matriarch_idle",
+  "prompt": "The same Spore Matriarch as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "stag_behemoth_walk": {
+  "ref": "stag_behemoth_idle",
+  "prompt": "The same Armored Stag Behemoth as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "stag_behemoth_damaged": {
+  "ref": "stag_behemoth_idle",
+  "prompt": "The same Armored Stag Behemoth as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "hive_matron_walk": {
+  "ref": "hive_matron_idle",
+  "prompt": "The same Hive Matron as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "hive_matron_damaged": {
+  "ref": "hive_matron_idle",
+  "prompt": "The same Hive Matron as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "mycelium_shaman_walk": {
+  "ref": "mycelium_shaman_idle",
+  "prompt": "The same Mycelium Shaman as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "mycelium_shaman_damaged": {
+  "ref": "mycelium_shaman_idle",
+  "prompt": "The same Mycelium Shaman as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tongue_chameleon_walk": {
+  "ref": "tongue_chameleon_idle",
+  "prompt": "The same Tongue Chameleon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tongue_chameleon_damaged": {
+  "ref": "tongue_chameleon_idle",
+  "prompt": "The same Tongue Chameleon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "amber_pollen_dome_walk": {
+  "ref": "amber_pollen_dome_idle",
+  "prompt": "The same Amber Spore Balloon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "amber_pollen_dome_damaged": {
+  "ref": "amber_pollen_dome_idle",
+  "prompt": "The same Amber Spore Balloon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "brood_mite_walk": {
+  "ref": "brood_mite_idle",
+  "prompt": "The same Brood Mite as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "brood_mite_damaged": {
+  "ref": "brood_mite_idle",
+  "prompt": "The same Brood Mite as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "ravager_cocoon_damaged": {
+  "ref": "ravager_cocoon_idle",
+  "prompt": "The same Mortar Stag Cocoon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "lurker_egg_damaged": {
+  "ref": "lurker_egg_idle",
+  "prompt": "The same Burrow Scorpion Egg as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "brood_lord_cocoon_damaged": {
+  "ref": "brood_lord_cocoon_idle",
+  "prompt": "The same Spore Matriarch Cocoon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "baneling_cocoon_damaged": {
+  "ref": "baneling_cocoon_idle",
+  "prompt": "The same Acid-Burst Beetle Cocoon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "amber_ferry_dome_walk": {
+  "ref": "amber_ferry_dome_idle",
+  "prompt": "The same Amber Ferry Balloon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "amber_ferry_dome_damaged": {
+  "ref": "amber_ferry_dome_idle",
+  "prompt": "The same Amber Ferry Balloon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "amber_ferry_cocoon_damaged": {
+  "ref": "amber_ferry_cocoon_idle",
+  "prompt": "The same Amber Ferry Balloon Cocoon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "grove_larva_walk": {
+  "ref": "grove_larva_idle",
+  "prompt": "The same Grove Larva as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "grove_larva_damaged": {
+  "ref": "grove_larva_idle",
+  "prompt": "The same Grove Larva as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "grove_larva_egg_damaged": {
+  "ref": "grove_larva_egg_idle",
+  "prompt": "The same Grove Larva Egg as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "foundry_core_dome_construct": {
+  "ref": "foundry_core_dome_idle",
+  "prompt": "The same Foundry Core Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "foundry_core_dome_damaged": {
+  "ref": "foundry_core_dome_idle",
+  "prompt": "The same Foundry Core Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "orbital_relay_dome_construct": {
+  "ref": "orbital_relay_dome_idle",
+  "prompt": "The same Orbital Relay Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "orbital_relay_dome_damaged": {
+  "ref": "orbital_relay_dome_idle",
+  "prompt": "The same Orbital Relay Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "planetary_bulwark_dome_construct": {
+  "ref": "planetary_bulwark_dome_idle",
+  "prompt": "The same Planetary Bulwark Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "planetary_bulwark_dome_damaged": {
+  "ref": "planetary_bulwark_dome_idle",
+  "prompt": "The same Planetary Bulwark Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "capacitor_dome_construct": {
+  "ref": "capacitor_dome_idle",
+  "prompt": "The same Capacitor Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "capacitor_dome_damaged": {
+  "ref": "capacitor_dome_idle",
+  "prompt": "The same Capacitor Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "plasma_siphon_dome_construct": {
+  "ref": "plasma_siphon_dome_idle",
+  "prompt": "The same Plasma Siphon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "plasma_siphon_dome_damaged": {
+  "ref": "plasma_siphon_dome_idle",
+  "prompt": "The same Plasma Siphon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "assembly_bay_dome_construct": {
+  "ref": "assembly_bay_dome_idle",
+  "prompt": "The same Assembly Bay Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "assembly_bay_dome_damaged": {
+  "ref": "assembly_bay_dome_idle",
+  "prompt": "The same Assembly Bay Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "mechanics_lab_dome_construct": {
+  "ref": "mechanics_lab_dome_idle",
+  "prompt": "The same Mechanics Lab Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "mechanics_lab_dome_damaged": {
+  "ref": "mechanics_lab_dome_idle",
+  "prompt": "The same Mechanics Lab Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "fortress_bunker_dome_construct": {
+  "ref": "fortress_bunker_dome_idle",
+  "prompt": "The same Fortress Bunker Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "fortress_bunker_dome_damaged": {
+  "ref": "fortress_bunker_dome_idle",
+  "prompt": "The same Fortress Bunker Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "radar_beacon_dome_construct": {
+  "ref": "radar_beacon_dome_idle",
+  "prompt": "The same Radar Beacon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "radar_beacon_dome_damaged": {
+  "ref": "radar_beacon_dome_idle",
+  "prompt": "The same Radar Beacon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "flak_array_dome_construct": {
+  "ref": "flak_array_dome_idle",
+  "prompt": "The same Flak Array Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "flak_array_dome_damaged": {
+  "ref": "flak_array_dome_idle",
+  "prompt": "The same Flak Array Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "machining_plant_dome_construct": {
+  "ref": "machining_plant_dome_idle",
+  "prompt": "The same Machining Plant Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "machining_plant_dome_damaged": {
+  "ref": "machining_plant_dome_idle",
+  "prompt": "The same Machining Plant Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "covert_ops_nexus_dome_construct": {
+  "ref": "covert_ops_nexus_dome_idle",
+  "prompt": "The same Covert Ops Nexus Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "covert_ops_nexus_dome_damaged": {
+  "ref": "covert_ops_nexus_dome_idle",
+  "prompt": "The same Covert Ops Nexus Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "aerospace_hangar_dome_construct": {
+  "ref": "aerospace_hangar_dome_idle",
+  "prompt": "The same Aerospace Hangar Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "aerospace_hangar_dome_damaged": {
+  "ref": "aerospace_hangar_dome_idle",
+  "prompt": "The same Aerospace Hangar Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "weapons_arsenal_dome_construct": {
+  "ref": "weapons_arsenal_dome_idle",
+  "prompt": "The same Weapons Arsenal Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "weapons_arsenal_dome_damaged": {
+  "ref": "weapons_arsenal_dome_idle",
+  "prompt": "The same Weapons Arsenal Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "fusion_reactor_dome_construct": {
+  "ref": "fusion_reactor_dome_idle",
+  "prompt": "The same Fusion Reactor Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "fusion_reactor_dome_damaged": {
+  "ref": "fusion_reactor_dome_idle",
+  "prompt": "The same Fusion Reactor Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tech_module_pod_construct": {
+  "ref": "tech_module_pod_idle",
+  "prompt": "The same Tech Module Pod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tech_module_pod_damaged": {
+  "ref": "tech_module_pod_idle",
+  "prompt": "The same Tech Module Pod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "duplicator_module_pod_construct": {
+  "ref": "duplicator_module_pod_idle",
+  "prompt": "The same Duplicator Module Pod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: steel scaffolding and yellow construction cranes around it, bare metal frames where plates are still missing, cyan welding sparks at the seams. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "duplicator_module_pod_damaged": {
+  "ref": "duplicator_module_pod_idle",
+  "prompt": "The same Duplicator Module Pod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: dented and scorched armour plates, a cracked seam spitting cyan sparks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "citadel_nexus_dome_construct": {
+  "ref": "citadel_nexus_dome_idle",
+  "prompt": "The same Citadel Nexus Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "citadel_nexus_dome_damaged": {
+  "ref": "citadel_nexus_dome_idle",
+  "prompt": "The same Citadel Nexus Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "psi_pylon_dome_construct": {
+  "ref": "psi_pylon_dome_idle",
+  "prompt": "The same Psi Pylon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "psi_pylon_dome_damaged": {
+  "ref": "psi_pylon_dome_idle",
+  "prompt": "The same Psi Pylon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "rift_siphon_dome_construct": {
+  "ref": "rift_siphon_dome_idle",
+  "prompt": "The same Rift Siphon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "rift_siphon_dome_damaged": {
+  "ref": "rift_siphon_dome_idle",
+  "prompt": "The same Rift Siphon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "warp_gate_dome_construct": {
+  "ref": "warp_gate_dome_idle",
+  "prompt": "The same Warp Gate Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "warp_gate_dome_damaged": {
+  "ref": "warp_gate_dome_idle",
+  "prompt": "The same Warp Gate Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "phase_gate_dome_construct": {
+  "ref": "phase_gate_dome_idle",
+  "prompt": "The same Phase Gate Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "phase_gate_dome_damaged": {
+  "ref": "phase_gate_dome_idle",
+  "prompt": "The same Phase Gate Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "crystalline_forge_dome_construct": {
+  "ref": "crystalline_forge_dome_idle",
+  "prompt": "The same Crystalline Forge Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "crystalline_forge_dome_damaged": {
+  "ref": "crystalline_forge_dome_idle",
+  "prompt": "The same Crystalline Forge Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tesla_sentinel_dome_construct": {
+  "ref": "tesla_sentinel_dome_idle",
+  "prompt": "The same Tesla Sentinel Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tesla_sentinel_dome_damaged": {
+  "ref": "tesla_sentinel_dome_idle",
+  "prompt": "The same Tesla Sentinel Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "harmonic_recharge_dome_construct": {
+  "ref": "harmonic_recharge_dome_idle",
+  "prompt": "The same Harmonic Recharge Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "harmonic_recharge_dome_damaged": {
+  "ref": "harmonic_recharge_dome_idle",
+  "prompt": "The same Harmonic Recharge Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "cybernetics_conduit_dome_construct": {
+  "ref": "cybernetics_conduit_dome_idle",
+  "prompt": "The same Cybernetics Conduit Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "cybernetics_conduit_dome_damaged": {
+  "ref": "cybernetics_conduit_dome_idle",
+  "prompt": "The same Cybernetics Conduit Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "templar_conclave_dome_construct": {
+  "ref": "templar_conclave_dome_idle",
+  "prompt": "The same Templar Conclave Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "templar_conclave_dome_damaged": {
+  "ref": "templar_conclave_dome_idle",
+  "prompt": "The same Templar Conclave Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "stellar_portal_dome_construct": {
+  "ref": "stellar_portal_dome_idle",
+  "prompt": "The same Stellar Portal Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "stellar_portal_dome_damaged": {
+  "ref": "stellar_portal_dome_idle",
+  "prompt": "The same Stellar Portal Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "robotic_foundry_dome_construct": {
+  "ref": "robotic_foundry_dome_idle",
+  "prompt": "The same Robotic Foundry Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "robotic_foundry_dome_damaged": {
+  "ref": "robotic_foundry_dome_idle",
+  "prompt": "The same Robotic Foundry Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "psionic_archives_dome_construct": {
+  "ref": "psionic_archives_dome_idle",
+  "prompt": "The same Psionic Archives Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "psionic_archives_dome_damaged": {
+  "ref": "psionic_archives_dome_idle",
+  "prompt": "The same Psionic Archives Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "void_sanctuary_dome_construct": {
+  "ref": "void_sanctuary_dome_idle",
+  "prompt": "The same Void Sanctuary Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "void_sanctuary_dome_damaged": {
+  "ref": "void_sanctuary_dome_idle",
+  "prompt": "The same Void Sanctuary Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "robotic_assembly_bay_dome_construct": {
+  "ref": "robotic_assembly_bay_dome_idle",
+  "prompt": "The same Robotic Assembly Bay Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "robotic_assembly_bay_dome_damaged": {
+  "ref": "robotic_assembly_bay_dome_idle",
+  "prompt": "The same Robotic Assembly Bay Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "celestial_beacon_dome_construct": {
+  "ref": "celestial_beacon_dome_idle",
+  "prompt": "The same Celestial Beacon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: only partly materialised: its lower half solid chrome, its upper half a glowing violet wireframe outline still forming. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "celestial_beacon_dome_damaged": {
+  "ref": "celestial_beacon_dome_idle",
+  "prompt": "The same Celestial Beacon Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked chrome panels, a fractured violet crystal flickering, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "ancient_tree_dome_construct": {
+  "ref": "ancient_tree_dome_idle",
+  "prompt": "The same Ancient Tree Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "ancient_tree_dome_damaged": {
+  "ref": "ancient_tree_dome_idle",
+  "prompt": "The same Ancient Tree Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "canopy_grove_dome_construct": {
+  "ref": "canopy_grove_dome_idle",
+  "prompt": "The same Canopy Grove Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "canopy_grove_dome_damaged": {
+  "ref": "canopy_grove_dome_idle",
+  "prompt": "The same Canopy Grove Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "primal_world_tree_dome_construct": {
+  "ref": "primal_world_tree_dome_idle",
+  "prompt": "The same Primal World Tree Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "primal_world_tree_dome_damaged": {
+  "ref": "primal_world_tree_dome_idle",
+  "prompt": "The same Primal World Tree Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spore_vent_dome_construct": {
+  "ref": "spore_vent_dome_idle",
+  "prompt": "The same Spore Vent Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spore_vent_dome_damaged": {
+  "ref": "spore_vent_dome_idle",
+  "prompt": "The same Spore Vent Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spawning_hollow_dome_construct": {
+  "ref": "spawning_hollow_dome_idle",
+  "prompt": "The same Spawning Hollow Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spawning_hollow_dome_damaged": {
+  "ref": "spawning_hollow_dome_idle",
+  "prompt": "The same Spawning Hollow Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "metamorphic_chamber_dome_construct": {
+  "ref": "metamorphic_chamber_dome_idle",
+  "prompt": "The same Metamorphic Chamber Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "metamorphic_chamber_dome_damaged": {
+  "ref": "metamorphic_chamber_dome_idle",
+  "prompt": "The same Metamorphic Chamber Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "thorn_lasher_dome_construct": {
+  "ref": "thorn_lasher_dome_idle",
+  "prompt": "The same Thorn Lasher Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "thorn_lasher_dome_damaged": {
+  "ref": "thorn_lasher_dome_idle",
+  "prompt": "The same Thorn Lasher Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spore_spire_dome_construct": {
+  "ref": "spore_spire_dome_idle",
+  "prompt": "The same Spore Spire Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spore_spire_dome_damaged": {
+  "ref": "spore_spire_dome_idle",
+  "prompt": "The same Spore Spire Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "carapace_mound_dome_construct": {
+  "ref": "carapace_mound_dome_idle",
+  "prompt": "The same Carapace Mound Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "carapace_mound_dome_damaged": {
+  "ref": "carapace_mound_dome_idle",
+  "prompt": "The same Carapace Mound Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "caustic_nursery_dome_construct": {
+  "ref": "caustic_nursery_dome_idle",
+  "prompt": "The same Caustic Nursery Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "caustic_nursery_dome_damaged": {
+  "ref": "caustic_nursery_dome_idle",
+  "prompt": "The same Caustic Nursery Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spine_den_dome_construct": {
+  "ref": "spine_den_dome_idle",
+  "prompt": "The same Spine Den Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spine_den_dome_damaged": {
+  "ref": "spine_den_dome_idle",
+  "prompt": "The same Spine Den Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "burrow_spire_dome_construct": {
+  "ref": "burrow_spire_dome_idle",
+  "prompt": "The same Burrow Spire Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "burrow_spire_dome_damaged": {
+  "ref": "burrow_spire_dome_idle",
+  "prompt": "The same Burrow Spire Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "chitin_spire_dome_construct": {
+  "ref": "chitin_spire_dome_idle",
+  "prompt": "The same Chitin Spire Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "chitin_spire_dome_damaged": {
+  "ref": "chitin_spire_dome_idle",
+  "prompt": "The same Chitin Spire Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "apex_spire_dome_construct": {
+  "ref": "apex_spire_dome_idle",
+  "prompt": "The same Apex Spire Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "apex_spire_dome_damaged": {
+  "ref": "apex_spire_dome_idle",
+  "prompt": "The same Apex Spire Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "infestation_nursery_dome_construct": {
+  "ref": "infestation_nursery_dome_idle",
+  "prompt": "The same Infestation Nursery Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "infestation_nursery_dome_damaged": {
+  "ref": "infestation_nursery_dome_idle",
+  "prompt": "The same Infestation Nursery Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "subterranean_network_dome_construct": {
+  "ref": "subterranean_network_dome_idle",
+  "prompt": "The same Subterranean Network Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "subterranean_network_dome_damaged": {
+  "ref": "subterranean_network_dome_idle",
+  "prompt": "The same Subterranean Network Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "behemoth_den_dome_construct": {
+  "ref": "behemoth_den_dome_idle",
+  "prompt": "The same Behemoth Den Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "behemoth_den_dome_damaged": {
+  "ref": "behemoth_den_dome_idle",
+  "prompt": "The same Behemoth Den Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: torn chitin, oozing green slime from wounds, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "bone_juggernaut_walk": {
+  "ref": "bone_juggernaut_idle",
+  "prompt": "The same Bone Juggernaut as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "bone_juggernaut_damaged": {
+  "ref": "bone_juggernaut_idle",
+  "prompt": "The same Bone Juggernaut as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "ghoul_thrall_walk": {
+  "ref": "ghoul_thrall_idle",
+  "prompt": "The same Ghoul Thrall as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "ghoul_thrall_damaged": {
+  "ref": "ghoul_thrall_idle",
+  "prompt": "The same Ghoul Thrall as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "crypt_stalker_walk": {
+  "ref": "crypt_stalker_idle",
+  "prompt": "The same Feral Ghoul as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "crypt_stalker_damaged": {
+  "ref": "crypt_stalker_idle",
+  "prompt": "The same Feral Ghoul as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blighted_bloater_walk": {
+  "ref": "blighted_bloater_idle",
+  "prompt": "The same Blighted Bloater as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blighted_bloater_damaged": {
+  "ref": "blighted_bloater_idle",
+  "prompt": "The same Blighted Bloater as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "necro_mortar_walk": {
+  "ref": "necro_mortar_idle",
+  "prompt": "The same Plague Mortar as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "necro_mortar_damaged": {
+  "ref": "necro_mortar_idle",
+  "prompt": "The same Plague Mortar as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blood_spitter_walk": {
+  "ref": "blood_spitter_idle",
+  "prompt": "The same Gargoyle Fiend as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blood_spitter_damaged": {
+  "ref": "blood_spitter_idle",
+  "prompt": "The same Gargoyle Fiend as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "grave_burrower_walk": {
+  "ref": "grave_burrower_idle",
+  "prompt": "The same Crypt Fiend as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "grave_burrower_damaged": {
+  "ref": "grave_burrower_idle",
+  "prompt": "The same Crypt Fiend as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "vampire_bat_fiend_walk": {
+  "ref": "vampire_bat_fiend_idle",
+  "prompt": "The same Vampire Bat-Fiend as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "vampire_bat_fiend_damaged": {
+  "ref": "vampire_bat_fiend_idle",
+  "prompt": "The same Vampire Bat-Fiend as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "dread_gargoyle_walk": {
+  "ref": "dread_gargoyle_idle",
+  "prompt": "The same Dread Gargoyle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "dread_gargoyle_damaged": {
+  "ref": "dread_gargoyle_idle",
+  "prompt": "The same Dread Gargoyle as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "dread_nosferatu_walk": {
+  "ref": "dread_nosferatu_idle",
+  "prompt": "The same Dread Nosferatu as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "dread_nosferatu_damaged": {
+  "ref": "dread_nosferatu_idle",
+  "prompt": "The same Dread Nosferatu as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "abomination_behemoth_walk": {
+  "ref": "abomination_behemoth_idle",
+  "prompt": "The same Abomination Behemoth as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "abomination_behemoth_damaged": {
+  "ref": "abomination_behemoth_idle",
+  "prompt": "The same Abomination Behemoth as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "vampire_matriarch_walk": {
+  "ref": "vampire_matriarch_idle",
+  "prompt": "The same Vampire Matriarch as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "vampire_matriarch_damaged": {
+  "ref": "vampire_matriarch_idle",
+  "prompt": "The same Vampire Matriarch as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "necro_acolyte_walk": {
+  "ref": "necro_acolyte_idle",
+  "prompt": "The same Necromancer Acolyte as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "necro_acolyte_damaged": {
+  "ref": "necro_acolyte_idle",
+  "prompt": "The same Necromancer Acolyte as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spectral_lasher_walk": {
+  "ref": "spectral_lasher_idle",
+  "prompt": "The same Chain Wraith as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "spectral_lasher_damaged": {
+  "ref": "spectral_lasher_idle",
+  "prompt": "The same Chain Wraith as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "soul_lantern_walk": {
+  "ref": "soul_lantern_idle",
+  "prompt": "The same Soul Lantern as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying fast forward toward the lower right: body stretched and pitched forward, wings in a strong downstroke, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "soul_lantern_damaged": {
+  "ref": "soul_lantern_idle",
+  "prompt": "The same Soul Lantern as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blood_batling_walk": {
+  "ref": "blood_batling_idle",
+  "prompt": "The same Blood Batling as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blood_batling_damaged": {
+  "ref": "blood_batling_idle",
+  "prompt": "The same Blood Batling as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "crypt_citadel_construct": {
+  "ref": "crypt_citadel_idle",
+  "prompt": "The same Crypt Citadel as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "crypt_citadel_damaged": {
+  "ref": "crypt_citadel_idle",
+  "prompt": "The same Crypt Citadel as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "vampire_keep_construct": {
+  "ref": "vampire_keep_idle",
+  "prompt": "The same Vampire Keep as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "vampire_keep_damaged": {
+  "ref": "vampire_keep_idle",
+  "prompt": "The same Vampire Keep as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "cathedral_of_night_construct": {
+  "ref": "cathedral_of_night_idle",
+  "prompt": "The same Cathedral of Night as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "cathedral_of_night_damaged": {
+  "ref": "cathedral_of_night_idle",
+  "prompt": "The same Cathedral of Night as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blood_well_construct": {
+  "ref": "blood_well_idle",
+  "prompt": "The same Blood Well as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blood_well_damaged": {
+  "ref": "blood_well_idle",
+  "prompt": "The same Blood Well as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "graveyard_pit_construct": {
+  "ref": "graveyard_pit_idle",
+  "prompt": "The same Graveyard Pit as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "graveyard_pit_damaged": {
+  "ref": "graveyard_pit_idle",
+  "prompt": "The same Graveyard Pit as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "alchemical_ossuary_construct": {
+  "ref": "alchemical_ossuary_idle",
+  "prompt": "The same Alchemical Ossuary as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "alchemical_ossuary_damaged": {
+  "ref": "alchemical_ossuary_idle",
+  "prompt": "The same Alchemical Ossuary as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "bone_turret_construct": {
+  "ref": "bone_turret_idle",
+  "prompt": "The same Bone Spine Turret as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "bone_turret_damaged": {
+  "ref": "bone_turret_idle",
+  "prompt": "The same Bone Spine Turret as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "gargoyle_perch_construct": {
+  "ref": "gargoyle_perch_idle",
+  "prompt": "The same Gargoyle Perch as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "gargoyle_perch_damaged": {
+  "ref": "gargoyle_perch_idle",
+  "prompt": "The same Gargoyle Perch as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "flesh_forge_construct": {
+  "ref": "flesh_forge_idle",
+  "prompt": "The same Flesh Forge as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "flesh_forge_damaged": {
+  "ref": "flesh_forge_idle",
+  "prompt": "The same Flesh Forge as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "plague_vat_construct": {
+  "ref": "plague_vat_idle",
+  "prompt": "The same Plague Vat as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "plague_vat_damaged": {
+  "ref": "plague_vat_idle",
+  "prompt": "The same Plague Vat as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "gargoyle_rookery_construct": {
+  "ref": "gargoyle_rookery_idle",
+  "prompt": "The same Gargoyle Rookery as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "gargoyle_rookery_damaged": {
+  "ref": "gargoyle_rookery_idle",
+  "prompt": "The same Gargoyle Rookery as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "catacomb_shaft_construct": {
+  "ref": "catacomb_shaft_idle",
+  "prompt": "The same Catacomb Shaft as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "catacomb_shaft_damaged": {
+  "ref": "catacomb_shaft_idle",
+  "prompt": "The same Catacomb Shaft as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "belfry_spire_construct": {
+  "ref": "belfry_spire_idle",
+  "prompt": "The same Belfry Spire as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "belfry_spire_damaged": {
+  "ref": "belfry_spire_idle",
+  "prompt": "The same Belfry Spire as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blood_belfry_construct": {
+  "ref": "blood_belfry_idle",
+  "prompt": "The same Blood Belfry as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "blood_belfry_damaged": {
+  "ref": "blood_belfry_idle",
+  "prompt": "The same Blood Belfry as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "necromancy_sanctum_construct": {
+  "ref": "necromancy_sanctum_idle",
+  "prompt": "The same Necromancy Sanctum as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "necromancy_sanctum_damaged": {
+  "ref": "necromancy_sanctum_idle",
+  "prompt": "The same Necromancy Sanctum as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "shadow_tunnel_construct": {
+  "ref": "shadow_tunnel_idle",
+  "prompt": "The same Shadow Tunnel as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "shadow_tunnel_damaged": {
+  "ref": "shadow_tunnel_idle",
+  "prompt": "The same Shadow Tunnel as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "abomination_vault_construct": {
+  "ref": "abomination_vault_idle",
+  "prompt": "The same Abomination Vault as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "abomination_vault_damaged": {
+  "ref": "abomination_vault_idle",
+  "prompt": "The same Abomination Vault as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ }
+}

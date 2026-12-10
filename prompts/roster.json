@@ -1,0 +1,2491 @@
+[
+ {
+  "slug": "welder_drone",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Welder Drone",
+  "lore": "Compact hovering utility bot with dual plasma welding arcs and magnetic collector clamps.",
+  "analogue": "SCV (Terran Resource Harvester & Combat Repair Bot)",
+  "prompts": {
+   "Idle": "Welder Drone: a single compact hovering utility robot with chunky yellow and blue armor plates, one round glowing cyan optic eye, a plasma welding torch arm on one side and a mineral collector claw on the other, small thrusters on its back, hovering steady in mid-air, one robot in the middle of the frame and fully visible with empty space around it, no characters, no other vehicles.",
+   "Walk": "Welder Drone: the same compact hovering utility robot with yellow and blue armor plates, a cyan optic eye, a welding torch arm and a collector claw, cruising forward on blue thruster exhaust, flying in place in the middle of the frame and fully visible, no characters, no other vehicles.",
+   "Attack": "Welder Drone: the same compact hovering utility robot with yellow and blue armor plates, a cyan optic eye, a welding torch arm and a collector claw, striking at close range with its welding torch, a high-voltage arc crackling at the tip, in the middle of the frame and fully visible, no characters.",
+   "Cast": "Welder Drone: the same compact hovering utility robot with yellow and blue armor plates, a cyan optic eye, a welding torch arm and a collector claw, at work welding in place, in the middle of the frame and fully visible, no characters, no other vehicles."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "worker",
+   "light",
+   "biological",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "pulse_bot",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Aegis Pulse Bot",
+  "lore": "Mass-manufactured frontline combat android equipped with a rapid-cycling magnetic coil rifle.",
+  "analogue": "Marine (Terran Light Ranged Infantry)",
+  "prompts": {
+   "Idle": "Aegis Pulse Bot: Agile bipedal combat android in heavy cobalt carapace. Idle weapon ready stance.",
+   "Walk": "Aegis Pulse Bot: Forward running stride leaning into motion with rhythmic mechanical bobbing.",
+   "Attack": "Aegis Pulse Bot: Rapid cyan pulse rifle muzzle flash burst with sharp recoil and fluid recovery."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "rhino_beetle",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Bombardier Rhino-Beetle",
+  "lore": "Heavily chitinized six-legged siege insect firing pressurized caustic bio-acid globules.",
+  "analogue": "Roach (Heavy Armored Assault with High Regeneration)",
+  "prompts": {
+   "Idle": "Bombardier Rhino-Beetle: Massive armored six-legged bio-mech insect with glowing bioluminescent abdomen.",
+   "Walk": "Bombardier Rhino-Beetle: Heavy lumbering quadrupedal/hexapod crawl shaking the ground.",
+   "Attack": "Bombardier Rhino-Beetle: Bio-cannon dorsal burst firing glowing green caustic bile projectile."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "psi_grey",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Psi-Blade Grey",
+  "lore": "Extraterrestrial vanguard clad in psionic exo-carapace, projecting twin arm-mounted plasma blades.",
+  "analogue": "Zealot (Protoss Melee Warrior with Regenerating Shields and Multi-Hit Slash)",
+  "prompts": {
+   "Idle": "Psi-Blade Grey: Retro-futuristic extraterrestrial Grey warrior in chrome exo-armor with glowing violet plasma blades.",
+   "Walk": "Psi-Blade Grey: Forward athletic sprint with floating psychic trail and glowing arm blades held ready.",
+   "Attack": "Psi-Blade Grey: Dramatic dual-arm crescent energy slash carving vibrant violet arcs."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "railgun_crawler",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Railgun Crawler",
+  "lore": "Quad-tracked motorized assault platform with an independently rotating twin-railgun turret.",
+  "analogue": "Siege Tank (Armored Vehicle with Independent Turret and Long-Range Splash)",
+  "prompts": {
+   "Idle": "Railgun Crawler: Quad-tracked heavy siege artillery tank with a twin-railgun turret on top, both long rail barrels pointing forward, four exposed chunky tracks, smooth armored hull sides without side vents, two exhaust stacks at the rear.",
+   "Walk": "Railgun Crawler: Heavy tracked advance, treads churning, smoke from its two rear stacks.",
+   "Attack": "Railgun Crawler: High-velocity hypervelocity railgun discharge with blue electric discharge."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "flying_saucer",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Roswell Flying Saucer",
+  "lore": "Spinning lenticular aerial craft utilizing antigravity drives and continuous beam weaponry.",
+  "analogue": "Phoenix (High-Mobility Air Superiority Fighter)",
+  "prompts": {
+   "Idle": "Roswell Flying Saucer: Spinning metallic disc with rotating perimeter lights and ventral purple anti-grav glow.",
+   "Walk": "Roswell Flying Saucer: Smooth high-speed aerial flight banking into turns with iridescent energy trails.",
+   "Attack": "Roswell Flying Saucer: Continuous sustained violet laser beam projecting from ventral emitter."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "caster",
+   "light",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "shock_golem",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Shock Golem",
+  "lore": "Quad-piston armored assault mech launching concussive kinetic gravity shells that slow enemies.",
+  "analogue": "Marauder (Armored Assault Infantry)",
+  "prompts": {
+   "Idle": "Shock Golem: Heavy bipedal combat exoskeleton in gunmetal armor with dual arm-mounted grenade cannons.",
+   "Walk": "Shock Golem: Heavy marching steps with hydraulic knee dampening.",
+   "Attack": "Shock Golem: Twin explosive shell launch from heavy wrist pods with a concussive puff of smoke at each muzzle."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "jet_jumper",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Thruster Hound",
+  "lore": "Agile scouting combat android with dual jump-pack thrusters enabling swift traversal up and down cliffs.",
+  "analogue": "Reaper (High-Mobility Cliff-Jumping Raider)",
+  "prompts": {
+   "Idle": "Thruster Hound: Slender bipedal scout with flaming jump jets mounted to backplate holding twin pistols.",
+   "Walk": "Thruster Hound: Quick light running stride boosted by short blue plasma bursts from the jump jets.",
+   "Attack": "Thruster Hound: Rapid alternating pistol discharge firing twin streams of kinetic flechettes."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "cliff-climber",
+   "fighting",
+   "ranged",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "specter_android",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Null-Wave Android",
+  "lore": "Covert-operations android equipped with refractive active cloaking and specialized anti-psionic null rifles.",
+  "analogue": "Ghost (Elite Covert Sniper & EMP Specialist)",
+  "prompts": {
+   "Idle": "Null-Wave Android: Sleek graphite sniper android with glowing crimson optical sensors, a compact cloaking emitter pack on its back and a long null rifle, seen whole from head to feet with empty space around it.",
+   "Walk": "Null-Wave Android: Silent predatory stalk with the rifle cradled ready.",
+   "Attack": "Null-Wave Android: High-powered precision hypervelocity beam discharge with vapor trail."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "caster",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "napalm_wheeler",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Pyre Outrider",
+  "lore": "High-speed motorized trike projecting linear torrents of pressurized hypergolic chemical napalm.",
+  "analogue": "Hellion (High-Speed Flame Reconnaissance Vehicle)",
+  "prompts": {
+   "Idle": "Pyre Outrider: Unmanned trike of bold clean armor plates, no outline glow, three wheels only: one large front wheel and two large rear wheels, with cyan-lit spoked hubs, a long barrel at the front and two fuel tanks on its back, seen from above at a three-quarter angle, front toward the lower right, whole, floating in evenly lit empty space, no floor, no shadow.",
+   "Walk": "Pyre Outrider: Flat-out high-speed run, all three wheels spinning fast.",
+   "Attack": "Pyre Outrider: A torrent of searing orange and blue chemical fire streaming forward from the front barrel."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "light",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "colossus_mech",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Titan AA-Walker",
+  "lore": "Colossal bipedal heavy dreadnought with dual ground bombardment cannons and 360\u00b0 overhead anti-air battery.",
+  "analogue": "Thor (Massive Armored Assault Walker with Dual Ground/Air Weapons)",
+  "prompts": {
+   "Idle": "Titan AA-Walker: Giant bipedal battle mech of bold clean armor plates, its two massive arm-cannons hanging low at its sides, muzzles pointing forward and down, two fixed missile pods on its shoulders, seen from slightly above at a three-quarter angle, whole from head to feet, centred with empty space all around it, no floor, no shadow.",
+   "Walk": "Titan AA-Walker: Heavy lumbering marching steps of its massive mechanical legs.",
+   "Attack": "Titan AA-Walker: A heavy double shot from both arm-cannons with bright muzzle flashes and puffs of smoke."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "armored",
+   "mechanical",
+   "massive"
+  ]
+ },
+ {
+  "slug": "vector_interceptor",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Vector Interceptor",
+  "lore": "Variable-geometry air superiority drone dominating the skies with long-range heavy missile torpedoes.",
+  "analogue": "Viking (Air Superiority Fighter)",
+  "prompts": {
+   "Idle": "Vector Interceptor: a single sleek swept-wing aerospace fighter drone with twin rear engines and a torpedo pod under each wing, hovering steady in mid-air, seen from above at a three-quarter angle, nose toward the lower right, whole in the middle of the frame with wide empty space around it, no other aircraft.",
+   "Walk": "Vector Interceptor: the same swept-wing fighter drone in fast level forward flight, both afterburners flaring bright, flying in place in the middle of the frame and fully visible, no other aircraft.",
+   "Attack": "Vector Interceptor: Two heavy anti-air torpedoes launched from the wing pods, streaking forward on bright exhaust trails."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "repair_shuttle",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Repair Shuttle",
+  "lore": "Armored airborne personnel transport and mobile nanite repair bay equipped with emergency thruster boosters.",
+  "analogue": "Medivac (Air Transport & Mobile Healer)",
+  "prompts": {
+   "Idle": "Repair Shuttle: a single compact armored twin-engine dropship with slate-steel hull plates, glowing green nanite healing emitters and two vectoring VTOL thrusters, hovering steady in mid-air, one aircraft in the middle of the frame and fully visible, with wide empty space on both sides, no characters, no other vehicles.",
+   "Walk": "Repair Shuttle: the same compact armored twin-engine dropship in level forward flight, both VTOL thrusters flaring bright, flying in place in the middle of the frame and fully visible, with wide empty space on both sides, no characters, no other vehicles.",
+   "Attack": "Repair Shuttle: Concentrated emerald nanite healing beam bathing allied combat android."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "caster",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "sky_bastion",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Sky Bastion",
+  "lore": "Dual-mode combat gunship firing anti-air splash rockets or anchoring into high-power ground defense zones.",
+  "analogue": "Liberator (Air Superiority & Zone Control Gunship)",
+  "prompts": {
+   "Idle": "Sky Bastion: a single heavy armored gunship with two large fixed ring-shaped lift nacelles glowing steady blue at its sides and a rocket launcher under its nose, hovering steady in mid-air, seen from above at a three-quarter angle, nose toward the lower right, whole in the middle of the frame with wide empty space around it, no other aircraft.",
+   "Walk": "Sky Bastion: the same heavy gunship in smooth level forward flight, its fixed lift rings glowing brighter, flying in place in the middle of the frame and fully visible, no other aircraft.",
+   "Attack": "Sky Bastion: A pair of anti-air rockets fired forward from its launcher on short bright exhaust trails."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "cloak_gunship",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Cloak Gunship",
+  "lore": "Low-altitude VTOL stealth attack aircraft equipped with twin thermite rocket pods and optical cloaking.",
+  "analogue": "Banshee (Stealth Tactical Strike Aircraft)",
+  "prompts": {
+   "Idle": "Cloak Gunship: a single sleek stealth attack aircraft with a dark matte angular hull, two enclosed engine nacelles with glowing vents and a rocket pod under each stub wing, hovering steady in mid-air, seen from above at a three-quarter angle, nose toward the lower right, whole in the middle of the frame with wide empty space around it, no other aircraft.",
+   "Walk": "Cloak Gunship: the same stealth aircraft in fast level forward flight, both nacelle vents flaring bright, flying in place in the middle of the frame and fully visible, no other aircraft.",
+   "Attack": "Cloak Gunship: A rapid salvo of orange thermite rockets fired forward from both pods."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "fighting",
+   "ranged",
+   "caster",
+   "light",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "omni_probe_drone",
+  "kind": "unit",
+  "faction": "automaton_directorate",
+  "name": "Omni-Probe Drone",
+  "lore": "Electronic-warfare dirigible droid featuring advanced optical cloaking detection and utility matrix.",
+  "analogue": "Raven (Electronic Warfare & Detector Drone)",
+  "prompts": {
+   "Idle": "Omni-Probe Drone: a single spherical electronic-warfare drone with a fixed sensor dish on top, four short fixed antenna fins and glowing cyan sensor lenses, hovering steady in mid-air, one drone in the middle of the frame and fully visible, with wide empty space on both sides, no other aircraft.",
+   "Walk": "Omni-Probe Drone: the same spherical drone in smooth level forward flight, small thrusters glowing and navigation lights blinking, flying in place in the middle of the frame and fully visible, no other aircraft.",
+   "Attack": "Omni-Probe Drone: Deploying miniature automated defense turret or targeting beam."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "caster",
+   "light",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "grav_harvester",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Levitation Drone",
+  "lore": "Miniature hovering saucer projecting emerald tractor beams to harvest raw crystals and warp in domes.",
+  "analogue": "Probe (Protoss Resource Harvester & Warp Conduit)",
+  "prompts": {
+   "Idle": "Levitation Drone: Small gleaming alien probe with floating crystalline eye and humming repulsor field.",
+   "Walk": "Levitation Drone: Smooth frictionless gliding tilting into forward velocity.",
+   "Attack": "Levitation Drone: Concentrated short-range electric particle zap from front focal crystal."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "worker",
+   "light",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "warp_strider",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Phase Tripod",
+  "lore": "Agile three-legged alien scout-walker firing high-velocity particle disruptors with Phase Blink teleport.",
+  "analogue": "Stalker (Agile Ranged Assault Tripod with Blink)",
+  "prompts": {
+   "Idle": "Phase Tripod: Sleek extraterrestrial tripedal combat strider in purple metallic exo-plating.",
+   "Walk": "Phase Tripod: Rapid fluid three-legged predatory gallop bounding over uneven ground.",
+   "Attack": "Phase Tripod: Ventral particle cannon unleashing cyan disruption bolt with crackling energy."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "prism_weaver",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Force-Matrix Grey",
+  "lore": "Hovering psionic technician projecting impenetrable kinetic forcefields and protective guardian aura shields.",
+  "analogue": "Sentry (Psionic Support & Tactical Barrier Emitter)",
+  "prompts": {
+   "Idle": "Force-Matrix Grey: Levitating robotic ocular sphere enclosed in rotating crystalline psionic rings.",
+   "Walk": "Force-Matrix Grey: Gentle floating hover with gyroscopic ring rotation.",
+   "Attack": "Force-Matrix Grey: Sustained continuous azure laser beam locking onto target unit."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "caster",
+   "mechanical",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "astral_vagrant",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Astral Projecting Grey",
+  "lore": "Telepathic skirmisher manifesting invulnerable spectral projections before teleporting.",
+  "analogue": "Adept (Light Ranged Skirmisher with Psionic Transfer)",
+  "prompts": {
+   "Idle": "Astral Projecting Grey: Graceful alien skirmisher with glowing psi-glaive and floating psionic mantle.",
+   "Walk": "Astral Projecting Grey: Gliding hovering sprint trailing ethereal turquoise afterimages.",
+   "Attack": "Astral Projecting Grey: Spinning release of heavy glowing resonating glaive energy projectile."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "cerebral_elder",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Mind-Storm Elder",
+  "lore": "Revered alien elder floating on a psionic throne, channeling catastrophic psionic storms and energy feedback.",
+  "analogue": "High Templar (Master Psionic Spellcaster & Storm Channeler)",
+  "prompts": {
+   "Idle": "Mind-Storm Elder: Venerable alien master hovering cross-legged with radiant violet psionic coronal aura.",
+   "Walk": "Mind-Storm Elder: Serene levitation drifting across battlefield surrounded by crackling telepathic motes.",
+   "Attack": "Mind-Storm Elder: Raising twin palms to cast an expansive crackling electrical psionic storm cloud."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "caster",
+   "light",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "shadow_visitor",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Cloaked Abductor",
+  "lore": "Elite extraterrestrial infiltrator permanently bent out of visual reality, wielding devastating one-hit antimatter scythes.",
+  "analogue": "Dark Templar (Permanently Cloaked Lethal Assassin)",
+  "prompts": {
+   "Idle": "Cloaked Abductor: Shimmering translucent alien assassin wielding a curved crystalline warp blade.",
+   "Walk": "Cloaked Abductor: Silent stalking forward glide with refractive optical distortion.",
+   "Attack": "Cloaked Abductor: Blinding emerald crescent cleave slicing through steel and bone."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "light",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "void_goliath",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Hardened Shield Walker",
+  "lore": "Heavy quadrupedal assault strider with active kinetic barrier absorb shields and anti-armor disruptor cannons.",
+  "analogue": "Immortal (Heavy Anti-Armor Strider with Hardened Barrier)",
+  "prompts": {
+   "Idle": "Hardened Shield Walker: Four-legged alien walker with massive twin forward disruptor cannons and pulsing kinetic dome.",
+   "Walk": "Hardened Shield Walker: Sturdy quadrupedal march advancing steadily under protective shield hum.",
+   "Attack": "Hardened Shield Walker: Alternating heavy blue plasma bolts tearing into armored targets."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "tripod_annihilator",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Thermal Tripod",
+  "lore": "Towering alien war walker striding over cliff walls with CliffWalker locomotion, sweeping ground with thermal lances.",
+  "analogue": "Colossus (Cliff-Walking Thermal Lance Sweeper)",
+  "prompts": {
+   "Idle": "Thermal Tripod: Towering slender tripod walker standing high above the battlefield with dual thermal emitters.",
+   "Walk": "Thermal Tripod: High-stepping graceful tripod stride stepping effortlessly over cliffs and barricades.",
+   "Attack": "Thermal Tripod: Twin blazing orange thermal laser beams sweeping across infantry ranks in wide arcs."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "cliff-climber",
+   "fighting",
+   "ranged",
+   "armored",
+   "mechanical",
+   "massive"
+  ]
+ },
+ {
+  "slug": "stealth_eye_orb",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Stealth Eye Orb",
+  "lore": "Miniature cloaked reconnaissance probe revealing hidden subterranean and cloaked forces.",
+  "analogue": "Observer (Permanently Cloaked Aerial Detector)",
+  "prompts": {
+   "Idle": "Stealth Eye Orb: Transparent levitating alien reconnaissance probe with subtle crystalline refraction.",
+   "Walk": "Stealth Eye Orb: Silent imperceptible aerial drift scanning terrain below.",
+   "Attack": "Stealth Eye Orb: Flashing sensor array revealing camouflaged enemy units."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "light",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "phase_prism_saucer",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Phase Transporter",
+  "lore": "Levitating crystalline dropship capable of anchoring into Phasing Mode to deploy local psionic power grids anywhere.",
+  "analogue": "Warp Prism (Air Transport & Mobile Power Pylon)",
+  "prompts": {
+   "Idle": "Phase Transporter: Levitating faceted purple crystal vessel surrounded by floating containment pylons.",
+   "Walk": "Phase Transporter: Fast gliding aerial passage with crystalline refraction trail.",
+   "Attack": "Phase Transporter: Unfolding into stationary phasing mode projecting a vibrant psionic power matrix."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "armored",
+   "mechanical",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "prismatic_saucer",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Prismatic Saucer",
+  "lore": "Deep-space alien warship focusing continuous phase-induction beams that rapidly ramp up against armored vessels.",
+  "analogue": "Void Ray (Continuous Armored-Melt Laser Cruiser)",
+  "prompts": {
+   "Idle": "Prismatic Saucer: Aerodynamic alien war vessel with rotating prongs surrounding a burning prismatic core.",
+   "Walk": "Prismatic Saucer: Steady linear cruising with intense cyan ionic drive wash.",
+   "Attack": "Prismatic Saucer: Prismatic beam ramping from thin thread to devastating thick thermal channel."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "fighting",
+   "ranged",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "mothership_carrier",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Mothership Carrier",
+  "lore": "Grand extraterrestrial flagship deploying swarms of autonomous saucer interceptors.",
+  "analogue": "Carrier (Capital Flagship with Interceptor Fleet)",
+  "prompts": {
+   "Idle": "Mothership Carrier: a single large golden carrier aircraft, a wide flat round disc with a low dome, a ring of glowing amber docking bays around its rim and a small cyan energy core glowing in the dome, held still, seen from above at a three-quarter angle looking down on its top, front toward the lower right, the whole carrier in the middle of the frame with wide margins, plain backdrop, lit softly from the front.",
+   "Walk": "Mothership Carrier: the same large golden saucer carrier in slow, heavy level forward flight, its rim bays glowing, flying in place in the middle of the frame and fully visible, no other aircraft.",
+   "Attack": "Mothership Carrier: the same large golden saucer carrier launches tiny golden saucer drones from the glowing docking bays on its front rim."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "fighting",
+   "ranged",
+   "armored",
+   "mechanical",
+   "massive"
+  ]
+ },
+ {
+  "slug": "saucer_interceptor",
+  "kind": "unit",
+  "faction": "cosmic_enclave",
+  "name": "Saucer Interceptor",
+  "lore": "Autonomous golden saucer drone launched in swarms from the Mothership Carrier's docking bays.",
+  "analogue": "Interceptor (Carrier drone)",
+  "prompts": {
+   "Idle": "Saucer Interceptor: a single small golden drone aircraft, a smooth flat round disc with a small domed top, a glowing amber core in the dome and a ring of small fixed amber lights around its rim, held still, seen from above at a three-quarter angle looking down on its top, front toward the lower right, the whole drone in the middle of the frame with wide margins, plain backdrop, lit softly from the front.",
+   "Walk": "Saucer Interceptor: the same small golden saucer drone in fast level forward flight, its rim lights glowing bright, flying in place in the middle of the frame and fully visible, no other aircraft.",
+   "Attack": "Saucer Interceptor: the same small golden saucer drone fires two short amber energy beams forward from the front of its rim."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "fighting",
+   "ranged",
+   "light",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "nectar_worker",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Forager Ant",
+  "lore": "Industrious giant iridescent ant worker. Gathers minerals and morphs its body into living bio-domes.",
+  "analogue": "Drone (Zerg Worker & Metamorphic Foundation)",
+  "prompts": {
+   "Idle": "Forager Ant: one large worker ant of dark iridescent green chitin, a big head with broad curved mandibles, two short antennae with amber tips, an opaque amber nectar sac on its back, six legs, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Walk": "Forager Ant: one large worker ant of dark iridescent green chitin, a big head with broad curved mandibles, two short antennae with amber tips, an opaque amber nectar sac on its back, six legs, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Attack": "Forager Ant: one large worker ant of dark iridescent green chitin, a big head with broad curved mandibles, two short antennae with amber tips, an opaque amber nectar sac on its back, six legs, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Cast": "Forager Ant: one large worker ant of dark iridescent green chitin, a big head with broad curved mandibles, two short antennae with amber tips, an opaque amber nectar sac on its back, six legs, seen from above at a three-quarter angle, head toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "worker",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "razor_mantis",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Razor Mantis",
+  "lore": "Hyper-fast emerald predatory insect hatching in pairs. Swarms prey with twin razor-serrated scythe limbs.",
+  "analogue": "Zergling (Fast Swarming Melee Predator)",
+  "prompts": {
+   "Idle": "Razor Mantis: one small lean predatory mantis of emerald green chitin, two serrated scythe forelegs folded in front, four thin legs, a narrow head with amber eyes, crouched low, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Walk": "Razor Mantis: one small lean predatory mantis of emerald green chitin, two serrated scythe forelegs folded in front, four thin legs, a narrow head with amber eyes, crouched low, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Attack": "Razor Mantis: one small lean predatory mantis of emerald green chitin, two serrated scythe forelegs folded in front, four thin legs, a narrow head with amber eyes, crouched low, seen from above at a three-quarter angle, head toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "volatile_tick",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Acid-Burst Beetle",
+  "lore": "Volatile glowing tick pulsing with caustic bio-acid. Detonates in a lethal splash upon impact.",
+  "analogue": "Baneling (Suicide Acid Splash Unit)",
+  "prompts": {
+   "Idle": "Acid-Burst Beetle: one small round tick-like beetle with a swollen opaque lime-green acid sac on its back, dark brown chitin plates, six short legs, crouched low, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Walk": "Acid-Burst Beetle: one small round tick-like beetle with a swollen opaque lime-green acid sac on its back, dark brown chitin plates, six short legs, crouched low, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Attack": "Acid-Burst Beetle: one small round tick-like beetle with a swollen opaque lime-green acid sac on its back, dark brown chitin plates, six short legs, crouched low, seen from above at a three-quarter angle, head toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "biological"
+  ]
+ },
+ {
+  "slug": "mortar_stag",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Bile-Artillery Beetle",
+  "lore": "Evolved stag beetle lobbing arcing corrosive bile mortars to shatter enemy forcefields from afar.",
+  "analogue": "Ravager (Corrosive Bile Artillery)",
+  "prompts": {
+   "Idle": "Bile-Artillery Beetle: one large stag beetle of dark brown chitin on long legs, two curved horns at its front, a short thick bark-ringed tube on its back glowing orange at its mouth, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Walk": "Bile-Artillery Beetle: one large stag beetle of dark brown chitin on long legs, two curved horns at its front, a short thick bark-ringed tube on its back glowing orange at its mouth, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Attack": "Bile-Artillery Beetle: one large stag beetle of dark brown chitin on long legs, two curved horns at its front, a short thick bark-ringed tube on its back glowing orange at its mouth, seen from above at a three-quarter angle, head toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "biological"
+  ]
+ },
+ {
+  "slug": "thorn_viper",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Spine-Spitter Cobra",
+  "lore": "Slithering predatory serpent firing high-velocity toxic spines at both ground and air.",
+  "analogue": "Hydralisk (Versatile Ground/Air Spine Shooter)",
+  "prompts": {
+   "Idle": "Spine-Spitter Cobra: one serpent creature rearing upright, a coiled body of dark green scales and brown chitin plates, a wide hood ringed with pale thorns, two small clawed arms, amber eyes, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Walk": "Spine-Spitter Cobra: one serpent creature rearing upright, a coiled body of dark green scales and brown chitin plates, a wide hood ringed with pale thorns, two small clawed arms, amber eyes, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Attack": "Spine-Spitter Cobra: one serpent creature rearing upright, a coiled body of dark green scales and brown chitin plates, a wide hood ringed with pale thorns, two small clawed arms, amber eyes, seen from above at a three-quarter angle, head toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "burrow_scorpion",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Subterranean Ambush Scorpion",
+  "lore": "Massive bio-armored arachnid. Burrows deep to unleash rolling carpets of impaling seismic spikes.",
+  "analogue": "Lurker (Burrowed Seismic Wave Ambush Unit)",
+  "prompts": {
+   "Idle": "Subterranean Ambush Scorpion: one broad, flat organic scorpion of thick brown chitin, crouched low and compact: six short legs tucked close under its body, two broad pincer claws folded shut in front of its head, a spined tail curled over its back, amber glow along its back seams, seen from high above at a three-quarter angle, head toward the lower right, whole, centred, floating in evenly lit empty space, no floor, no shadow.",
+   "Walk": "Subterranean Ambush Scorpion: the same armored scorpion crawling low and heavy, its six legs stepping in turn.",
+   "Attack": "Subterranean Ambush Scorpion: it slams its spined tail down and a straight row of jagged bone spikes bursts up in a quick ripple ahead of it."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "sonic_bat",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Glaive Wasp",
+  "lore": "Aerodynamic flying predator launching serrated bouncing glaive stingers that hit up to 3 targets.",
+  "analogue": "Mutalisk (Fast Bouncing-Glaive Flying Raider)",
+  "prompts": {
+   "Idle": "Glaive Wasp: one winged predator wasp of dark green chitin, two pairs of long opaque amber-veined wings spread wide, a long segmented tail ending in a hooked stinger, amber eyes, seen from above at a three-quarter angle looking down on its top, head toward the lower right, whole and centred.",
+   "Walk": "Glaive Wasp: one winged predator wasp of dark green chitin, two pairs of long opaque amber-veined wings spread wide, a long segmented tail ending in a hooked stinger, amber eyes, seen from above at a three-quarter angle looking down on its top, head toward the lower right, whole and centred.",
+   "Attack": "Glaive Wasp: one winged predator wasp of dark green chitin, two pairs of long opaque amber-veined wings spread wide, a long segmented tail ending in a hooked stinger, amber eyes, seen from above at a three-quarter angle looking down on its top, head toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "fighting",
+   "ranged",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "sky_leviathan",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Sky Leviathan",
+  "lore": "Massive armored bio-flyer dominating the skies with parasitic spore blasts.",
+  "analogue": "Corruptor (Heavy Armored Anti-Air Bio-Flyer)",
+  "prompts": {
+   "Idle": "Armoured Leviathan: one heavy armoured flying beast shaped like a squid, a bulky body of dark green and brown chitin plates, a crown of short thick tentacles trailing behind, glowing amber vents along its sides, seen from above at a three-quarter angle looking down on its top, whole and centred.",
+   "Walk": "Armoured Leviathan: one heavy armoured flying beast shaped like a squid, a bulky body of dark green and brown chitin plates, a crown of short thick tentacles trailing behind, glowing amber vents along its sides, seen from above at a three-quarter angle looking down on its top, whole and centred.",
+   "Attack": "Armoured Leviathan: one heavy armoured flying beast shaped like a squid, a bulky body of dark green and brown chitin plates, a crown of short thick tentacles trailing behind, glowing amber vents along its sides, seen from above at a three-quarter angle looking down on its top, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "spore_matriarch",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Spore Matriarch",
+  "lore": "Colossal flying bio-carrier bombarding ground targets from extreme range with living bio-parasites.",
+  "analogue": "Brood Lord (Long-Range Flying Siege Swarm)",
+  "prompts": {
+   "Idle": "Spore Matriarch: a single manta-ray-shaped swarm beast, broad dark green chitin wings edged with glowing amber spore pods, a thin tail, two pale larvae on its belly, seen from above at a three-quarter angle, head toward the lower right, wings spread wide and motionless, the whole beast in the middle of the frame with wide margins, plain backdrop, lit softly from the front.",
+   "Walk": "Spore Matriarch: the same huge winged beast gliding forward in place, its broad wings rippling in slow even waves, fully visible in the middle of the frame, no other creatures.",
+   "Attack": "Spore Matriarch: the same huge winged beast flings two small pale parasite larvae from under its belly toward the lower right."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "fighting",
+   "ranged",
+   "armored",
+   "biological",
+   "massive"
+  ]
+ },
+ {
+  "slug": "stag_behemoth",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Armored Stag Behemoth",
+  "lore": "Massive apex woodland colossus with enormous scything horns. Cleaves through infantry and pushes friendly units aside.",
+  "analogue": "Ultralisk (Apex Cleaving Colossus)",
+  "prompts": {
+   "Idle": "Armored Stag Behemoth: one enormous four-legged beast of thick dark brown chitin plates with amber glow between them, a low head with two huge curved antler blades, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Walk": "Armored Stag Behemoth: one enormous four-legged beast of thick dark brown chitin plates with amber glow between them, a low head with two huge curved antler blades, seen from above at a three-quarter angle, head toward the lower right, whole and centred.",
+   "Attack": "Armored Stag Behemoth: one enormous four-legged beast of thick dark brown chitin plates with amber glow between them, a low head with two huge curved antler blades, seen from above at a three-quarter angle, head toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "armored",
+   "biological",
+   "massive"
+  ]
+ },
+ {
+  "slug": "hive_matron",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Hive Matron",
+  "lore": "Regal multi-legged bio-matron defending the grove. Spawns bio-tumors, injects larvae, and heals allies.",
+  "analogue": "Queen (Swarm Defense & Macro Commander)",
+  "prompts": {
+   "Idle": "Hive Matron: one tall six-legged guardian creature of dark green chitin, an upright body, a fan-shaped head crest of amber-veined leaf plates, two long talon arms folded in front, a row of opaque amber resin sacs on its back, seen from above at a three-quarter angle, front toward the lower right, whole and centred.",
+   "Walk": "Hive Matron: one tall six-legged guardian creature of dark green chitin, an upright body, a fan-shaped head crest of amber-veined leaf plates, two long talon arms folded in front, a row of opaque amber resin sacs on its back, seen from above at a three-quarter angle, front toward the lower right, whole and centred.",
+   "Attack": "Hive Matron: one tall six-legged guardian creature of dark green chitin, an upright body, a fan-shaped head crest of amber-veined leaf plates, two long talon arms folded in front, a row of opaque amber resin sacs on its back, seen from above at a three-quarter angle, front toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "caster",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "mycelium_shaman",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Mycelium Shaman",
+  "lore": "Burrowing spore caster casting immobilization fungals, neural parasite possession, and lingering Microbial Shroud.",
+  "analogue": "Infestor (Burrowing Biological Spellcaster)",
+  "prompts": {
+   "Idle": "Mycelium Shaman: one bulbous fungal creature, a round swollen body of mottled brown and olive skin dotted with opaque amber spore caps, small dark eyes at its front, four stubby legs, crouched low, seen from above at a three-quarter angle, front toward the lower right, whole and centred.",
+   "Walk": "Mycelium Shaman: one bulbous fungal creature, a round swollen body of mottled brown and olive skin dotted with opaque amber spore caps, small dark eyes at its front, four stubby legs, crouched low, seen from above at a three-quarter angle, front toward the lower right, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "caster",
+   "armored",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "tongue_chameleon",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Tongue Chameleon",
+  "lore": "Flying aerial disruptor extending a prehensile tongue to Abduct key targets, blinding ground squads and casting toxic clouds.",
+  "analogue": "Viper (Flying Tactician with Abduct & Blinding Cloud)",
+  "prompts": {
+   "Idle": "Tongue Chameleon: one flying serpent creature of iridescent green scales, two narrow leathery wings spread wide, a long curled tail, a chameleon-like head with bulging amber eyes and its long tongue rolled in its mouth, seen from above at a three-quarter angle looking down on its top, whole and centred.",
+   "Walk": "Tongue Chameleon: one flying serpent creature of iridescent green scales, two narrow leathery wings spread wide, a long curled tail, a chameleon-like head with bulging amber eyes and its long tongue rolled in its mouth, seen from above at a three-quarter angle looking down on its top, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "caster",
+   "armored",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "amber_pollen_dome",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Amber Spore Balloon",
+  "lore": "Buoyant bioluminescent gas sac floating gracefully through the air, providing squad supply logistics.",
+  "analogue": "Overlord (Aerial Logistics & Supply Scout)",
+  "prompts": {
+   "Idle": "Amber Spore Balloon: one huge round seed-pod creature, an opaque leathery amber-orange gas sac with dark brown ribbing, a small brown chitin head plate at its front, a fringe of short root-like tendrils below, seen from above at a three-quarter angle looking down on its top, whole and centred.",
+   "Walk": "Amber Spore Balloon: one huge round seed-pod creature, an opaque leathery amber-orange gas sac with dark brown ribbing, a small brown chitin head plate at its front, a fringe of short root-like tendrils below, seen from above at a three-quarter angle looking down on its top, whole and centred."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "brood_mite",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Brood Mite",
+  "lore": "Short-lived parasite larva flung down by a Spore Matriarch, biting whatever it lands on.",
+  "analogue": "Broodling (Brood Lord spawn)",
+  "prompts": {
+   "Idle": "Brood Mite: a single small parasitic larva creature, a pale segmented grub-like body with dark chitin plates, short hooked legs and two curved needle claws at its front, crouched still and twitching, seen from above at a three-quarter angle, its front toward the lower right, whole in the middle of the frame, on a plain backdrop, lit softly from the front, no other creatures.",
+   "Walk": "Brood Mite: the same small parasitic larva scuttling quickly forward on its hooked legs, staying in place in the middle of the frame and fully visible, no other creatures.",
+   "Attack": "Brood Mite: the same small parasitic larva lunges and stabs forward with its two curved needle claws toward the lower right."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "ravager_cocoon",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Mortar Stag Cocoon",
+  "lore": "A hardened bile-slick husk in which a Bombardier Rhino-Beetle remakes itself into a Mortar Stag.",
+  "analogue": "Ravager Cocoon (Roach-to-Ravager Morph)",
+  "prompts": {},
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "biological"
+  ]
+ },
+ {
+  "slug": "lurker_egg",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Burrow Scorpion Egg",
+  "lore": "A leathery egg sunk into the moss in which a Thorn Viper coils itself into a Burrow Scorpion.",
+  "analogue": "Lurker Egg (Hydralisk-to-Lurker Morph)",
+  "prompts": {},
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "biological"
+  ]
+ },
+ {
+  "slug": "brood_lord_cocoon",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Spore Matriarch Cocoon",
+  "lore": "A drifting chitin pod in which an Armoured Leviathan swells into a Spore Matriarch.",
+  "analogue": "Brood Lord Cocoon (Corruptor-to-Brood Lord Morph)",
+  "prompts": {},
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "biological",
+   "massive"
+  ]
+ },
+ {
+  "slug": "baneling_cocoon",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Acid-Burst Beetle Cocoon",
+  "lore": "A swollen acid-green husk in which a Razor Mantis curls up and ferments into an Acid-Burst Beetle.",
+  "analogue": "Baneling Cocoon (Zergling-to-Baneling Morph)",
+  "prompts": {},
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "biological"
+  ]
+ },
+ {
+  "slug": "amber_ferry_dome",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Amber Ferry Balloon",
+  "lore": "A swollen spore balloon whose ventral sacs carry a brood of ground creatures over cliffs and water.",
+  "analogue": "Overlord Transport (Overlord with Ventral Sacs)",
+  "prompts": {},
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "amber_ferry_cocoon",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Amber Ferry Balloon Cocoon",
+  "lore": "A sagging amber husk in which a spore balloon grows the ventral sacs of a ferry.",
+  "analogue": "Transport Overlord Cocoon (Overlord-to-Transport Morph)",
+  "prompts": {},
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "biological"
+  ]
+ },
+ {
+  "slug": "grove_larva",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Grove Larva",
+  "lore": "A soft grub nestled under the grove, waiting to be told what to become.",
+  "analogue": "Larva (Zerg Production Larva)",
+  "prompts": {},
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "grove_larva_egg",
+  "kind": "unit",
+  "faction": "sylvan_swarm",
+  "name": "Grove Larva Egg",
+  "lore": "A rind-hard egg on the grove floor, the larva inside reshaping into what it was told to become.",
+  "analogue": "Egg (Larva Morph Stage)",
+  "prompts": {},
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "biological"
+  ]
+ },
+ {
+  "slug": "foundry_core_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Foundry Core Dome",
+  "lore": "Massive industrial smelting base dome and central command hub.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Foundry Core Dome: a single massive armored command dome with a broad octagonal base, a central smelting core glowing orange behind heavy vents, buttresses at the base, amber lights, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The core glows steadily and heat vapour rises gently.",
+   "Constructing": "Foundry Core Dome: a single massive armored command dome with a broad octagonal base, a central smelting core glowing orange behind heavy vents, buttresses at the base, amber lights, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "orbital_relay_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Orbital Relay Dome",
+  "lore": "Upgraded command dome equipped with an orbital communications uplink.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Orbital Relay Dome: a single massive armored command dome with a broad octagonal base, a short thick uplink mast fixed on its crown with a glowing cyan beacon, blue light strips, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The beacon glows steadily and small status lights flicker.",
+   "Constructing": "Orbital Relay Dome: a single massive armored command dome with a broad octagonal base, a short thick uplink mast fixed on its crown with a glowing cyan beacon, blue light strips, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "caster",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "planetary_bulwark_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Planetary Bulwark Dome",
+  "lore": "Heavily fortified command hub crowned with twin long-range kinetic cannons.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Planetary Bulwark Dome: a single massive fortified command dome with a broad octagonal base and sloped armor, two long heavy cannon barrels mounted side by side on its top, aimed forward, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The cannon vents glow steadily and heat vapour rises gently.",
+   "Constructing": "Planetary Bulwark Dome: a single massive fortified command dome with a broad octagonal base and sloped armor, two long heavy cannon barrels mounted side by side on its top, aimed forward, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "capacitor_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Capacitor Dome",
+  "lore": "Subterranean electrical power cell expanding squadron logistics supply.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Capacitor Dome: a single low squat armored power-cell dome on a short round plinth, ribbed slate-steel shell ringed with glowing cyan capacitor coils, a low capped terminal on its crown, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The coils glow steadily and charge lights flicker at the base.",
+   "Constructing": "Capacitor Dome: a single low squat armored power-cell dome on a short round plinth, ribbed slate-steel shell ringed with glowing cyan capacitor coils, a low capped terminal on its crown, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "plasma_siphon_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Plasma Siphon Dome",
+  "lore": "Pressurized geothermal geyser siphon refining subterranean plasma.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Plasma Siphon Dome: a single squat armored dome refinery capping a geothermal vent, ribbed slate-steel shell with glowing magenta plasma pipes and a vent stack, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. Plasma glows steadily in the pipes and a thin wisp of vapour rises from the stack.",
+   "Constructing": "Plasma Siphon Dome: a single squat armored dome refinery capping a geothermal vent, ribbed slate-steel shell with glowing magenta plasma pipes and a vent stack, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "assembly_bay_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Assembly Bay Dome",
+  "lore": "Automated mechanical fabrication bay assembling Directorate combat androids.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Assembly Bay Dome: a single wide armored fabrication dome with a closed heavy bay door, amber work lights above it, cyan glowing side vents, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The vents glow steadily and the work lights flicker softly.",
+   "Constructing": "Assembly Bay Dome: a single wide armored fabrication dome with a closed heavy bay door, amber work lights above it, cyan glowing side vents, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "mechanics_lab_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Mechanics Lab Dome",
+  "lore": "Engineering research dome developing advanced infantry ballistic ordnance and alloys.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Mechanics Lab Dome: a wide armored engineering dome with a broad round base, a glass skylight on its crown glowing amber, riveted plating, two short exhaust stacks at the back, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The skylight glows steadily and thin vapour rises from the stacks.",
+   "Constructing": "Mechanics Lab Dome: a wide armored engineering dome with a broad round base, a glass skylight on its crown glowing amber, riveted plating, two short exhaust stacks at the back, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "fortress_bunker_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Fortress Bunker Dome",
+  "lore": "Reinforced hardened defensive pillbox sheltering frontline infantry.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Fortress Bunker Dome: a low wide armored bunker dome with a thick rounded shell and a flat top, narrow glowing firing slits all around it, a heavy armored rim as its base, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The firing slits glow steadily and small lights flicker.",
+   "Constructing": "Fortress Bunker Dome: a low wide armored bunker dome with a thick rounded shell and a flat top, narrow glowing firing slits all around it, a heavy armored rim as its base, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "radar_beacon_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Radar Beacon Dome",
+  "lore": "Long-range seismic and radar sweep dish detecting enemy movement through Fog of War.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Radar Beacon Dome: a small armored sensor dome with a short round base, its front face a large glowing cyan grid screen set flush into the armor, a short antenna stub on top, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The grid screen glows steadily and small signal lights blink.",
+   "Constructing": "Radar Beacon Dome: a small armored sensor dome with a short round base, its front face a large glowing cyan grid screen set flush into the armor, a short antenna stub on top, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "flak_array_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Flak Array Dome",
+  "lore": "Dedicated surface-to-air missile turret dome with optical detection scanner.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Flak Array Dome: a compact armored missile turret dome with a short round base, two fixed missile pods on its sides with capped tubes pointing up, a cyan scanner eye on its front, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The scanner eye glows steadily and small status lights flicker.",
+   "Constructing": "Flak Array Dome: a compact armored missile turret dome with a short round base, two fixed missile pods on its sides with capped tubes pointing up, a cyan scanner eye on its front, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "machining_plant_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Machining Plant Dome",
+  "lore": "Heavy vehicular manufacturing plant producing tanks and combat mechs.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Machining Plant Dome: a single wide armored factory dome with a heavy vehicle bay door, gantry crane arms and amber forge vents, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The forge vents glow steadily and a faint heat shimmer rises from them.",
+   "Constructing": "Machining Plant Dome: a single wide armored factory dome with a heavy vehicle bay door, gantry crane arms and amber forge vents, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "covert_ops_nexus_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Covert Ops Nexus Dome",
+  "lore": "Stealth operations research dome housing tactical cloaking and orbital warheads.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Covert Ops Nexus Dome: a dark angular stealth dome with a broad hexagonal base, matte black armor plates, narrow violet slit windows, a low fixed antenna fin on its roof, casting no shadow, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The slit windows glow steadily and faint violet vapour rises.",
+   "Constructing": "Covert Ops Nexus Dome: a dark angular stealth dome with a broad hexagonal base, matte black armor plates, narrow violet slit windows, a low fixed antenna fin on its roof, casting no shadow, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "aerospace_hangar_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Aerospace Hangar Dome",
+  "lore": "Advanced flight bay constructing gunships, transports, and electronic warfare craft.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Aerospace Hangar Dome: a single tall armored hangar dome with a closed split launch roof, a landing pad ring and cyan runway lights, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no aircraft. The runway lights blink softly around the pad and the roof seams glow steadily.",
+   "Constructing": "Aerospace Hangar Dome: a single tall armored hangar dome with a closed split launch roof, a landing pad ring and cyan runway lights, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no aircraft."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "weapons_arsenal_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Weapons Arsenal Dome",
+  "lore": "Heavy ordnance armory researching vehicle weapons, ship cannons, and reinforced plating.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Weapons Arsenal Dome: a single heavy fortified armory dome with a broad square base, closed blast doors on its front, racks of large shells along its sides, amber warning lights, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The warning lights blink softly and the vents glow steadily.",
+   "Constructing": "Weapons Arsenal Dome: a single heavy fortified armory dome with a broad square base, closed blast doors on its front, racks of large shells along its sides, amber warning lights, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "fusion_reactor_dome",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Fusion Reactor Dome",
+  "lore": "High-density plasma containment dome enabling capital weapon systems.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Fusion Reactor Dome: a round armored reactor dome with a broad round base, a plasma core glowing white-blue behind thick window slits around its middle, coolant pipes on its sides, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The plasma core glows steadily and coolant vapour rises gently.",
+   "Constructing": "Fusion Reactor Dome: a round armored reactor dome with a broad round base, a plasma core glowing white-blue behind thick window slits around its middle, coolant pipes on its sides, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "tech_module_pod",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Tech Module Pod",
+  "lore": "Modular annex pod attached to production bays to unlock advanced schematics.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Tech Module Pod: a single small free-standing armored capsule pod on four short feet, a flat sensor panel bolted to its roof, glowing cyan data conduits along its sides, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The conduits glow steadily and small status lights flicker.",
+   "Constructing": "Tech Module Pod: a single small free-standing armored capsule pod on four short feet, a flat sensor panel bolted to its roof, glowing cyan data conduits along its sides, slate-steel plating, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "duplicator_module_pod",
+  "kind": "structure",
+  "faction": "automaton_directorate",
+  "name": "Duplicator Module Pod",
+  "lore": "Parallel assembly annex enabling host factory to train two units simultaneously.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Duplicator Module Pod: a single small squat armored annex pod with a rounded armored base, two fixed squat reactor drums lying side by side on its roof with glowing amber vents, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles. The drum vents glow steadily and small status lights flicker.",
+   "Constructing": "Duplicator Module Pod: a single small squat armored annex pod with a rounded armored base, two fixed squat reactor drums lying side by side on its roof with glowing amber vents, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "mechanical"
+  ]
+ },
+ {
+  "slug": "citadel_nexus_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Citadel Nexus Dome",
+  "lore": "Central alien pyramid hub warping in harvesters and channeling Energy Recharge.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "caster",
+   "armored"
+  ]
+ },
+ {
+  "slug": "psi_pylon_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Psi Pylon Dome",
+  "lore": "Resonant crystalline spire broadcasting the psionic power matrix across 6.5 tiles.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "rift_siphon_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Rift Siphon Dome",
+  "lore": "Phase rift generator siphoning subterranean vespene plasma.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "warp_gate_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Warp Gate Dome",
+  "lore": "Spatial displacement portal warping in Enclave ground forces.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "phase_gate_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Phase Gate Dome",
+  "lore": "Attuned spatial portal projecting Enclave ground forces into any psionic power field.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "crystalline_forge_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Crystalline Forge Dome",
+  "lore": "Prismatic crystal matrix researching ground weapons, armor, and global plasma shields.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "tesla_sentinel_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Tesla Sentinel Dome",
+  "lore": "Automated perimeter defense spire discharging lethal branching violet lightning arcs.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "harmonic_recharge_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Harmonic Recharge Dome",
+  "lore": "Psionic battery replenishing plasma shields on nearby friendly structures and units.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "caster",
+   "armored"
+  ]
+ },
+ {
+  "slug": "cybernetics_conduit_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Cybernetics Conduit Dome",
+  "lore": "Advanced energy conduit researching Warp Gate technology and aerial upgrades.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "templar_conclave_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Templar Conclave Dome",
+  "lore": "Elder psionic council researching Charge, Phase Blink, and Resonating Glaives.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "stellar_portal_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Stellar Portal Dome",
+  "lore": "Deep-space stargate summoning aerial flying saucers and capital carrier craft.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "robotic_foundry_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Robotic Foundry Dome",
+  "lore": "Automated robotics facility deploying observers, prisms, immortals, and colossi.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "psionic_archives_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Psionic Archives Dome",
+  "lore": "Ancient repository of telepathic disciplines unlocking catastrophic Psionic Storms.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "void_sanctuary_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Void Sanctuary Dome",
+  "lore": "Enigmatic shadow cloister unlocking permanent stealth and Shadow Stride.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "robotic_assembly_bay_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Robotic Assembly Bay Dome",
+  "lore": "Advanced engineering core researching Extended Thermal Lance and robotic thrusters.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "celestial_beacon_dome",
+  "kind": "structure",
+  "faction": "cosmic_enclave",
+  "name": "Celestial Beacon Dome",
+  "lore": "Starlight guidance beacon unlocking advanced capital air upgrades and Carriers.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored"
+  ]
+ },
+ {
+  "slug": "ancient_tree_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Ancient Tree Dome",
+  "lore": "Primordial bio-heart of the grove spawning larvae eggs and spreading creep moss.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Ancient Tree Dome: a broad, low living hive grown from a wide hollow tree stump of dark ridged bark, its rim ringed with thick brown chitin plates and opaque glowing amber resin nodules, a dark round opening in its front, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Ancient Tree Dome: a broad, low living hive grown from a wide hollow tree stump of dark ridged bark, its rim ringed with thick brown chitin plates and opaque glowing amber resin nodules, a dark round opening in its front, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "canopy_grove_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Canopy Grove Dome",
+  "lore": "Tier-2 mutated tree canopy unlocking specialized biomorphic structures.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Canopy Grove Dome: a tall living hive grown from a thick hollow tree trunk of dark ridged bark, a low spreading crown of dark green leathery leaf plates over its top, a band of opaque glowing amber resin nodules, a dark round opening in its front, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Canopy Grove Dome: a tall living hive grown from a thick hollow tree trunk of dark ridged bark, a low spreading crown of dark green leathery leaf plates over its top, a band of opaque glowing amber resin nodules, a dark round opening in its front, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "primal_world_tree_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Primal World Tree Dome",
+  "lore": "Apex heart of the swarm unlocking Tier-3 apex mutations and level 3 bio-upgrades.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Primal World Tree Dome: a massive gnarled living tree hive on three thick bark buttresses, a broad crown of dark green leathery leaf plates hung with large opaque glowing amber resin nodules, a dark arched opening between the buttresses, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Primal World Tree Dome: a massive gnarled living tree hive on three thick bark buttresses, a broad crown of dark green leathery leaf plates hung with large opaque glowing amber resin nodules, a dark arched opening between the buttresses, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "spore_vent_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Spore Vent Dome",
+  "lore": "Organic bio-funnel filtering raw subterranean vespene spores.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Spore Vent Dome: a squat living funnel of dark brown bark and chitin clamped over a gas vent, a wide ribbed mouth on top lined with olive-green flesh, rows of small glowing amber pores around its sides, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Spore Vent Dome: a squat living funnel of dark brown bark and chitin clamped over a gas vent, a wide ribbed mouth on top lined with olive-green flesh, rows of small glowing amber pores around its sides, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "spawning_hollow_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Spawning Hollow Dome",
+  "lore": "Living cavernous womb dome enabling razor mantis metamorphosis and speed evolution.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Spawning Hollow Dome: a low round basin of curved dark bark ribs and brown chitin holding a pool of thick opaque glowing amber resin, small closed seed pods around its rim, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Spawning Hollow Dome: a low round basin of curved dark bark ribs and brown chitin holding a pool of thick opaque glowing amber resin, small closed seed pods around its rim, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "metamorphic_chamber_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Metamorphic Chamber Dome",
+  "lore": "Genetic gestation organ researching melee talons, caustic spines, and hardened chitin carapace.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Metamorphic Chamber Dome: a round swollen seed pod of dark green leathery hide held in curved brown chitin ribs, a closed seam along its top glowing amber, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Metamorphic Chamber Dome: a round swollen seed pod of dark green leathery hide held in curved brown chitin ribs, a closed seam along its top glowing amber, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "thorn_lasher_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Thorn Lasher Dome",
+  "lore": "Subterranean tentacle whipping massive armor-piercing spines against ground invaders.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Thorn Lasher Dome: a low mound of dark root bark with one thick thorned vine coiled on top, ending in a long pale bone thorn, two small glowing amber eyes at its front, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Thorn Lasher Dome: a low mound of dark root bark with one thick thorned vine coiled on top, ending in a long pale bone thorn, two small glowing amber eyes at its front, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "spore_spire_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Spore Spire Dome",
+  "lore": "Organic anti-air spire launching bio-acid spores at enemy aircraft with full detection.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Spore Spire Dome: a short thick olive-green fibrous stalk on a low root base, topped by a closed round fungal cap dotted with glowing amber pores, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Spore Spire Dome: a short thick olive-green fibrous stalk on a low root base, topped by a closed round fungal cap dotted with glowing amber pores, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "carapace_mound_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Carapace Mound Dome",
+  "lore": "Chitinous burrow mound enabling rhino-beetle metamorphosis and subterranean adaptations.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Carapace Mound Dome: a low mound of overlapping thick brown beetle-shell plates, a dark oval burrow mouth at its front glowing amber inside, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Carapace Mound Dome: a low mound of overlapping thick brown beetle-shell plates, a dark oval burrow mouth at its front glowing amber inside, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "caustic_nursery_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Caustic Nursery Dome",
+  "lore": "Volatile acid nursery enabling baneling tick incubation and Centrifugal Hooks.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Caustic Nursery Dome: a cluster of round opaque lime-green acid gourds nested in curved dark bark ribs, thin amber veins over the gourds, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Caustic Nursery Dome: a cluster of round opaque lime-green acid gourds nested in curved dark bark ribs, thin amber veins over the gourds, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "spine_den_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Spine Den Dome",
+  "lore": "Deep thorn den enabling hydralisk metamorphosis and Nanomuscular Swell sprint.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Spine Den Dome: a hunched den of dark green scaled hide over a bark frame, a crest of long pale thorns along its back, an arched opening at its front glowing amber inside, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Spine Den Dome: a hunched den of dark green scaled hide over a bark frame, a crest of long pale thorns along its back, an arched opening at its front glowing amber inside, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "burrow_spire_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Burrow Spire Dome",
+  "lore": "Subterranean spire enabling lurker metamorphosis and seismic wave tech.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Burrow Spire Dome: a low coiled spiral shell of brown chitin like a giant snail shell, serrated bone ridges along its whorl, a deep opening glowing amber, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Burrow Spire Dome: a low coiled spiral shell of brown chitin like a giant snail shell, serrated bone ridges along its whorl, a deep opening glowing amber, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "chitin_spire_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Chitin Spire Dome",
+  "lore": "Towering organic spire enabling mutalisk and corruptor flight, and flyer upgrades.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Chitin Spire Dome: one short, stout spire of twisted dark bark and chitin rising to a curved horn tip, small glowing amber pores along it, on a wide root base, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Chitin Spire Dome: one short, stout spire of twisted dark bark and chitin rising to a curved horn tip, small glowing amber pores along it, on a wide root base, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "apex_spire_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Apex Spire Dome",
+  "lore": "Colossal mutated spire enabling Brood Lord metamorphosis.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Apex Spire Dome: a stout twisted spire of dark chitin splitting into three curling horn branches at its top, large opaque glowing amber resin nodules along it, on a wide root base, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Apex Spire Dome: a stout twisted spire of dark chitin splitting into three curling horn branches at its top, large opaque glowing amber resin nodules along it, on a wide root base, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "infestation_nursery_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Infestation Nursery Dome",
+  "lore": "Burrowing spore nursery enabling infestors, Microbial Shroud, and Hive morph.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Infestation Nursery Dome: a wide round mound of mottled olive and brown fungal hide, ringed lips of chitin around a dark central hollow glowing green, small round puffball sacs on its sides, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Infestation Nursery Dome: a wide round mound of mottled olive and brown fungal hide, ringed lips of chitin around a dark central hollow glowing green, small round puffball sacs on its sides, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "subterranean_network_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Subterranean Network Dome",
+  "lore": "Global mycelial hub summoning Nydus Canals for instant subterranean army relocation.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Subterranean Network Dome: a large hunched mound of brown root bark with a wide round tunnel opening at its front framed by gnarled roots, glowing amber deep inside, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Subterranean Network Dome: a large hunched mound of brown root bark with a wide round tunnel opening at its front framed by gnarled roots, glowing amber deep inside, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "behemoth_den_dome",
+  "kind": "structure",
+  "faction": "sylvan_swarm",
+  "name": "Behemoth Den Dome",
+  "lore": "Cavernous den enabling ultralisk incubation, Chitinous Plating, and Anabolic Synthesis.",
+  "analogue": "",
+  "prompts": {
+   "Idle": "Behemoth Den Dome: a large low cavern mound of massive weathered brown chitin plates, two huge curved bone ribs arching over a dark cave mouth glowing amber inside, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles.",
+   "Constructing": "Behemoth Den Dome: a large low cavern mound of massive weathered brown chitin plates, two huge curved bone ribs arching over a dark cave mouth glowing amber inside, one stationary building centred in frame and fully visible with empty space around it, no characters, no vehicles."
+  },
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "bone_juggernaut",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Bone Juggernaut",
+  "lore": "Heavily chitinized six-legged siege insect firing pressurized caustic bio-acid globules.",
+  "analogue": "Roach (Heavy Armored Assault with High Regeneration)",
+  "prompts": {
+   "Idle": "Bombardier Rhino-Beetle: Massive armored six-legged bio-mech insect with glowing bioluminescent abdomen.",
+   "Walk": "Bombardier Rhino-Beetle: Heavy lumbering quadrupedal/hexapod crawl shaking the ground.",
+   "Attack": "Bombardier Rhino-Beetle: Bio-cannon dorsal burst firing glowing green caustic bile projectile."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "ghoul_thrall",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Ghoul Thrall",
+  "lore": "Industrious giant iridescent ant worker. Gathers minerals and morphs its body into living bio-domes.",
+  "analogue": "Drone (Zerg Worker & Metamorphic Foundation)",
+  "prompts": {
+   "Idle": "Forager Ant: Iridescent forest insect worker with large grasping mandibles and bioluminescent antennae.",
+   "Walk": "Forager Ant: Rapid hexapod scuttling over terrain with twitching antennae.",
+   "Attack": "Forager Ant: Sharp snapping bite with jagged serrated chitinous mandibles."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "worker",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "crypt_stalker",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Feral Ghoul",
+  "lore": "Hyper-fast emerald predatory insect hatching in pairs. Swarms prey with twin razor-serrated scythe limbs.",
+  "analogue": "Zergling (Fast Swarming Melee Predator)",
+  "prompts": {
+   "Idle": "Razor Mantis: Sleek predatory green praying mantis with serrated foreleg scythes poised to strike.",
+   "Walk": "Razor Mantis: Blistering sprint leaping across terrain with predatory agility.",
+   "Attack": "Razor Mantis: Lightning-fast cross-scythe slash rending through target armor."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "blighted_bloater",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Blighted Bloater",
+  "lore": "Volatile glowing tick pulsing with caustic bio-acid. Detonates in a lethal splash upon impact.",
+  "analogue": "Baneling (Suicide Acid Splash Unit)",
+  "prompts": {
+   "Idle": "Acid-Burst Beetle: Swollen rounded insect with translucent glowing chartreuse bio-acid sac pulsating.",
+   "Walk": "Acid-Burst Beetle: Rapid rolling tumbling motion propelled by frantic legs.",
+   "Attack": "Acid-Burst Beetle: Violent explosive rupture splashing green corrosive acid in wide radius."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "biological"
+  ]
+ },
+ {
+  "slug": "necro_mortar",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Plague Mortar",
+  "lore": "Evolved stag beetle lobbing arcing corrosive bile mortars to shatter enemy forcefields from afar.",
+  "analogue": "Ravager (Corrosive Bile Artillery)",
+  "prompts": {
+   "Idle": "Bile-Artillery Beetle: Long-legged horned stag beetle with upward-curving dorsal bio-cannon.",
+   "Walk": "Bile-Artillery Beetle: Nimble scuttling stride keeping artillery horn raised.",
+   "Attack": "Bile-Artillery Beetle: High-angle mortar launch of sizzling orange corrosive bile."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "biological"
+  ]
+ },
+ {
+  "slug": "blood_spitter",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Gargoyle Fiend",
+  "lore": "Slithering predatory serpent firing high-velocity toxic spines at both ground and air.",
+  "analogue": "Hydralisk (Versatile Ground/Air Spine Shooter)",
+  "prompts": {
+   "Idle": "Spine-Spitter Cobra: Rearing serpent warrior with wide cobra hood packed with needle-sharp spines.",
+   "Walk": "Spine-Spitter Cobra: Undulating high-speed slither surging across the battlefield.",
+   "Attack": "Spine-Spitter Cobra: Rapid volley of pressurized bone spines firing from hood ridges."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "grave_burrower",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Crypt Fiend",
+  "lore": "Massive bio-armored arachnid. Burrows deep to unleash rolling carpets of impaling seismic spikes.",
+  "analogue": "Lurker (Burrowed Seismic Wave Ambush Unit)",
+  "prompts": {
+   "Idle": "Subterranean Ambush Scorpion: one broad, flat organic scorpion of thick brown chitin, crouched low and compact: six short legs tucked close under its body, two broad pincer claws folded shut in front of its head, a spined tail curled over its back, amber glow along its back seams, seen from high above at a three-quarter angle, head toward the lower right, whole, centred, floating in evenly lit empty space, no floor, no shadow.",
+   "Walk": "Subterranean Ambush Scorpion: the same armored scorpion crawling low and heavy, its six legs stepping in turn.",
+   "Attack": "Subterranean Ambush Scorpion: it slams its spined tail down and a straight row of jagged bone spikes bursts up in a quick ripple ahead of it."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "vampire_bat_fiend",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Vampire Bat-Fiend",
+  "lore": "Aerodynamic flying predator launching serrated bouncing glaive stingers that hit up to 3 targets.",
+  "analogue": "Mutalisk (Fast Bouncing-Glaive Flying Raider)",
+  "prompts": {
+   "Idle": "Glaive Wasp: Winged predatory insectoid flyer with undulating tail and translucent fluttering wings.",
+   "Walk": "Glaive Wasp: Agile aerial banking weaving through airspace at extreme speed.",
+   "Attack": "Glaive Wasp: Tail flick launching spinning segmented bio-glaive worm projectile."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "fighting",
+   "ranged",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "dread_gargoyle",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Dread Gargoyle",
+  "lore": "Massive armored bio-flyer dominating the skies with parasitic spore blasts.",
+  "analogue": "Corruptor (Heavy Armored Anti-Air Bio-Flyer)",
+  "prompts": {
+   "Idle": "Sky Leviathan: Heavily plated bio-mechanical squid beast hovering with undulating tentacles.",
+   "Walk": "Sky Leviathan: Jet-propulsion pulse gliding through atmosphere with rhythmic contractions.",
+   "Attack": "Sky Leviathan: Spewing dense stream of parasitic spores latching onto enemy hulls."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "dread_nosferatu",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Dread Nosferatu",
+  "lore": "Colossal flying bio-carrier bombarding ground targets from extreme range with living bio-parasites.",
+  "analogue": "Brood Lord (Long-Range Flying Siege Swarm)",
+  "prompts": {
+   "Idle": "Spore Matriarch: a single manta-ray-shaped swarm beast, broad dark green chitin wings edged with glowing amber spore pods, a thin tail, two pale larvae on its belly, seen from above at a three-quarter angle, head toward the lower right, wings spread wide and motionless, the whole beast in the middle of the frame with wide margins, plain dark backdrop, lit softly from the front.",
+   "Walk": "Spore Matriarch: the same huge winged beast gliding forward in place, its broad wings rippling in slow even waves, fully visible in the middle of the frame, no other creatures.",
+   "Attack": "Spore Matriarch: the same huge winged beast flings two small pale parasite larvae from under its belly toward the lower right."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "fighting",
+   "ranged",
+   "armored",
+   "biological",
+   "massive"
+  ]
+ },
+ {
+  "slug": "abomination_behemoth",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Abomination Behemoth",
+  "lore": "Massive apex woodland colossus with enormous scything horns. Cleaves through infantry and pushes friendly units aside.",
+  "analogue": "Ultralisk (Apex Cleaving Colossus)",
+  "prompts": {
+   "Idle": "Armored Stag Behemoth: Enormous quadrupedal juggernaut with towering multi-tined kaiser scythe horns.",
+   "Walk": "Armored Stag Behemoth: Rampaging charge shoving smaller allies aside with unstoppable momentum.",
+   "Attack": "Armored Stag Behemoth: Devastating horizontal horn cleave sweeping through entire squads."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "armored",
+   "biological",
+   "massive"
+  ]
+ },
+ {
+  "slug": "vampire_matriarch",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Vampire Matriarch",
+  "lore": "Regal multi-legged bio-matron defending the grove. Spawns bio-tumors, injects larvae, and heals allies.",
+  "analogue": "Queen (Swarm Defense & Macro Commander)",
+  "prompts": {
+   "Idle": "Hive Matron: Regal multi-legged bio-matron standing vigilant with defensive talons.",
+   "Walk": "Hive Matron: Measured scuttling gait maintaining balance across uneven terrain.",
+   "Attack": "Hive Matron: Slashing ground talons followed by spitting anti-air bio-acid spines."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "ranged",
+   "caster",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "necro_acolyte",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Necromancer Acolyte",
+  "lore": "Burrowing spore caster casting immobilization fungals, neural parasite possession, and lingering Microbial Shroud.",
+  "analogue": "Infestor (Burrowing Biological Spellcaster)",
+  "prompts": {
+   "Idle": "Mycelium Shaman: Bulbous multi-eyed fungal insect with pulsating bioluminescent spore sacs.",
+   "Walk": "Mycelium Shaman: Low scuttling creep leaving subtle bioluminescent spore traces.",
+   "Attack": "Mycelium Shaman: Projecting thick emerald fungal root tendrils entangling enemy squads."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "non-fighting",
+   "caster",
+   "armored",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "spectral_lasher",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Chain Wraith",
+  "lore": "Flying aerial disruptor extending a prehensile tongue to Abduct key targets, blinding ground squads and casting toxic clouds.",
+  "analogue": "Viper (Flying Tactician with Abduct & Blinding Cloud)",
+  "prompts": {
+   "Idle": "Tongue Chameleon: Winged serpentine flyer with iridescent scales and coiled elastic bio-tongue.",
+   "Walk": "Tongue Chameleon: Sinister aerial gliding banking through cloud cover.",
+   "Attack": "Tongue Chameleon: Whipping long prehensile tongue forward to snatch enemy heavy units."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "caster",
+   "armored",
+   "biological",
+   "psionic"
+  ]
+ },
+ {
+  "slug": "soul_lantern",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Soul Lantern",
+  "lore": "Buoyant bioluminescent gas sac floating gracefully through the air, providing squad supply logistics.",
+  "analogue": "Overlord (Aerial Logistics & Supply Scout)",
+  "prompts": {
+   "Idle": "Amber Spore Balloon: Huge buoyant jellyfish-like biological gas sac drifting lazily with trailing tentacles.",
+   "Walk": "Amber Spore Balloon: Slow rhythmic gaseous pulsation gently wafting forward.",
+   "Attack": "Amber Spore Balloon: Venting harmless glowing spores into the surrounding breeze."
+  },
+  "tags": [
+   "unit",
+   "flying",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "blood_batling",
+  "kind": "unit",
+  "faction": "nocturne_coven",
+  "name": "Blood Batling",
+  "lore": "Short-lived parasite larva flung down by a Spore Matriarch, biting whatever it lands on.",
+  "analogue": "Broodling (Brood Lord spawn)",
+  "prompts": {
+   "Idle": "Brood Mite: a single small parasitic larva creature, a pale segmented grub-like body with dark chitin plates, short hooked legs and two curved needle claws at its front, crouched still and twitching, seen from above at a three-quarter angle, its front toward the lower right, whole in the middle of the frame, on a plain dark backdrop, lit softly from the front, no other creatures.",
+   "Walk": "Brood Mite: the same small parasitic larva scuttling quickly forward on its hooked legs, staying in place in the middle of the frame and fully visible, no other creatures.",
+   "Attack": "Brood Mite: the same small parasitic larva lunges and stabs forward with its two curved needle claws toward the lower right."
+  },
+  "tags": [
+   "unit",
+   "ground",
+   "fighting",
+   "melee",
+   "light",
+   "biological"
+  ]
+ },
+ {
+  "slug": "crypt_citadel",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Crypt Citadel",
+  "lore": "Primordial bio-heart of the grove spawning larvae eggs and spreading creep moss.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "vampire_keep",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Vampire Keep",
+  "lore": "Tier-2 mutated tree canopy unlocking specialized biomorphic structures.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "cathedral_of_night",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Cathedral of Night",
+  "lore": "Apex heart of the swarm unlocking Tier-3 apex mutations and level 3 bio-upgrades.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "blood_well",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Blood Well",
+  "lore": "Organic bio-funnel filtering raw subterranean vespene spores.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "graveyard_pit",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Graveyard Pit",
+  "lore": "Living cavernous womb dome enabling razor mantis metamorphosis and speed evolution.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "alchemical_ossuary",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Alchemical Ossuary",
+  "lore": "Genetic gestation organ researching melee talons, caustic spines, and hardened chitin carapace.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "bone_turret",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Bone Spine Turret",
+  "lore": "Subterranean tentacle whipping massive armor-piercing spines against ground invaders.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "gargoyle_perch",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Gargoyle Perch",
+  "lore": "Organic anti-air spire launching bio-acid spores at enemy aircraft with full detection.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "flesh_forge",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Flesh Forge",
+  "lore": "Chitinous burrow mound enabling rhino-beetle metamorphosis and subterranean adaptations.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "plague_vat",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Plague Vat",
+  "lore": "Volatile acid nursery enabling baneling tick incubation and Centrifugal Hooks.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "gargoyle_rookery",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Gargoyle Rookery",
+  "lore": "Deep thorn den enabling hydralisk metamorphosis and Nanomuscular Swell sprint.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "catacomb_shaft",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Catacomb Shaft",
+  "lore": "Subterranean spire enabling lurker metamorphosis and seismic wave tech.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "belfry_spire",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Belfry Spire",
+  "lore": "Towering organic spire enabling mutalisk and corruptor flight, and flyer upgrades.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "blood_belfry",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Blood Belfry",
+  "lore": "Colossal mutated spire enabling Brood Lord metamorphosis.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "necromancy_sanctum",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Necromancy Sanctum",
+  "lore": "Burrowing spore nursery enabling infestors, Microbial Shroud, and Hive morph.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "shadow_tunnel",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Shadow Tunnel",
+  "lore": "Global mycelial hub summoning Nydus Canals for instant subterranean army relocation.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ },
+ {
+  "slug": "abomination_vault",
+  "kind": "structure",
+  "faction": "nocturne_coven",
+  "name": "Abomination Vault",
+  "lore": "Cavernous den enabling ultralisk incubation, Chitinous Plating, and Anabolic Synthesis.",
+  "analogue": "",
+  "prompts": {},
+  "tags": [
+   "building",
+   "non-fighting",
+   "armored",
+   "biological"
+  ]
+ }
+]
