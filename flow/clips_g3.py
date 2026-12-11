@@ -7,13 +7,17 @@ C = json.load(open(K + 'clips_g3.json'))
 only = os.environ.get('ONLY')
 names = [n for n in C if not os.path.exists(V + n + '.mp4') and os.path.exists(K + 'grey/' + C[n]['frame'] + '_grey.png')]
 if only: names = [n for n in names if n in only.split(',')]
+# Clips listed for next month are never regenerated here: some were already generated and paid for.
+skip = {l.split(' |')[0] for l in open(V + 'redo_next_month.md')} if os.path.exists(V + 'redo_next_month.md') else set()
+names = [n for n in names if n not in skip]
 ORDER = ['idle', 'walk', 'attack', 'construct', 'damaged']
 names.sort(key=lambda n: ORDER.index(n.rsplit('_', 1)[1]))
 uploaded = set()
 
 def groups():
-    snap = page.locator("body").aria_snapshot()
-    return [l.split('"')[1] for l in snap.split('\n') if l.strip().startswith('- group "')]
+    # Video tiles by their thumbnail address, newest first. Flow's titles repeat (e.g. "Building glowing ..."),
+    # so only the thumbnail address identifies a video.
+    return [s.split('=')[0] for s in page.locator('img[alt="Generated video thumbnail"]').evaluate_all("els=>els.map(e=>e.getAttribute('src')||'')") if s]
 
 def pick(slot, frame):
     fn = frame + '_grey.png'
@@ -61,10 +65,11 @@ for n in names:
         while True:
             page.wait_for_timeout(10000)
             now = groups()
-            if len(now) > len(before) and now[0] not in before: break
+            # A new video is a first tile whose thumbnail address was not there before.
+            if now and now[0] not in before: break
             if time.time() - t0 > 900: raise RuntimeError("no new video")
         page.wait_for_timeout(5000)
-        page.get_by_role("group", name=now[0]).first.click(); page.wait_for_timeout(2500)
+        page.locator(f'img[alt="Generated video thumbnail"][src^="{now[0]}"]').first.click(); page.wait_for_timeout(2500)
         page.get_by_role("button", name="Download media").click(); page.wait_for_timeout(1000)
         with page.expect_download(timeout=180000) as d:
             page.get_by_role("menuitem", name="720p Original size").click()
