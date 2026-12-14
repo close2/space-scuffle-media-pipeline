@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.28 s/step
+matanyone2_haze: step 12/202, 1.79 s/step
+matanyone2_haze: step 24/202, 1.92 s/step
+matanyone2_haze: step 36/202, 2.08 s/step
+matanyone2_haze: step 48/202, 2.04 s/step
+matanyone2_haze: step 60/202, 2.06 s/step
+matanyone2_haze: step 72/202, 2.13 s/step
+matanyone2_haze: step 84/202, 2.16 s/step
+matanyone2_haze: step 96/202, 2.15 s/step
+matanyone2_haze: step 108/202, 2.17 s/step
+matanyone2_haze: step 120/202, 2.15 s/step
+matanyone2_haze: step 132/202, 2.13 s/step
+matanyone2_haze: step 144/202, 2.12 s/step
+matanyone2_haze: step 156/202, 2.13 s/step
+matanyone2_haze: step 168/202, 2.11 s/step
+matanyone2_haze: step 180/202, 2.10 s/step
+matanyone2_haze: step 192/202, 2.08 s/step
+P-1 and P-2 pass: plate set 7e157323ea8c4a60 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [130, 131, 130], tool [131, 131, 131]; decoded_sha256 3c33cec2e90cbd274673c0ef480cfb511e3f5931358534b34d6a34323c3a5fc3.
+P-3 backdrop delta 1 sRGB steps, noise 12 milli, P-5 cut subject 102 ppm at frame 40, x 752..=752, y 436..=451, P-6 stray veil 0 ppm, P-7 coverage 130..135 per mille, P-9 core hole none; diagnostics: far transparent 16 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 250148, >10m 17008, >20m 7902, >30m 3147, >50m 16, >80m 1, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/tesla_sentinel_dome_construct/7e157323ea8c4a60
+preview: /home/cl/scratch/matting-env/work/tesla_sentinel_dome_construct/preview/tesla_sentinel_dome_construct_7e157323ea8c4a60_sheet.png

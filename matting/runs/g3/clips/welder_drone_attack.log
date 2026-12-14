@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 7.11 s/step
+matanyone2_haze: step 12/202, 5.21 s/step
+matanyone2_haze: step 24/202, 5.00 s/step
+matanyone2_haze: step 36/202, 5.22 s/step
+matanyone2_haze: step 48/202, 5.29 s/step
+matanyone2_haze: step 60/202, 5.30 s/step
+matanyone2_haze: step 72/202, 5.33 s/step
+matanyone2_haze: step 84/202, 5.32 s/step
+matanyone2_haze: step 96/202, 5.25 s/step
+matanyone2_haze: step 108/202, 5.18 s/step
+matanyone2_haze: step 120/202, 5.14 s/step
+matanyone2_haze: step 132/202, 5.11 s/step
+matanyone2_haze: step 144/202, 5.07 s/step
+matanyone2_haze: step 156/202, 5.04 s/step
+matanyone2_haze: step 168/202, 5.05 s/step
+matanyone2_haze: step 180/202, 5.08 s/step
+matanyone2_haze: step 192/202, 5.11 s/step
+P-1 and P-2 pass: plate set 577f157055bc33db (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [131, 132, 132], tool [131, 132, 132]; decoded_sha256 5fa60966d2b8ca82e8e2d8ee7579f274839c211b36e01a46ec904f585c3670df.
+P-3 backdrop delta 0 sRGB steps, noise 13 milli, P-5 cut subject 16 ppm at frame 55, x 706..=708, y 558..=561, P-6 stray veil 1 ppm at frame 54, x 1257..=1263, y 688..=693, P-7 coverage 140..178 per mille, P-9 core hole 1 frames at frames 53..=53, 210..210 px, x 811..=836, y 409..=423; diagnostics: far transparent 1340 ppm, kept backdrop 2 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 195838, >10m 54630, >20m 25609, >30m 13665, >50m 1340, >80m 192, >120m 148, >200m 104
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/welder_drone_attack/577f157055bc33db
+preview: /home/cl/scratch/matting-env/work/welder_drone_attack/preview/welder_drone_attack_577f157055bc33db_sheet.png

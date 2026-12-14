@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.19 s/step
+matanyone2_haze: step 12/202, 1.47 s/step
+matanyone2_haze: step 24/202, 1.47 s/step
+matanyone2_haze: step 36/202, 1.53 s/step
+matanyone2_haze: step 48/202, 1.56 s/step
+matanyone2_haze: step 60/202, 1.59 s/step
+matanyone2_haze: step 72/202, 1.60 s/step
+matanyone2_haze: step 84/202, 1.60 s/step
+matanyone2_haze: step 96/202, 1.62 s/step
+matanyone2_haze: step 108/202, 1.62 s/step
+matanyone2_haze: step 120/202, 1.63 s/step
+matanyone2_haze: step 132/202, 1.63 s/step
+matanyone2_haze: step 144/202, 1.64 s/step
+matanyone2_haze: step 156/202, 1.64 s/step
+matanyone2_haze: step 168/202, 1.65 s/step
+matanyone2_haze: step 180/202, 1.65 s/step
+matanyone2_haze: step 192/202, 1.66 s/step
+P-1 and P-2 pass: plate set 2e78a5cbbbba1f0f (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [132, 132, 132]; decoded_sha256 a6e4befce75b22776eac4e00811e5517d86e6bcbfd2499d0d61efd735e1198f6.
+P-3 backdrop delta 0 sRGB steps, noise 14 milli, P-5 cut subject 21 ppm at frame 67, x 327..=959, y 125..=340, P-6 stray veil 0 ppm, P-7 coverage 277..278 per mille, P-9 core hole none; diagnostics: far transparent 50 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 195762, >10m 21970, >20m 7299, >30m 3430, >50m 50, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/mechanics_lab_dome_idle/2e78a5cbbbba1f0f
+preview: /home/cl/scratch/matting-env/work/mechanics_lab_dome_idle/preview/mechanics_lab_dome_idle_2e78a5cbbbba1f0f_sheet.png

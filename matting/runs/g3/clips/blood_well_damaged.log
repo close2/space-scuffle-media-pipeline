@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.32 s/step
+matanyone2_haze: step 12/202, 1.50 s/step
+matanyone2_haze: step 24/202, 1.52 s/step
+matanyone2_haze: step 36/202, 1.60 s/step
+matanyone2_haze: step 48/202, 1.64 s/step
+matanyone2_haze: step 60/202, 1.66 s/step
+matanyone2_haze: step 72/202, 1.68 s/step
+matanyone2_haze: step 84/202, 1.69 s/step
+matanyone2_haze: step 96/202, 1.71 s/step
+matanyone2_haze: step 108/202, 1.71 s/step
+matanyone2_haze: step 120/202, 1.72 s/step
+matanyone2_haze: step 132/202, 1.73 s/step
+matanyone2_haze: step 144/202, 1.73 s/step
+matanyone2_haze: step 156/202, 1.73 s/step
+matanyone2_haze: step 168/202, 1.74 s/step
+matanyone2_haze: step 180/202, 1.74 s/step
+matanyone2_haze: step 192/202, 1.74 s/step
+P-1 and P-2 pass: plate set ebaf5d35b768b948 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [131, 131, 131], tool [131, 131, 131]; decoded_sha256 e195cf29499f2abf0c175efc944ae2d7b0ec4cfa1dfa6a12da5049c91cb35ff4.
+P-3 backdrop delta 0 sRGB steps, noise 10 milli, P-5 cut subject 3 ppm at frame 44, x 540..=540, y 165..=165, P-6 stray veil 0 ppm, P-7 coverage 290..291 per mille, P-9 core hole none; diagnostics: far transparent 0 ppm, kept backdrop 8 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 151589, >10m 16171, >20m 2591, >30m 466, >50m 0, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/blood_well_damaged/ebaf5d35b768b948
+preview: /home/cl/scratch/matting-env/work/blood_well_damaged/preview/blood_well_damaged_ebaf5d35b768b948_sheet.png

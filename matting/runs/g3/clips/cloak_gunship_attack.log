@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.39 s/step
+matanyone2_haze: step 12/202, 1.57 s/step
+matanyone2_haze: step 24/202, 1.58 s/step
+matanyone2_haze: step 36/202, 1.68 s/step
+matanyone2_haze: step 48/202, 1.72 s/step
+matanyone2_haze: step 60/202, 1.74 s/step
+matanyone2_haze: step 72/202, 1.77 s/step
+matanyone2_haze: step 84/202, 1.79 s/step
+matanyone2_haze: step 96/202, 1.79 s/step
+matanyone2_haze: step 108/202, 1.80 s/step
+matanyone2_haze: step 120/202, 1.80 s/step
+matanyone2_haze: step 132/202, 1.80 s/step
+matanyone2_haze: step 144/202, 1.81 s/step
+matanyone2_haze: step 156/202, 1.81 s/step
+matanyone2_haze: step 168/202, 1.81 s/step
+matanyone2_haze: step 180/202, 1.81 s/step
+matanyone2_haze: step 192/202, 1.81 s/step
+P-1 and P-2 pass: plate set 92a17fd8de321a21 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [131, 132, 132], tool [132, 132, 132]; decoded_sha256 a3d96d97bae7ce3368b2813d57b6fd154ce708e0d14d6587e9ac55a969edf660.
+P-3 backdrop delta 1 sRGB steps, noise 12 milli, P-5 cut subject 27 ppm at frame 90, x 375..=721, y 194..=341, P-6 stray veil 9 ppm at frame 19, x 648..=661, y 568..=612, P-7 coverage 227..240 per mille, P-9 core hole 1 frames at frames 43..=43, 411..411 px, x 626..=657, y 473..=500; diagnostics: far transparent 10 ppm, kept backdrop 9 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 235289, >10m 40512, >20m 14104, >30m 6573, >50m 10, >80m 1, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/cloak_gunship_attack/92a17fd8de321a21
+preview: /home/cl/scratch/matting-env/work/cloak_gunship_attack/preview/cloak_gunship_attack_92a17fd8de321a21_sheet.png

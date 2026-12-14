@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.26 s/step
+matanyone2_haze: step 12/202, 1.47 s/step
+matanyone2_haze: step 24/202, 1.51 s/step
+matanyone2_haze: step 36/202, 1.58 s/step
+matanyone2_haze: step 48/202, 1.65 s/step
+matanyone2_haze: step 60/202, 1.68 s/step
+matanyone2_haze: step 72/202, 1.69 s/step
+matanyone2_haze: step 84/202, 1.70 s/step
+matanyone2_haze: step 96/202, 1.71 s/step
+matanyone2_haze: step 108/202, 1.72 s/step
+matanyone2_haze: step 120/202, 1.72 s/step
+matanyone2_haze: step 132/202, 1.75 s/step
+matanyone2_haze: step 144/202, 1.75 s/step
+matanyone2_haze: step 156/202, 1.76 s/step
+matanyone2_haze: step 168/202, 1.77 s/step
+matanyone2_haze: step 180/202, 1.77 s/step
+matanyone2_haze: step 192/202, 1.77 s/step
+P-1 and P-2 pass: plate set 9c596f29333c3846 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [131, 132, 132], tool [131, 132, 132]; decoded_sha256 95c6f09c86f2921389b2621bcae1bd2e41076cd02bed3945d5a9f0b37d25319b.
+P-3 backdrop delta 0 sRGB steps, noise 11 milli, P-5 cut subject 14 ppm at frame 38, x 632..=948, y 168..=627, P-6 stray veil 0 ppm, P-7 coverage 290..291 per mille, P-9 core hole none; diagnostics: far transparent 1 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 182514, >10m 30629, >20m 7867, >30m 1886, >50m 1, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/necromancy_sanctum_damaged/9c596f29333c3846
+preview: /home/cl/scratch/matting-env/work/necromancy_sanctum_damaged/preview/necromancy_sanctum_damaged_9c596f29333c3846_sheet.png

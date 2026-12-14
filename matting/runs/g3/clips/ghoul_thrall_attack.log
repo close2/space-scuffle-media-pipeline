@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.32 s/step
+matanyone2_haze: step 12/202, 1.39 s/step
+matanyone2_haze: step 24/202, 1.39 s/step
+matanyone2_haze: step 36/202, 1.45 s/step
+matanyone2_haze: step 48/202, 1.48 s/step
+matanyone2_haze: step 60/202, 1.51 s/step
+matanyone2_haze: step 72/202, 1.53 s/step
+matanyone2_haze: step 84/202, 1.55 s/step
+matanyone2_haze: step 96/202, 1.55 s/step
+matanyone2_haze: step 108/202, 1.56 s/step
+matanyone2_haze: step 120/202, 1.56 s/step
+matanyone2_haze: step 132/202, 1.55 s/step
+matanyone2_haze: step 144/202, 1.55 s/step
+matanyone2_haze: step 156/202, 1.55 s/step
+matanyone2_haze: step 168/202, 1.57 s/step
+matanyone2_haze: step 180/202, 1.57 s/step
+matanyone2_haze: step 192/202, 1.57 s/step
+P-1 and P-2 pass: plate set bc24453e7633f930 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [131, 131, 131], tool [131, 132, 131]; decoded_sha256 5bbab1fce1ae642febaa50f966a4eb71d17d37fc5878e7ec2b24b53b390d03f7.
+P-3 backdrop delta 1 sRGB steps, noise 1 milli, P-5 cut subject 508 ppm at frame 45, x 791..=1279, y 400..=718, P-6 stray veil 0 ppm, P-7 coverage 88..110 per mille, P-9 core hole none; diagnostics: far transparent 54 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 291157, >10m 34484, >20m 12351, >30m 4310, >50m 54, >80m 5, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/ghoul_thrall_attack/bc24453e7633f930
+preview: /home/cl/scratch/matting-env/work/ghoul_thrall_attack/preview/ghoul_thrall_attack_bc24453e7633f930_sheet.png

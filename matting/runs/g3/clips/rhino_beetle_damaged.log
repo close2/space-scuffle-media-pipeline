@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.31 s/step
+matanyone2_haze: step 12/202, 1.55 s/step
+matanyone2_haze: step 24/202, 1.56 s/step
+matanyone2_haze: step 36/202, 1.64 s/step
+matanyone2_haze: step 48/202, 1.68 s/step
+matanyone2_haze: step 60/202, 1.70 s/step
+matanyone2_haze: step 72/202, 1.71 s/step
+matanyone2_haze: step 84/202, 1.74 s/step
+matanyone2_haze: step 96/202, 1.74 s/step
+matanyone2_haze: step 108/202, 1.75 s/step
+matanyone2_haze: step 120/202, 1.75 s/step
+matanyone2_haze: step 132/202, 1.75 s/step
+matanyone2_haze: step 144/202, 1.75 s/step
+matanyone2_haze: step 156/202, 1.76 s/step
+matanyone2_haze: step 168/202, 1.76 s/step
+matanyone2_haze: step 180/202, 1.76 s/step
+matanyone2_haze: step 192/202, 1.77 s/step
+P-1 and P-2 pass: plate set 56017f5d140b14bb (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [131, 132, 131]; decoded_sha256 4d7445eea04ca4cec0798bda217f719efddd44a3f3b0791bdb08573d1ef73183.
+P-3 backdrop delta 1 sRGB steps, noise 1 milli, P-5 cut subject 12 ppm at frame 6, x 308..=309, y 426..=427, P-6 stray veil 0 ppm at frame 0, x 836..=847, y 605..=609, P-7 coverage 288..291 per mille, P-9 core hole none; diagnostics: far transparent 2 ppm, kept backdrop 3 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 232314, >10m 28367, >20m 5011, >30m 1165, >50m 2, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/rhino_beetle_damaged/56017f5d140b14bb
+preview: /home/cl/scratch/matting-env/work/rhino_beetle_damaged/preview/rhino_beetle_damaged_56017f5d140b14bb_sheet.png

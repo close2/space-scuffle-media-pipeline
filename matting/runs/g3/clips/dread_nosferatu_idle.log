@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.27 s/step
+matanyone2_haze: step 12/202, 1.35 s/step
+matanyone2_haze: step 24/202, 1.38 s/step
+matanyone2_haze: step 36/202, 1.44 s/step
+matanyone2_haze: step 48/202, 1.48 s/step
+matanyone2_haze: step 60/202, 1.50 s/step
+matanyone2_haze: step 72/202, 1.52 s/step
+matanyone2_haze: step 84/202, 1.54 s/step
+matanyone2_haze: step 96/202, 1.55 s/step
+matanyone2_haze: step 108/202, 1.56 s/step
+matanyone2_haze: step 120/202, 1.57 s/step
+matanyone2_haze: step 132/202, 1.57 s/step
+matanyone2_haze: step 144/202, 1.57 s/step
+matanyone2_haze: step 156/202, 1.58 s/step
+matanyone2_haze: step 168/202, 1.58 s/step
+matanyone2_haze: step 180/202, 1.58 s/step
+matanyone2_haze: step 192/202, 1.58 s/step
+P-1 and P-2 pass: plate set ba7e6053ef20e25b (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [132, 132, 132]; decoded_sha256 3be0bd9c8cfe327a78edbe27b9dffe02a4bf9439b5947180ec441c53f888e0fe.
+P-3 backdrop delta 0 sRGB steps, noise 0 milli, P-5 cut subject 24 ppm at frame 95, x 204..=1071, y 304..=495, P-6 stray veil 0 ppm, P-7 coverage 219..283 per mille, P-9 core hole none; diagnostics: far transparent 2 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 214119, >10m 45728, >20m 3612, >30m 361, >50m 2, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/dread_nosferatu_idle/ba7e6053ef20e25b
+preview: /home/cl/scratch/matting-env/work/dread_nosferatu_idle/preview/dread_nosferatu_idle_ba7e6053ef20e25b_sheet.png

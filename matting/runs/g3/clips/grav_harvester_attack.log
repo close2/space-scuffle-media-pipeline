@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.14 s/step
+matanyone2_haze: step 12/202, 1.33 s/step
+matanyone2_haze: step 24/202, 1.33 s/step
+matanyone2_haze: step 36/202, 1.37 s/step
+matanyone2_haze: step 48/202, 1.39 s/step
+matanyone2_haze: step 60/202, 1.42 s/step
+matanyone2_haze: step 72/202, 1.43 s/step
+matanyone2_haze: step 84/202, 1.44 s/step
+matanyone2_haze: step 96/202, 1.45 s/step
+matanyone2_haze: step 108/202, 1.45 s/step
+matanyone2_haze: step 120/202, 1.46 s/step
+matanyone2_haze: step 132/202, 1.46 s/step
+matanyone2_haze: step 144/202, 1.48 s/step
+matanyone2_haze: step 156/202, 1.49 s/step
+matanyone2_haze: step 168/202, 1.49 s/step
+matanyone2_haze: step 180/202, 1.49 s/step
+matanyone2_haze: step 192/202, 1.49 s/step
+P-1 and P-2 pass: plate set 93e8e519ef3944cc (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [130, 130, 130], tool [130, 130, 130]; decoded_sha256 c1b91508c8ad622bbdeeb0eb5afe850dd70c40969b41998a299110b03b202101.
+P-3 backdrop delta 0 sRGB steps, noise 6 milli, P-5 cut subject 38 ppm at frame 55, x 1121..=1202, y 621..=676, P-6 stray veil 0 ppm, P-7 coverage 187..226 per mille, P-9 core hole 23 frames at frames 22..=44, 215..687 px, x 508..=674, y 211..=380; diagnostics: far transparent 17 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 88406, >10m 33021, >20m 14578, >30m 5468, >50m 17, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/grav_harvester_attack/93e8e519ef3944cc
+preview: /home/cl/scratch/matting-env/work/grav_harvester_attack/preview/grav_harvester_attack_93e8e519ef3944cc_sheet.png

@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.01 s/step
+matanyone2_haze: step 12/202, 1.61 s/step
+matanyone2_haze: step 24/202, 1.59 s/step
+matanyone2_haze: step 36/202, 1.63 s/step
+matanyone2_haze: step 48/202, 1.65 s/step
+matanyone2_haze: step 60/202, 1.68 s/step
+matanyone2_haze: step 72/202, 1.69 s/step
+matanyone2_haze: step 84/202, 1.71 s/step
+matanyone2_haze: step 96/202, 1.72 s/step
+matanyone2_haze: step 108/202, 1.73 s/step
+matanyone2_haze: step 120/202, 1.72 s/step
+matanyone2_haze: step 132/202, 1.72 s/step
+matanyone2_haze: step 144/202, 1.73 s/step
+matanyone2_haze: step 156/202, 1.73 s/step
+matanyone2_haze: step 168/202, 1.74 s/step
+matanyone2_haze: step 180/202, 1.75 s/step
+matanyone2_haze: step 192/202, 1.76 s/step
+P-1 and P-2 pass: plate set 34fd07121d637b1b (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [131, 132, 132], tool [132, 132, 132]; decoded_sha256 f1766768c5d212dbf8f767f04c3c90d67bbe1727466ecda2b039e2ccf439ba50.
+P-3 backdrop delta 1 sRGB steps, noise 10 milli, P-5 cut subject 10 ppm at frame 37, x 576..=697, y 72..=127, P-6 stray veil 0 ppm, P-7 coverage 281..304 per mille, P-9 core hole none; diagnostics: far transparent 14 ppm, kept backdrop 1 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 199910, >10m 27312, >20m 8132, >30m 2579, >50m 14, >80m 9, >120m 6, >200m 3
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/prismatic_saucer_attack/34fd07121d637b1b
+preview: /home/cl/scratch/matting-env/work/prismatic_saucer_attack/preview/prismatic_saucer_attack_34fd07121d637b1b_sheet.png

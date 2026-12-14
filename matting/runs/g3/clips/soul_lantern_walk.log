@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.37 s/step
+matanyone2_haze: step 12/202, 1.89 s/step
+matanyone2_haze: step 24/202, 2.18 s/step
+matanyone2_haze: step 36/202, 2.27 s/step
+matanyone2_haze: step 48/202, 2.17 s/step
+matanyone2_haze: step 60/202, 2.11 s/step
+matanyone2_haze: step 72/202, 2.07 s/step
+matanyone2_haze: step 84/202, 2.04 s/step
+matanyone2_haze: step 96/202, 2.08 s/step
+matanyone2_haze: step 108/202, 2.06 s/step
+matanyone2_haze: step 120/202, 2.04 s/step
+matanyone2_haze: step 132/202, 2.05 s/step
+matanyone2_haze: step 144/202, 2.02 s/step
+matanyone2_haze: step 156/202, 2.00 s/step
+matanyone2_haze: step 168/202, 2.01 s/step
+matanyone2_haze: step 180/202, 2.02 s/step
+matanyone2_haze: step 192/202, 2.02 s/step
+P-1 and P-2 pass: plate set c60710d61bb495bc (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [130, 131, 130], tool [130, 130, 130]; decoded_sha256 608eb081c033fd5572062749ccd25a6967a55811c077c8a83d7a98de1b8e2607.
+P-3 backdrop delta 1 sRGB steps, noise 6 milli, P-5 cut subject 49 ppm at frame 11, x 275..=949, y 96..=551, P-6 stray veil 0 ppm, P-7 coverage 198..234 per mille, P-9 core hole 7 frames at frames 20..=26, 235..378 px, x 522..=575, y 403..=433; diagnostics: far transparent 9163 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 123166, >10m 57235, >20m 29578, >30m 19059, >50m 9163, >80m 5537, >120m 14, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/soul_lantern_walk/c60710d61bb495bc
+preview: /home/cl/scratch/matting-env/work/soul_lantern_walk/preview/soul_lantern_walk_c60710d61bb495bc_sheet.png

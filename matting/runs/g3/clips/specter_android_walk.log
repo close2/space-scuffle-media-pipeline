@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.37 s/step
+matanyone2_haze: step 12/202, 1.70 s/step
+matanyone2_haze: step 24/202, 1.66 s/step
+matanyone2_haze: step 36/202, 1.69 s/step
+matanyone2_haze: step 48/202, 1.73 s/step
+matanyone2_haze: step 60/202, 1.73 s/step
+matanyone2_haze: step 72/202, 1.73 s/step
+matanyone2_haze: step 84/202, 1.74 s/step
+matanyone2_haze: step 96/202, 1.75 s/step
+matanyone2_haze: step 108/202, 1.76 s/step
+matanyone2_haze: step 120/202, 1.77 s/step
+matanyone2_haze: step 132/202, 1.77 s/step
+matanyone2_haze: step 144/202, 1.77 s/step
+matanyone2_haze: step 156/202, 1.77 s/step
+matanyone2_haze: step 168/202, 1.76 s/step
+matanyone2_haze: step 180/202, 1.76 s/step
+matanyone2_haze: step 192/202, 1.76 s/step
+P-1 and P-2 pass: plate set 73d62ddf91036922 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [132, 132, 132]; decoded_sha256 cf1a5207dacc2a5a68e8286aafd9510bbe245845c5cae539fa9112ab7370ec3e.
+P-3 backdrop delta 0 sRGB steps, noise 0 milli, P-5 cut subject 58 ppm at frame 22, x 465..=749, y 606..=631, P-6 stray veil 0 ppm at frame 0, x 496..=496, y 475..=475, P-7 coverage 103..118 per mille, P-9 core hole 3 frames at frames 69..=71, 210..261 px, x 670..=696, y 507..=543; diagnostics: far transparent 120 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 105736, >10m 16709, >20m 3504, >30m 1197, >50m 120, >80m 89, >120m 58, >200m 19
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/specter_android_walk/73d62ddf91036922
+preview: /home/cl/scratch/matting-env/work/specter_android_walk/preview/specter_android_walk_73d62ddf91036922_sheet.png

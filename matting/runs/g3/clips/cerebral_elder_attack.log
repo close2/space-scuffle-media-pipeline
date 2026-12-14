@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.12 s/step
+matanyone2_haze: step 12/202, 1.41 s/step
+matanyone2_haze: step 24/202, 1.50 s/step
+matanyone2_haze: step 36/202, 1.54 s/step
+matanyone2_haze: step 48/202, 1.56 s/step
+matanyone2_haze: step 60/202, 1.59 s/step
+matanyone2_haze: step 72/202, 1.60 s/step
+matanyone2_haze: step 84/202, 1.61 s/step
+matanyone2_haze: step 96/202, 1.63 s/step
+matanyone2_haze: step 108/202, 1.65 s/step
+matanyone2_haze: step 120/202, 1.65 s/step
+matanyone2_haze: step 132/202, 1.66 s/step
+matanyone2_haze: step 144/202, 1.67 s/step
+matanyone2_haze: step 156/202, 1.68 s/step
+matanyone2_haze: step 168/202, 1.68 s/step
+matanyone2_haze: step 180/202, 1.69 s/step
+matanyone2_haze: step 192/202, 1.70 s/step
+P-1 and P-2 pass: plate set 9a9fbc638b081e8a (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [131, 132, 132], tool [132, 132, 132]; decoded_sha256 0ef1b7e6ff6f7d123fe62c096d764185afc36d8cd0cf223d0718caac05749806.
+P-3 backdrop delta 1 sRGB steps, noise 13 milli, P-5 cut subject 50 ppm at frame 44, x 460..=711, y 353..=621, P-6 stray veil 0 ppm, P-7 coverage 129..154 per mille, P-9 core hole 4 frames at frames 45..=48, 268..533 px, x 710..=739, y 347..=404; diagnostics: far transparent 44 ppm, kept backdrop 1 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 207251, >10m 49899, >20m 23633, >30m 9769, >50m 44, >80m 25, >120m 15, >200m 8
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/cerebral_elder_attack/9a9fbc638b081e8a
+preview: /home/cl/scratch/matting-env/work/cerebral_elder_attack/preview/cerebral_elder_attack_9a9fbc638b081e8a_sheet.png
