@@ -15,9 +15,9 @@
   "prompt": "The Welder Drone flies fast forward toward the lower right while holding its place in the frame, body pitched forward, a small soft steady exhaust glow at the rear (dim, never a flash), faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "welder_drone_attack": {
-  "frame": "welder_drone_attack",
+  "frame": "welder_drone_idle",
   "faction": "automaton_directorate",
-  "prompt": "The Welder Drone strikes at close range toward the lower right: a bright electric cyan-white impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+  "prompt": "The Welder Drone strikes at close range toward the lower right: a bright electric cyan-white impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright electric cyan-white flash is the clearest thing in the clip. Every spark and the whole flash stay well inside the frame, far from the frame edges, and fade out completely. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "pulse_bot_idle": {
   "frame": "pulse_bot_idle",
@@ -35,7 +35,7 @@
   "prompt": "The Aegis Pulse Bot moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "pulse_bot_attack": {
-  "frame": "pulse_bot_attack",
+  "frame": "pulse_bot_idle",
   "faction": "automaton_directorate",
   "prompt": "The Aegis Pulse Bot fires toward the lower right: a bright electric cyan-white muzzle flash and a projectile glowing electric cyan-white leave its weapon within the first few frames, a short recoil, then it fires again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -55,7 +55,7 @@
   "prompt": "The Bombardier Rhino-Beetle moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "rhino_beetle_attack": {
-  "frame": "rhino_beetle_attack",
+  "frame": "rhino_beetle_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Bombardier Rhino-Beetle fires toward the lower right: a bright acid-green muzzle flash and a projectile glowing acid-green leave its weapon within the first few frames, a short recoil, then it fires again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -75,7 +75,7 @@
   "prompt": "The Psi-Blade Grey moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "psi_grey_attack": {
-  "frame": "psi_grey_attack",
+  "frame": "psi_grey_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Psi-Blade Grey strikes at close range toward the lower right: a bright violet impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -95,7 +95,7 @@
   "prompt": "The Railgun Crawler moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "railgun_crawler_attack": {
-  "frame": "railgun_crawler_attack",
+  "frame": "railgun_crawler_idle",
   "faction": "automaton_directorate",
   "prompt": "The Railgun Crawler fires toward the lower right: a bright electric cyan-white muzzle flash and a projectile glowing electric cyan-white leave its weapon within the first few frames, a short recoil, then it fires again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -130,7 +130,7 @@
   "prompt": "The Shock Golem moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "shock_golem_attack": {
-  "frame": "shock_golem_attack",
+  "frame": "shock_golem_idle",
   "faction": "automaton_directorate",
   "prompt": "The Shock Golem fires toward the lower right: a bright electric cyan-white muzzle flash and a projectile glowing electric cyan-white leave its weapon within the first few frames, a short recoil, then it fires again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -150,7 +150,7 @@
   "prompt": "The Thruster Hound moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "jet_jumper_attack": {
-  "frame": "jet_jumper_attack",
+  "frame": "jet_jumper_idle",
   "faction": "automaton_directorate",
   "prompt": "The Thruster Hound fires toward the lower right: a bright electric cyan-white muzzle flash and a projectile glowing electric cyan-white leave its weapon within the first few frames, a short recoil, then it fires again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -170,7 +170,7 @@
   "prompt": "The Null-Wave Android moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "specter_android_attack": {
-  "frame": "specter_android_attack",
+  "frame": "specter_android_idle",
   "faction": "automaton_directorate",
   "prompt": "The Null-Wave Android fires toward the lower right: a bright electric cyan-white muzzle flash and a projectile glowing electric cyan-white leave its weapon within the first few frames, a short recoil, then it fires again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -190,7 +190,7 @@
   "prompt": "The Pyre Outrider moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "napalm_wheeler_attack": {
-  "frame": "napalm_wheeler_attack",
+  "frame": "napalm_wheeler_idle",
   "faction": "automaton_directorate",
   "prompt": "The Pyre Outrider fires toward the lower right: a bright electric cyan-white muzzle flash and a projectile glowing electric cyan-white leave its weapon within the first few frames, a short recoil, then it fires again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -210,7 +210,7 @@
   "prompt": "The Titan AA-Walker moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "colossus_mech_attack": {
-  "frame": "colossus_mech_attack",
+  "frame": "colossus_mech_idle",
   "faction": "automaton_directorate",
   "prompt": "The Titan AA-Walker fires toward the lower right: a bright electric cyan-white muzzle flash and a projectile glowing electric cyan-white leave its weapon within the first few frames, a short recoil, then it fires again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -275,7 +275,7 @@
   "prompt": "The Cloak Gunship flies fast forward toward the lower right while holding its place in the frame, body pitched forward, a small soft steady exhaust glow at the rear (dim, never a flash), faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "cloak_gunship_attack": {
-  "frame": "cloak_gunship_attack",
+  "frame": "cloak_gunship_idle",
   "faction": "automaton_directorate",
   "prompt": "The Cloak Gunship fires toward the lower right: a bright electric cyan-white muzzle flash and a projectile glowing electric cyan-white leave its weapon within the first few frames, a short recoil, then it fires again. The bright electric cyan-white flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -310,7 +310,7 @@
   "prompt": "The Levitation Drone flies fast forward toward the lower right while holding its place in the frame, body pitched forward, a small soft steady exhaust glow at the rear (dim, never a flash), faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "grav_harvester_attack": {
-  "frame": "grav_harvester_attack",
+  "frame": "grav_harvester_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Levitation Drone strikes at close range toward the lower right: a bright violet impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -330,7 +330,7 @@
   "prompt": "The Phase Tripod moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "warp_strider_attack": {
-  "frame": "warp_strider_attack",
+  "frame": "warp_strider_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Phase Tripod fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -350,7 +350,7 @@
   "prompt": "The Force-Matrix Grey flies fast forward toward the lower right while holding its place in the frame, body pitched forward, a small soft steady exhaust glow at the rear (dim, never a flash), faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "prism_weaver_attack": {
-  "frame": "prism_weaver_attack",
+  "frame": "prism_weaver_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Force-Matrix Grey fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -370,7 +370,7 @@
   "prompt": "The Astral Projecting Grey flies fast forward toward the lower right while holding its place in the frame, wings beating in strong thrusting strokes, faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "astral_vagrant_attack": {
-  "frame": "astral_vagrant_attack",
+  "frame": "astral_vagrant_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Astral Projecting Grey fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -390,7 +390,7 @@
   "prompt": "The Mind-Storm Elder flies fast forward toward the lower right while holding its place in the frame, wings beating in strong thrusting strokes, faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "cerebral_elder_attack": {
-  "frame": "cerebral_elder_attack",
+  "frame": "cerebral_elder_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Mind-Storm Elder fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -410,7 +410,7 @@
   "prompt": "The Cloaked Abductor moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "shadow_visitor_attack": {
-  "frame": "shadow_visitor_attack",
+  "frame": "shadow_visitor_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Cloaked Abductor strikes at close range toward the lower right: a bright violet impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -430,7 +430,7 @@
   "prompt": "The Hardened Shield Walker moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "void_goliath_attack": {
-  "frame": "void_goliath_attack",
+  "frame": "void_goliath_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Hardened Shield Walker fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -450,7 +450,7 @@
   "prompt": "The Thermal Tripod moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "tripod_annihilator_attack": {
-  "frame": "tripod_annihilator_attack",
+  "frame": "tripod_annihilator_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Thermal Tripod fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -500,7 +500,7 @@
   "prompt": "The Prismatic Saucer flies fast forward toward the lower right while holding its place in the frame, body pitched forward, a small soft steady exhaust glow at the rear (dim, never a flash), faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "prismatic_saucer_attack": {
-  "frame": "prismatic_saucer_attack",
+  "frame": "prismatic_saucer_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Prismatic Saucer fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -520,7 +520,7 @@
   "prompt": "The Mothership Carrier flies fast forward toward the lower right while holding its place in the frame, body pitched forward, a small soft steady exhaust glow at the rear (dim, never a flash), faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "mothership_carrier_attack": {
-  "frame": "mothership_carrier_attack",
+  "frame": "mothership_carrier_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Mothership Carrier fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -540,7 +540,7 @@
   "prompt": "The Saucer Interceptor flies fast forward toward the lower right while holding its place in the frame, body pitched forward, a small soft steady exhaust glow at the rear (dim, never a flash), faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "saucer_interceptor_attack": {
-  "frame": "saucer_interceptor_attack",
+  "frame": "saucer_interceptor_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Saucer Interceptor fires toward the lower right: a bright violet muzzle flash and a projectile glowing violet leave its weapon within the first few frames, a short recoil, then it fires again. The bright violet flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -560,7 +560,7 @@
   "prompt": "The Forager Ant moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "nectar_worker_attack": {
-  "frame": "nectar_worker_attack",
+  "frame": "nectar_worker_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Forager Ant strikes at close range toward the lower right: a bright acid-green impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -580,7 +580,7 @@
   "prompt": "The Razor Mantis moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "razor_mantis_attack": {
-  "frame": "razor_mantis_attack",
+  "frame": "razor_mantis_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Razor Mantis strikes at close range toward the lower right: a bright acid-green impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -600,7 +600,7 @@
   "prompt": "The Acid-Burst Beetle moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "volatile_tick_attack": {
-  "frame": "volatile_tick_attack",
+  "frame": "volatile_tick_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Acid-Burst Beetle strikes at close range toward the lower right: a bright acid-green impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -620,7 +620,7 @@
   "prompt": "The Bile-Artillery Beetle moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "mortar_stag_attack": {
-  "frame": "mortar_stag_attack",
+  "frame": "mortar_stag_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Bile-Artillery Beetle fires toward the lower right: a bright acid-green muzzle flash and a projectile glowing acid-green leave its weapon within the first few frames, a short recoil, then it fires again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -640,7 +640,7 @@
   "prompt": "The Spine-Spitter Cobra moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "thorn_viper_attack": {
-  "frame": "thorn_viper_attack",
+  "frame": "thorn_viper_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Spine-Spitter Cobra fires toward the lower right: a bright acid-green muzzle flash and a projectile glowing acid-green leave its weapon within the first few frames, a short recoil, then it fires again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -675,7 +675,7 @@
   "prompt": "The Glaive Wasp flies fast forward toward the lower right while holding its place in the frame, wings beating in strong thrusting strokes, faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "sonic_bat_attack": {
-  "frame": "sonic_bat_attack",
+  "frame": "sonic_bat_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Glaive Wasp fires toward the lower right: a bright acid-green muzzle flash and a projectile glowing acid-green leave its weapon within the first few frames, a short recoil, then it fires again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -710,7 +710,7 @@
   "prompt": "The Spore Matriarch flies fast forward toward the lower right while holding its place in the frame, wings beating in strong thrusting strokes, faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "spore_matriarch_attack": {
-  "frame": "spore_matriarch_attack",
+  "frame": "spore_matriarch_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Spore Matriarch fires toward the lower right: a bright acid-green muzzle flash and a projectile glowing acid-green leave its weapon within the first few frames, a short recoil, then it fires again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -730,7 +730,7 @@
   "prompt": "The Armored Stag Behemoth moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "stag_behemoth_attack": {
-  "frame": "stag_behemoth_attack",
+  "frame": "stag_behemoth_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Armored Stag Behemoth strikes at close range toward the lower right: a bright acid-green impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -750,7 +750,7 @@
   "prompt": "The Hive Matron moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "hive_matron_attack": {
-  "frame": "hive_matron_attack",
+  "frame": "hive_matron_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Hive Matron fires toward the lower right: a bright acid-green muzzle flash and a projectile glowing acid-green leave its weapon within the first few frames, a short recoil, then it fires again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -815,7 +815,7 @@
   "prompt": "The Brood Mite moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "brood_mite_attack": {
-  "frame": "brood_mite_attack",
+  "frame": "brood_mite_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Brood Mite strikes at close range toward the lower right: a bright acid-green impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright acid-green flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1675,7 +1675,7 @@
   "prompt": "The Bone Juggernaut moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "bone_juggernaut_attack": {
-  "frame": "bone_juggernaut_attack",
+  "frame": "bone_juggernaut_idle",
   "faction": "nocturne_coven",
   "prompt": "The Bone Juggernaut fires toward the lower right: a bright blood-red muzzle flash and a projectile glowing blood-red leave its weapon within the first few frames, a short recoil, then it fires again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1695,7 +1695,7 @@
   "prompt": "The Ghoul Thrall moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "ghoul_thrall_attack": {
-  "frame": "ghoul_thrall_attack",
+  "frame": "ghoul_thrall_idle",
   "faction": "nocturne_coven",
   "prompt": "The Ghoul Thrall strikes at close range toward the lower right: a bright blood-red impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1715,7 +1715,7 @@
   "prompt": "The Feral Ghoul moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "crypt_stalker_attack": {
-  "frame": "crypt_stalker_attack",
+  "frame": "crypt_stalker_idle",
   "faction": "nocturne_coven",
   "prompt": "The Feral Ghoul strikes at close range toward the lower right: a bright blood-red impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1735,7 +1735,7 @@
   "prompt": "The Blighted Bloater moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "blighted_bloater_attack": {
-  "frame": "blighted_bloater_attack",
+  "frame": "blighted_bloater_idle",
   "faction": "nocturne_coven",
   "prompt": "The Blighted Bloater strikes at close range toward the lower right: a bright blood-red impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1755,7 +1755,7 @@
   "prompt": "The Plague Mortar moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "necro_mortar_attack": {
-  "frame": "necro_mortar_attack",
+  "frame": "necro_mortar_idle",
   "faction": "nocturne_coven",
   "prompt": "The Plague Mortar fires toward the lower right: a bright blood-red muzzle flash and a projectile glowing blood-red leave its weapon within the first few frames, a short recoil, then it fires again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1775,7 +1775,7 @@
   "prompt": "The Gargoyle Fiend moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "blood_spitter_attack": {
-  "frame": "blood_spitter_attack",
+  "frame": "blood_spitter_idle",
   "faction": "nocturne_coven",
   "prompt": "The Gargoyle Fiend fires toward the lower right: a bright blood-red muzzle flash and a projectile glowing blood-red leave its weapon within the first few frames, a short recoil, then it fires again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1810,7 +1810,7 @@
   "prompt": "The Vampire Bat-Fiend flies fast forward toward the lower right while holding its place in the frame, wings beating in strong thrusting strokes, faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "vampire_bat_fiend_attack": {
-  "frame": "vampire_bat_fiend_attack",
+  "frame": "vampire_bat_fiend_idle",
   "faction": "nocturne_coven",
   "prompt": "The Vampire Bat-Fiend fires toward the lower right: a bright blood-red muzzle flash and a projectile glowing blood-red leave its weapon within the first few frames, a short recoil, then it fires again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1827,7 +1827,7 @@
  "dread_gargoyle_walk": {
   "frame": "dread_gargoyle_walk",
   "faction": "nocturne_coven",
-  "prompt": "The Dread Gargoyle flies fast forward toward the lower right while holding its place in the frame, wings beating in strong thrusting strokes, faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+  "prompt": "The Dread Gargoyle flies fast forward toward the lower right while holding its place in the frame, wings beating in strong thrusting strokes. No speed lines, no air streaks, no motion lines anywhere in the background. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "dread_nosferatu_idle": {
   "frame": "dread_nosferatu_idle",
@@ -1845,7 +1845,7 @@
   "prompt": "The Dread Nosferatu flies fast forward toward the lower right while holding its place in the frame, wings beating in strong thrusting strokes, faint air streaks rushing backward. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "dread_nosferatu_attack": {
-  "frame": "dread_nosferatu_attack",
+  "frame": "dread_nosferatu_idle",
   "faction": "nocturne_coven",
   "prompt": "The Dread Nosferatu fires toward the lower right: a bright blood-red muzzle flash and a projectile glowing blood-red leave its weapon within the first few frames, a short recoil, then it fires again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1865,7 +1865,7 @@
   "prompt": "The Abomination Behemoth moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "abomination_behemoth_attack": {
-  "frame": "abomination_behemoth_attack",
+  "frame": "abomination_behemoth_idle",
   "faction": "nocturne_coven",
   "prompt": "The Abomination Behemoth strikes at close range toward the lower right: a bright blood-red impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1885,7 +1885,7 @@
   "prompt": "The Vampire Matriarch moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "vampire_matriarch_attack": {
-  "frame": "vampire_matriarch_attack",
+  "frame": "vampire_matriarch_idle",
   "faction": "nocturne_coven",
   "prompt": "The Vampire Matriarch fires toward the lower right: a bright blood-red muzzle flash and a projectile glowing blood-red leave its weapon within the first few frames, a short recoil, then it fires again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
@@ -1950,7 +1950,7 @@
   "prompt": "The Blood Batling moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
  "blood_batling_attack": {
-  "frame": "blood_batling_attack",
+  "frame": "blood_batling_idle",
   "faction": "nocturne_coven",
   "prompt": "The Blood Batling strikes at close range toward the lower right: a bright blood-red impact flash right in front of it within the first few frames, then it pulls back and strikes again. The bright blood-red flash is the clearest thing in the clip. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  },
