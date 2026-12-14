@@ -1,0 +1,6 @@
+# Grey-flattened start frames (not stored)
+
+Flow received each clip's start/end frame as `<keyframe>_grey.png`: the RGBA keyframe in this folder composited
+onto opaque #808080 by `flow/flatten_g3.py`. The 399 flattened files (754 MB) are not committed because they are
+fully reproducible: re-running the script on these keyframes gives pixel-identical images (checked 2026-12-14 for
+all 399). `grey_flattened.sha256` lists the SHA-256 of the exact PNG files that were uploaded.
