@@ -465,3 +465,6 @@ REDO_DONE
 ok(redo) pulse_bot_idle 401s
 ok(redo) pulse_bot_walk 406s
 REDO_DONE
+ok(redo) flying_saucer_attack 1096s
+ok(redo) grav_harvester_cast 1087s
+REDO_DONE

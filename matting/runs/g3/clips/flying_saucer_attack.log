@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 5.25 s/step
+matanyone2_haze: step 12/202, 4.32 s/step
+matanyone2_haze: step 24/202, 4.82 s/step
+matanyone2_haze: step 36/202, 4.97 s/step
+matanyone2_haze: step 48/202, 5.04 s/step
+matanyone2_haze: step 60/202, 5.11 s/step
+matanyone2_haze: step 72/202, 5.15 s/step
+matanyone2_haze: step 84/202, 5.17 s/step
+matanyone2_haze: step 96/202, 5.23 s/step
+matanyone2_haze: step 108/202, 5.22 s/step
+matanyone2_haze: step 120/202, 5.22 s/step
+matanyone2_haze: step 132/202, 5.23 s/step
+matanyone2_haze: step 144/202, 5.22 s/step
+matanyone2_haze: step 156/202, 5.21 s/step
+matanyone2_haze: step 168/202, 5.22 s/step
+matanyone2_haze: step 180/202, 5.23 s/step
+matanyone2_haze: step 192/202, 5.24 s/step
+P-1 and P-2 pass: plate set d3ab840ed2a0470c (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [130, 130, 130], tool [130, 130, 130]; decoded_sha256 f3d0e69851803d4e4c35fff1511a6d2a85a1e232b9c9a6e9593ed8469fcf7533.
+P-3 backdrop delta 0 sRGB steps, noise 3 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 233..250 per mille, P-9 core hole none; diagnostics: far transparent 110 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 105937, >10m 36511, >20m 13269, >30m 3664, >50m 110, >80m 75, >120m 48, >200m 25
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/flying_saucer_attack/d3ab840ed2a0470c
+preview: /home/cl/scratch/matting-env/work/flying_saucer_attack/preview/flying_saucer_attack_d3ab840ed2a0470c_sheet.png
