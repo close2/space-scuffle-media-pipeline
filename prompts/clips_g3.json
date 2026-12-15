@@ -2208,5 +2208,20 @@
   "frame": "abomination_vault_construct",
   "faction": "nocturne_coven",
   "prompt": "The unfinished building stays half built and keeps its shape: construction continues slowly but never finishes (half raised from the earth). Construction activity only, nothing is produced or launched. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "sky_bastion_attack": {
+  "frame": "sky_bastion_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Sky Bastion fires toward the lower right: a bright orange-white muzzle flash and two glowing missiles leave its launchers within the first few frames and fly off toward the lower right, a short recoil, then it fires again. The bright orange-white flash is the clearest thing in the clip. Every flash, spark and missile trail stays well inside the frame or leaves it cleanly toward the lower right. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vector_interceptor_attack": {
+  "frame": "vector_interceptor_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Vector Interceptor fires toward the lower right: a bright orange-white muzzle flash and two glowing heavy torpedo missiles leave its launchers within the first few frames and fly off toward the lower right, a short recoil, then it fires again. The bright orange-white flash is the clearest thing in the clip. Every flash, spark and missile trail stays well inside the frame or leaves it cleanly toward the lower right. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "welder_drone_cast": {
+  "frame": "welder_drone_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Welder Drone repairs at close range toward the lower right: its welding tool reaches forward and a steady bright cyan-white welding arc with small sparks glows right at the tool tip, pulses a few times, then it pulls back and welds again. It never fires: no projectiles. The bright cyan-white welding arc is the clearest thing in the clip. Every spark stays well inside the frame, far from the frame edges, and fades out completely. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  }
 }

@@ -458,3 +458,10 @@ ok(redo) dread_gargoyle_walk 726s
 ok(redo) welder_drone_attack 1108s
 ok(redo) prism_weaver_attack 1508s
 REDO_DONE
+ok(redo) sky_bastion_attack 1311s
+ok(redo) vector_interceptor_attack 1112s
+ok(redo) welder_drone_cast 374s
+REDO_DONE
+ok(redo) pulse_bot_idle 401s
+ok(redo) pulse_bot_walk 406s
+REDO_DONE
