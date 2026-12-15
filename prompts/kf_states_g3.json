@@ -1226,5 +1226,29 @@
  "abomination_vault_damaged": {
   "ref": "abomination_vault_idle",
   "prompt": "The same Abomination Vault as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But battle-damaged: cracked stone and bone, bleeding blood-red embers from the cracks, small fires and dark smoke. Same pose as the reference. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "soul_ferry_walk": {
+  "ref": "soul_ferry_idle",
+  "prompt": "The same Soul Ferry as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying forward toward the lower right: body pitched slightly forward, the hanging bone cage swinging back a little, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "crypt_grub_walk": {
+  "ref": "crypt_grub_idle",
+  "prompt": "The same Crypt Grub as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now crawling forward toward the lower right: body stretched forward, its segments bunched behind and its front reaching forward. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "dread_nosferatu_shroud_walk": {
+  "ref": "dread_nosferatu_shroud_idle",
+  "prompt": "The same Nosferatu Shroud as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now drifting forward toward the lower right: the cocoon tilted slightly forward. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "soul_ferry_shroud_walk": {
+  "ref": "soul_ferry_shroud_idle",
+  "prompt": "The same Soul Ferry Shroud as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now drifting forward toward the lower right: the cocoon tilted slightly forward. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "grave_cairn_construct": {
+  "ref": "grave_cairn_idle",
+  "prompt": "The same Grave Cairn as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "shadow_maw_construct": {
+  "ref": "shadow_maw_idle",
+  "prompt": "The same Shadow Maw as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
  }
 }

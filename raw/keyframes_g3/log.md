@@ -419,3 +419,22 @@ shadow_tunnel_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | te
 shadow_tunnel_damaged.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + shadow_tunnel_idle.png ingredient | 52s
 abomination_vault_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + abomination_vault_idle.png ingredient | 81s
 abomination_vault_damaged.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + abomination_vault_idle.png ingredient | 52s
+soul_ferry_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 35s
+crypt_grub_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 36s
+burial_shroud_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 52s
+blighted_bloater_shroud_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 36s
+necro_mortar_shroud_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 50s
+grave_burrower_shroud_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 40s
+dread_nosferatu_shroud_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 41s
+soul_ferry_shroud_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 40s
+grave_cairn_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 35s
+shadow_maw_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 35s
+blighted_bloater_shroud_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 41s
+necro_mortar_shroud_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 40s
+(2026-12-15: the first blighted_bloater_shroud_idle.png and necro_mortar_shroud_idle.png above were rejected, standing armed creatures instead of shroud bundles; regenerated once with the same prompt (the two lines just above); the rejected files are kept in ~/scratch/media-coven/rejected_kf)
+soul_ferry_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + soul_ferry_idle.png ingredient | 77s
+crypt_grub_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + crypt_grub_idle.png ingredient | 76s
+dread_nosferatu_shroud_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + dread_nosferatu_shroud_idle.png ingredient | 82s
+soul_ferry_shroud_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + soul_ferry_shroud_idle.png ingredient | 93s
+grave_cairn_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + grave_cairn_idle.png ingredient | 66s
+shadow_maw_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + shadow_maw_idle.png ingredient | 81s

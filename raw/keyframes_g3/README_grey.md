@@ -4,3 +4,6 @@ Flow received each clip's start/end frame as `<keyframe>_grey.png`: the RGBA key
 onto opaque #808080 by `flow/flatten_g3.py`. The 399 flattened files (754 MB) are not committed because they are
 fully reproducible: re-running the script on these keyframes gives pixel-identical images (checked 2026-12-14 for
 all 399). `grey_flattened.sha256` lists the SHA-256 of the exact PNG files that were uploaded.
+
+2026-12-15: 16 Nocturne Coven keyframes added (prompts/coven_additions_g3.py); their grey frames are listed too (415 in
+all), and re-flattening them was checked pixel-identical.

@@ -2233,5 +2233,100 @@
   "frame": "grav_harvester_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Levitation Drone projects a glowing emerald-green tractor beam at close range toward the lower right: a soft cone of green light shines from its underside down and forward right in front of it, pulses gently a few times, fades, then shines again. It never fires: no projectiles, no flashes. The emerald-green tractor beam is the clearest thing in the clip. Every glow stays well inside the frame, far from the frame edges, and fades out completely. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "soul_ferry_idle": {
+  "frame": "soul_ferry_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Soul Ferry hovers calmly in place with a slight slow bob, the hanging bone cage swaying very gently. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "soul_ferry_walk": {
+  "frame": "soul_ferry_walk",
+  "faction": "nocturne_coven",
+  "prompt": "The Soul Ferry flies forward toward the lower right while holding its place in the frame, body pitched slightly forward, the hanging bone cage swaying gently back and forth with a slight bob. No speed lines, no air streaks, no motion lines anywhere in the background. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "crypt_grub_idle": {
+  "frame": "crypt_grub_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Crypt Grub rests calmly in place with slow gentle breathing, the head turning slightly and back. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "crypt_grub_walk": {
+  "frame": "crypt_grub_walk",
+  "faction": "nocturne_coven",
+  "prompt": "The Crypt Grub crawls forward toward the lower right while crawling in place: its segmented body bunching up and stretching forward in a steady wave, the head bobbing with each push, tiny legs paddling. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "burial_shroud_idle": {
+  "frame": "burial_shroud_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Burial Shroud rests still, pulsing very slowly and softly. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blighted_bloater_shroud_idle": {
+  "frame": "blighted_bloater_shroud_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Bloater Shroud rests still, pulsing very slowly and softly. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_mortar_shroud_idle": {
+  "frame": "necro_mortar_shroud_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Plague Mortar Shroud rests still, pulsing very slowly and softly. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_burrower_shroud_idle": {
+  "frame": "grave_burrower_shroud_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Grave Wyrm Shroud rests still, pulsing very slowly and softly. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "dread_nosferatu_shroud_idle": {
+  "frame": "dread_nosferatu_shroud_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Nosferatu Shroud hovers calmly in place with a slight slow bob, pulsing very slowly and softly. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "dread_nosferatu_shroud_walk": {
+  "frame": "dread_nosferatu_shroud_walk",
+  "faction": "nocturne_coven",
+  "prompt": "The Nosferatu Shroud drifts forward toward the lower right while holding its place in the frame, tilted slightly forward, swaying gently with a slow bob. No speed lines, no air streaks, no motion lines anywhere in the background. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "soul_ferry_shroud_idle": {
+  "frame": "soul_ferry_shroud_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Soul Ferry Shroud hovers calmly in place with a slight slow bob, pulsing very slowly and softly. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "soul_ferry_shroud_walk": {
+  "frame": "soul_ferry_shroud_walk",
+  "faction": "nocturne_coven",
+  "prompt": "The Soul Ferry Shroud drifts forward toward the lower right while holding its place in the frame, tilted slightly forward, swaying gently with a slow bob. No speed lines, no air streaks, no motion lines anywhere in the background. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_cairn_idle": {
+  "frame": "grave_cairn_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The complete building stands still. Only slow, quiet ambient life: a soft slow glow pulse in its windows, lights or crystals, a thin wisp of smoke from a chimney if it has one. Nothing is being built: no sparks, no scaffolding, no flashes. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_cairn_construct": {
+  "frame": "grave_cairn_construct",
+  "faction": "nocturne_coven",
+  "prompt": "The unfinished building stays half built and keeps its shape: construction continues slowly but never finishes (half raised from the earth). Construction activity only, nothing is produced or launched. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "shadow_maw_idle": {
+  "frame": "shadow_maw_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The complete building stands still. Only slow, quiet ambient life: a soft slow glow pulse in its windows, lights or crystals, a thin wisp of smoke from a chimney if it has one. Nothing is being built: no sparks, no scaffolding, no flashes. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "shadow_maw_construct": {
+  "frame": "shadow_maw_construct",
+  "faction": "nocturne_coven",
+  "prompt": "The unfinished building stays half built and keeps its shape: construction continues slowly but never finishes (half raised from the earth). Construction activity only, nothing is produced or launched. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "ghoul_thrall_cast": {
+  "frame": "ghoul_thrall_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Ghoul Thrall gathers and builds at close range toward the lower right: its long clawed hands reach forward and rake together right in front of it, a soft blood-red glow flares between its claws with a few small specks of red light, pulses a few times, then it pulls back and gathers again. It never fires: no projectiles. The soft blood-red glow between its claws is the clearest thing in the clip. Every speck of light stays well inside the frame, far from the frame edges, and fades out completely. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "dread_gargoyle_attack": {
+  "frame": "dread_gargoyle_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Dread Gargoyle hovers and spits toward the lower right: within the first few frames a bright blood-red glowing glob of spit shoots from its jaws and flies off toward the lower right, its wings beat once, then it spits again. It fires from range: the projectile leaves the frame cleanly toward the lower right. The bright blood-red spit is the clearest thing in the clip. Every flash and spark stays well inside the frame or leaves it cleanly toward the lower right. No speed lines, no air streaks, no motion lines anywhere in the background. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_burrower_attack": {
+  "frame": "grave_burrower_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Grave Wyrm strikes from range toward the lower right: within the first few frames it rears its horned skull head and a straight row of sharp bone spines glowing blood-red shoots out from it toward the lower right, the row of spines runs on and leaves the frame cleanly toward the lower right, then it rears and strikes again. The bright blood-red row of spines is the clearest thing in the clip. Every flash and spark stays well inside the frame or leaves it cleanly toward the lower right. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  }
 }

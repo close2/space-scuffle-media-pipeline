@@ -10,7 +10,7 @@ if only: names = [n for n in names if n in only.split(',')]
 # Clips listed for next month are never regenerated here: some were already generated and paid for.
 skip = {l.split(' |')[0] for l in open(V + 'redo_next_month.md')} if os.path.exists(V + 'redo_next_month.md') else set()
 names = [n for n in names if n not in skip]
-ORDER = ['idle', 'walk', 'attack', 'construct', 'damaged']
+ORDER = ['idle', 'walk', 'attack', 'cast', 'construct', 'damaged']
 names.sort(key=lambda n: ORDER.index(n.rsplit('_', 1)[1]))
 uploaded = set()
 
@@ -76,6 +76,15 @@ for n in names:
         d.value.save_as(V + n + '.mp4')
         if os.path.getsize(V + n + '.mp4') == 0:
             os.remove(V + n + '.mp4'); raise RuntimeError('empty download')
+        # Guard: the download must start on this clip's keyframe (a stale tile once shifted every name by one).
+        import subprocess, numpy as np
+        from PIL import Image
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', V + n + '.mp4', '-vf', 'select=eq(n\\,0),scale=160:90',
+                              '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+        f0 = np.frombuffer(raw, np.uint8).reshape(90, 160, 3).astype(float)
+        kf = np.asarray(Image.open(K + 'grey/' + c['frame'] + '_grey.png').convert('RGB').resize((160, 90)), float)
+        if np.abs(f0 - kf).mean() > 8:
+            os.replace(V + n + '.mp4', V + n + '.suspect.mp4'); raise RuntimeError('download does not start on the keyframe')
         with open(V + 'log.md', 'a') as f:
             f.write(f"{n}.mp4 | Omni 1.2 Flash (Flow, Frames, 720p, 4s, x1, 12 credits) | grey/{c['frame']}.png start+end | {int(time.time()-t0)}s | {now[0]}\n")
         print('done', n, int(time.time() - t0), flush=True)
