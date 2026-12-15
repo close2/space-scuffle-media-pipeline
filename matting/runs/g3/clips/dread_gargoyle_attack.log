@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 8.64 s/step
+matanyone2_haze: step 12/202, 6.71 s/step
+matanyone2_haze: step 24/202, 6.29 s/step
+matanyone2_haze: step 36/202, 6.07 s/step
+matanyone2_haze: step 48/202, 6.16 s/step
+matanyone2_haze: step 60/202, 6.37 s/step
+matanyone2_haze: step 72/202, 6.29 s/step
+matanyone2_haze: step 84/202, 6.21 s/step
+matanyone2_haze: step 96/202, 5.96 s/step
+matanyone2_haze: step 108/202, 5.81 s/step
+matanyone2_haze: step 120/202, 5.72 s/step
+matanyone2_haze: step 132/202, 5.91 s/step
+matanyone2_haze: step 144/202, 6.01 s/step
+matanyone2_haze: step 156/202, 6.11 s/step
+matanyone2_haze: step 168/202, 5.98 s/step
+matanyone2_haze: step 180/202, 5.99 s/step
+matanyone2_haze: step 192/202, 6.07 s/step
+P-1 and P-2 pass: plate set d110976d91da9e87 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [132, 132, 132]; decoded_sha256 adac6db922ec290608249682065361d2248bc7fd6118954d3986289e0f173595.
+P-3 backdrop delta 0 sRGB steps, noise 0 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 176..221 per mille, P-9 core hole none; diagnostics: far transparent 6 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 247840, >10m 47496, >20m 7151, >30m 1721, >50m 6, >80m 1, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/dread_gargoyle_attack/d110976d91da9e87
+preview: /home/cl/scratch/matting-env/work/dread_gargoyle_attack/preview/dread_gargoyle_attack_d110976d91da9e87_sheet.png

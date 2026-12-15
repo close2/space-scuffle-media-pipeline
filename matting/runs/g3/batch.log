@@ -468,3 +468,7 @@ REDO_DONE
 ok(redo) flying_saucer_attack 1096s
 ok(redo) grav_harvester_cast 1087s
 REDO_DONE
+ok(redo) ghoul_thrall_cast 1345s
+ok(redo) dread_gargoyle_attack 1298s
+ok(redo) grave_burrower_attack 1275s
+REDO_DONE
