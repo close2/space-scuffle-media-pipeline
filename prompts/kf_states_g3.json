@@ -1266,5 +1266,17 @@
  "brood_lord_cocoon_walk": {
   "ref": "brood_lord_cocoon_idle",
   "prompt": "The same Spore Matriarch Cocoon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now drifting slowly forward toward the lower right: the cocoon tilted slightly forward. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "napalm_brawler_walk": {
+  "ref": "napalm_brawler_idle",
+  "prompt": "The same Pyre Brawler as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now in mid-stride moving forward toward the lower right: body leaning forward, one leg pushing off, the other reaching forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "star_dreadnought_walk": {
+  "ref": "star_dreadnought_idle",
+  "prompt": "The same Star Dreadnought as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now flying forward toward the lower right: body pitched slightly forward, engines with a small soft exhaust glow at the rear (dim, not a flash), weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "twin_soul_avatar_walk": {
+  "ref": "twin_soul_avatar_idle",
+  "prompt": "The same Twin-Soul Avatar as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now gliding forward toward the lower right: body leaning forward, weapons not firing. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
  }
 }

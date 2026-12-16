@@ -8,3 +8,4 @@ all 399). `grey_flattened.sha256` lists the SHA-256 of the exact PNG files that 
 2026-12-15: 16 Nocturne Coven keyframes added (prompts/coven_additions_g3.py); their grey frames are listed too (415 in
 all then), and re-flattening them was checked pixel-identical.
 2026-12-16: 6 Sylvan Swarm keyframes added (prompts/swarm_additions_g3.py), 421 grey frames in all, checked the same way.
+2026-12-16: 6 keyframes of napalm_brawler, star_dreadnought and twin_soul_avatar added (prompts/hab_additions_g3.py), 427 grey frames in all, checked the same way.

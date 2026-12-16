@@ -448,3 +448,11 @@ tunnel_maw_dome_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text 
 tunnel_maw_dome_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + tunnel_maw_dome_idle.png ingredient | 47s
 tunnel_maw_dome_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + tunnel_maw_dome_idle.png ingredient | 62s
 (2026-12-16: the first tunnel_maw_dome_idle.png above (24s) was a stale tile, byte-identical to moss_seedpod_dome_idle.png, and the first tunnel_maw_dome_construct.png was made from it; both rejected. tunnel_maw_dome_idle was regenerated (39s line). The next construct attempt failed once on the download and then picked up the old same-named ingredient in Flow, so it was rejected too. The accepted construct (the last tunnel_maw_dome_construct line above) was made with the correct idle uploaded under the unique name tunnel_maw_dome_idle_r2.png. Rejected files: ~/scratch/media-coven/rejected_kf)
+napalm_brawler_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 40s
+star_dreadnought_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 29s
+twin_soul_avatar_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 20s
+(2026-12-16: the three lines above were saved shifted by one tile: star_dreadnought_idle.png was a byte copy of napalm_brawler_idle.png (rejected, ~/scratch/media-coven/rejected_kf), and the file saved as twin_soul_avatar_idle.png was the Star Dreadnought image, its prompt's output, renamed to star_dreadnought_idle.png. twin_soul_avatar_idle was generated again, alone: the next line.)
+twin_soul_avatar_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 34s
+napalm_brawler_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + napalm_brawler_idle.png ingredient | 78s
+star_dreadnought_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + star_dreadnought_idle.png ingredient | 72s
+twin_soul_avatar_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + twin_soul_avatar_idle.png ingredient | 79s

@@ -2373,5 +2373,50 @@
   "frame": "burrow_scorpion_idle",
   "faction": "sylvan_swarm",
   "prompt": "The Subterranean Ambush Scorpion strikes from range toward the lower right: within the first few frames it raises its tail and a straight row of sharp spines glowing acid-green shoots out from it toward the lower right, the row of spines runs on and leaves the frame cleanly toward the lower right, then it raises its tail and strikes again. The bright acid-green row of spines is the clearest thing in the clip. Every flash and spark stays well inside the frame or leaves it cleanly toward the lower right. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "napalm_brawler_idle": {
+  "frame": "napalm_brawler_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Pyre Brawler stands calmly in place with slow gentle breathing, the head turning slightly and back. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "napalm_brawler_walk": {
+  "frame": "napalm_brawler_walk",
+  "faction": "automaton_directorate",
+  "prompt": "The Pyre Brawler moves forward toward the lower right while walking in place: a clear striding gait, the body leaning forward and bobbing with each step, legs pushing off, a little dust kicked back at its feet. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "napalm_brawler_attack": {
+  "frame": "napalm_brawler_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Pyre Brawler sprays napalm at close range toward the lower right: within the first few frames a short cone of bright orange-white flame bursts from its nozzle right in front of it, the flames roll and fade, then it sprays again. It never fires projectiles. The bright orange-white flame is the clearest thing in the clip. Every flame, spark and wisp of smoke stays well inside the frame, far from the frame edges, and fades out completely. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "star_dreadnought_idle": {
+  "frame": "star_dreadnought_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Star Dreadnought hovers calmly in place with a slight slow bob, engines dim, no exhaust flame. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "star_dreadnought_walk": {
+  "frame": "star_dreadnought_walk",
+  "faction": "automaton_directorate",
+  "prompt": "The Star Dreadnought flies forward toward the lower right while holding its place in the frame, body pitched slightly forward, a small soft steady exhaust glow at the rear (dim, never a flash). No speed lines, no air streaks, no motion lines anywhere in the background. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "star_dreadnought_attack": {
+  "frame": "star_dreadnought_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Star Dreadnought fires toward the lower right: within the first few frames its flank turrets flash and a rapid volley of bright electric cyan-white laser bolts flies off toward the lower right, then it fires another volley. It fires from range: the bolts leave the frame cleanly toward the lower right. The bright electric cyan-white bolts are the clearest thing in the clip. Every flash and spark stays well inside the frame or leaves it cleanly toward the lower right. No speed lines, no air streaks, no motion lines anywhere in the background. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "twin_soul_avatar_idle": {
+  "frame": "twin_soul_avatar_idle",
+  "faction": "cosmic_enclave",
+  "prompt": "The Twin-Soul Avatar floats calmly in place with a slight slow bob, its violet energy swirling slowly. Calm and slow: any glow pulses at most once, slowly. No firing, no flashes, no muzzle effects, no walking. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "twin_soul_avatar_walk": {
+  "frame": "twin_soul_avatar_walk",
+  "faction": "cosmic_enclave",
+  "prompt": "The Twin-Soul Avatar glides forward toward the lower right while holding its place in the frame, leaning forward, its violet energy swirling. No speed lines, no air streaks, no motion lines anywhere in the background. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "twin_soul_avatar_attack": {
+  "frame": "twin_soul_avatar_idle",
+  "faction": "cosmic_enclave",
+  "prompt": "The Twin-Soul Avatar strikes at close range toward the lower right: within the first few frames a bright violet burst of psionic lightning flashes right in front of it, then it gathers its energy and strikes again. It never fires projectiles. The bright violet burst is the clearest thing in the clip. Every flash and spark stays well inside the frame, far from the frame edges, and fades out completely. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  }
 }
