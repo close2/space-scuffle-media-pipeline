@@ -9,3 +9,4 @@ all 399). `grey_flattened.sha256` lists the SHA-256 of the exact PNG files that 
 all then), and re-flattening them was checked pixel-identical.
 2026-12-16: 6 Sylvan Swarm keyframes added (prompts/swarm_additions_g3.py), 421 grey frames in all, checked the same way.
 2026-12-16: 6 keyframes of napalm_brawler, star_dreadnought and twin_soul_avatar added (prompts/hab_additions_g3.py), 427 grey frames in all, checked the same way.
+2026-12-16: 15 damaged keyframes added (prompts/damaged_additions_g3.py), 442 grey frames in all, checked the same way.

@@ -2418,5 +2418,80 @@
   "frame": "twin_soul_avatar_idle",
   "faction": "cosmic_enclave",
   "prompt": "The Twin-Soul Avatar strikes at close range toward the lower right: within the first few frames a bright violet burst of psionic lightning flashes right in front of it, then it gathers its energy and strikes again. It never fires projectiles. The bright violet burst is the clearest thing in the clip. Every flash and spark stays well inside the frame, far from the frame edges, and fades out completely. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "soul_ferry_damaged": {
+  "frame": "soul_ferry_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Soul Ferry stays in place hovering. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "crypt_grub_damaged": {
+  "frame": "crypt_grub_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Crypt Grub stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "burial_shroud_damaged": {
+  "frame": "burial_shroud_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Burial Shroud stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blighted_bloater_shroud_damaged": {
+  "frame": "blighted_bloater_shroud_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Bloater Shroud stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_mortar_shroud_damaged": {
+  "frame": "necro_mortar_shroud_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Plague Mortar Shroud stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_burrower_shroud_damaged": {
+  "frame": "grave_burrower_shroud_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Grave Wyrm Shroud stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "dread_nosferatu_shroud_damaged": {
+  "frame": "dread_nosferatu_shroud_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Nosferatu Shroud stays in place hovering. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "soul_ferry_shroud_damaged": {
+  "frame": "soul_ferry_shroud_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Soul Ferry Shroud stays in place hovering. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_cairn_damaged": {
+  "frame": "grave_cairn_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Grave Cairn stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "shadow_maw_damaged": {
+  "frame": "shadow_maw_damaged",
+  "faction": "nocturne_coven",
+  "prompt": "The damaged Shadow Maw stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "moss_seedpod_dome_damaged": {
+  "frame": "moss_seedpod_dome_damaged",
+  "faction": "sylvan_swarm",
+  "prompt": "The damaged Moss Seedpod stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "tunnel_maw_dome_damaged": {
+  "frame": "tunnel_maw_dome_damaged",
+  "faction": "sylvan_swarm",
+  "prompt": "The damaged Tunnel Maw Dome stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "napalm_brawler_damaged": {
+  "frame": "napalm_brawler_damaged",
+  "faction": "automaton_directorate",
+  "prompt": "The damaged Pyre Brawler stays in place. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "star_dreadnought_damaged": {
+  "frame": "star_dreadnought_damaged",
+  "faction": "automaton_directorate",
+  "prompt": "The damaged Star Dreadnought stays in place hovering. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "twin_soul_avatar_damaged": {
+  "frame": "twin_soul_avatar_damaged",
+  "faction": "cosmic_enclave",
+  "prompt": "The damaged Twin-Soul Avatar stays in place hovering. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  }
 }
