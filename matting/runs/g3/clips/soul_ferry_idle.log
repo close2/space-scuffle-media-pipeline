@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 9.32 s/step
+matanyone2_haze: step 12/202, 9.84 s/step
+matanyone2_haze: step 24/202, 9.11 s/step
+matanyone2_haze: step 36/202, 8.63 s/step
+matanyone2_haze: step 48/202, 8.16 s/step
+matanyone2_haze: step 60/202, 7.94 s/step
+matanyone2_haze: step 72/202, 7.75 s/step
+matanyone2_haze: step 84/202, 7.61 s/step
+matanyone2_haze: step 96/202, 7.34 s/step
+matanyone2_haze: step 108/202, 7.62 s/step
+matanyone2_haze: step 120/202, 7.43 s/step
+matanyone2_haze: step 132/202, 7.31 s/step
+matanyone2_haze: step 144/202, 7.13 s/step
+matanyone2_haze: step 156/202, 6.98 s/step
+matanyone2_haze: step 168/202, 7.02 s/step
+matanyone2_haze: step 180/202, 7.28 s/step
+matanyone2_haze: step 192/202, 7.31 s/step
+P-1 and P-2 pass: plate set 71c171147c848f06 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [132, 132, 132]; decoded_sha256 c7f36bd27ee606ed997d33e93edd8e1321192b484ce5bbcedd80003f9ec22e06.
+P-3 backdrop delta 0 sRGB steps, noise 0 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 168..181 per mille, P-9 core hole none; diagnostics: far transparent 0 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 109588, >10m 20454, >20m 1549, >30m 112, >50m 0, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/soul_ferry_idle/71c171147c848f06
+preview: /home/cl/scratch/matting-env/work/soul_ferry_idle/preview/soul_ferry_idle_71c171147c848f06_sheet.png

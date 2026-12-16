@@ -472,3 +472,15 @@ ok(redo) ghoul_thrall_cast 1345s
 ok(redo) dread_gargoyle_attack 1298s
 ok(redo) grave_burrower_attack 1275s
 REDO_DONE
+ok(redo) soul_ferry_idle 1534s
+ok(redo) crypt_grub_idle 8578s
+ok(redo) burial_shroud_idle 804s
+ok(redo) blighted_bloater_shroud_idle 5044s
+ok(redo) necro_mortar_shroud_idle 809s
+ok(redo) grave_burrower_shroud_idle 821s
+ok(redo) dread_nosferatu_shroud_idle 797s
+ok(redo) soul_ferry_shroud_idle 791s
+ok(redo) grave_cairn_idle 815s
+ok(redo) shadow_maw_idle 811s
+ok(redo) soul_ferry_walk 824s
+ok(redo) crypt_grub_walk 870s
