@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 5.94 s/step
+matanyone2_haze: step 12/202, 3.30 s/step
+matanyone2_haze: step 24/202, 3.56 s/step
+matanyone2_haze: step 36/202, 3.60 s/step
+matanyone2_haze: step 48/202, 3.73 s/step
+matanyone2_haze: step 60/202, 3.71 s/step
+matanyone2_haze: step 72/202, 3.74 s/step
+matanyone2_haze: step 84/202, 3.76 s/step
+matanyone2_haze: step 96/202, 3.80 s/step
+matanyone2_haze: step 108/202, 3.79 s/step
+matanyone2_haze: step 120/202, 3.83 s/step
+matanyone2_haze: step 132/202, 3.83 s/step
+matanyone2_haze: step 144/202, 3.83 s/step
+matanyone2_haze: step 156/202, 3.84 s/step
+matanyone2_haze: step 168/202, 3.83 s/step
+matanyone2_haze: step 180/202, 3.83 s/step
+matanyone2_haze: step 192/202, 3.82 s/step
+P-1 and P-2 pass: plate set 0b2ffe1ab2aca7dc (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [132, 132, 132]; decoded_sha256 e363a7f025fc5e57d71966924a9ae9bbf0e970b9f9f4403b83c02c74d55f617f.
+P-3 backdrop delta 0 sRGB steps, noise 0 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 150..153 per mille, P-9 core hole none; diagnostics: far transparent 0 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 140327, >10m 11212, >20m 845, >30m 47, >50m 0, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/moss_seedpod_dome_construct/0b2ffe1ab2aca7dc
+preview: /home/cl/scratch/matting-env/work/moss_seedpod_dome_construct/preview/moss_seedpod_dome_construct_0b2ffe1ab2aca7dc_sheet.png

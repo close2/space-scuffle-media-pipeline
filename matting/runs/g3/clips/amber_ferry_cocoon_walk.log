@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 5.30 s/step
+matanyone2_haze: step 12/202, 4.00 s/step
+matanyone2_haze: step 24/202, 4.04 s/step
+matanyone2_haze: step 36/202, 4.04 s/step
+matanyone2_haze: step 48/202, 3.96 s/step
+matanyone2_haze: step 60/202, 3.91 s/step
+matanyone2_haze: step 72/202, 3.96 s/step
+matanyone2_haze: step 84/202, 4.01 s/step
+matanyone2_haze: step 96/202, 4.00 s/step
+matanyone2_haze: step 108/202, 4.03 s/step
+matanyone2_haze: step 120/202, 4.04 s/step
+matanyone2_haze: step 132/202, 4.02 s/step
+matanyone2_haze: step 144/202, 4.01 s/step
+matanyone2_haze: step 156/202, 4.00 s/step
+matanyone2_haze: step 168/202, 3.99 s/step
+matanyone2_haze: step 180/202, 3.97 s/step
+matanyone2_haze: step 192/202, 3.99 s/step
+P-1 and P-2 pass: plate set da378f9ea75a30b3 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [132, 132, 132]; decoded_sha256 031cff825bc2c6353a34c2e0d4a86c2ece35e53e8034d38b3fa7c44ae01a15a6.
+P-3 backdrop delta 0 sRGB steps, noise 0 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 278..295 per mille, P-9 core hole none; diagnostics: far transparent 1 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 196024, >10m 22434, >20m 1603, >30m 115, >50m 1, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/amber_ferry_cocoon_walk/da378f9ea75a30b3
+preview: /home/cl/scratch/matting-env/work/amber_ferry_cocoon_walk/preview/amber_ferry_cocoon_walk_da378f9ea75a30b3_sheet.png

@@ -489,3 +489,13 @@ ok(redo) soul_ferry_shroud_walk 822s
 ok(redo) grave_cairn_construct 852s
 ok(redo) shadow_maw_construct 848s
 REDO_DONE
+ok(redo) nectar_worker_cast 900s
+ok(redo) sky_leviathan_attack 974s
+ok(redo) burrow_scorpion_attack 811s
+ok(redo) amber_ferry_cocoon_walk 843s
+ok(redo) brood_lord_cocoon_walk 798s
+ok(redo) moss_seedpod_dome_idle 795s
+ok(redo) moss_seedpod_dome_construct 808s
+ok(redo) tunnel_maw_dome_idle 805s
+ok(redo) tunnel_maw_dome_construct 872s
+REDO_DONE
