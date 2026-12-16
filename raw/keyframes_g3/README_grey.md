@@ -6,4 +6,5 @@ fully reproducible: re-running the script on these keyframes gives pixel-identic
 all 399). `grey_flattened.sha256` lists the SHA-256 of the exact PNG files that were uploaded.
 
 2026-12-15: 16 Nocturne Coven keyframes added (prompts/coven_additions_g3.py); their grey frames are listed too (415 in
-all), and re-flattening them was checked pixel-identical.
+all then), and re-flattening them was checked pixel-identical.
+2026-12-16: 6 Sylvan Swarm keyframes added (prompts/swarm_additions_g3.py), 421 grey frames in all, checked the same way.

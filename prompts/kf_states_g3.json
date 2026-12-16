@@ -1250,5 +1250,21 @@
  "shadow_maw_construct": {
   "ref": "shadow_maw_idle",
   "prompt": "The same Shadow Maw as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: half raised from the earth: bare black-stone walls with missing upper parts, bone scaffolding, blood-red runes glowing on the stones. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "moss_seedpod_dome_construct": {
+  "ref": "moss_seedpod_dome_idle",
+  "prompt": "The same Moss Seedpod as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "tunnel_maw_dome_construct": {
+  "ref": "tunnel_maw_dome_idle",
+  "prompt": "The same Tunnel Maw Dome as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. But unfinished and under construction: still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "amber_ferry_cocoon_walk": {
+  "ref": "amber_ferry_cocoon_idle",
+  "prompt": "The same Amber Ferry Balloon Cocoon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now drifting slowly forward toward the lower right: the cocoon tilted slightly forward. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
+ },
+ "brood_lord_cocoon_walk": {
+  "ref": "brood_lord_cocoon_idle",
+  "prompt": "The same Spore Matriarch Cocoon as in the reference image: exactly the same design, colours, proportions, size and 3/4 view toward the lower right. Do not add legs, wheels, wings or any part the reference does not have. Now drifting slowly forward toward the lower right: the cocoon tilted slightly forward. Stylized hand-painted 3D game art, painterly, clean dark outlines, not photorealistic. The whole subject fully in frame and centred with a clear empty margin. Transparent background (PNG with alpha channel): only the subject, no backdrop, no floor, no platform, no ground shadow, no text. 16:9 landscape."
  }
 }

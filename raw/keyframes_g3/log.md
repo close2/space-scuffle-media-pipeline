@@ -438,3 +438,13 @@ dread_nosferatu_shroud_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) 
 soul_ferry_shroud_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + soul_ferry_shroud_idle.png ingredient | 93s
 grave_cairn_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + grave_cairn_idle.png ingredient | 66s
 shadow_maw_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + shadow_maw_idle.png ingredient | 81s
+moss_seedpod_dome_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 34s
+tunnel_maw_dome_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 24s
+moss_seedpod_dome_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + moss_seedpod_dome_idle.png ingredient | 62s
+tunnel_maw_dome_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + tunnel_maw_dome_idle.png ingredient | 57s
+amber_ferry_cocoon_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + amber_ferry_cocoon_idle.png ingredient | 71s
+brood_lord_cocoon_walk.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + brood_lord_cocoon_idle.png ingredient | 74s
+tunnel_maw_dome_idle.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text | 39s
+tunnel_maw_dome_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + tunnel_maw_dome_idle.png ingredient | 47s
+tunnel_maw_dome_construct.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + tunnel_maw_dome_idle.png ingredient | 62s
+(2026-12-16: the first tunnel_maw_dome_idle.png above (24s) was a stale tile, byte-identical to moss_seedpod_dome_idle.png, and the first tunnel_maw_dome_construct.png was made from it; both rejected. tunnel_maw_dome_idle was regenerated (39s line). The next construct attempt failed once on the download and then picked up the old same-named ingredient in Flow, so it was rejected too. The accepted construct (the last tunnel_maw_dome_construct line above) was made with the correct idle uploaded under the unique name tunnel_maw_dome_idle_r2.png. Rejected files: ~/scratch/media-coven/rejected_kf)

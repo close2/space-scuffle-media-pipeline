@@ -2328,5 +2328,50 @@
   "frame": "grave_burrower_idle",
   "faction": "nocturne_coven",
   "prompt": "The Grave Wyrm strikes from range toward the lower right: within the first few frames it rears its horned skull head and a straight row of sharp bone spines glowing blood-red shoots out from it toward the lower right, the row of spines runs on and leaves the frame cleanly toward the lower right, then it rears and strikes again. The bright blood-red row of spines is the clearest thing in the clip. Every flash and spark stays well inside the frame or leaves it cleanly toward the lower right. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "moss_seedpod_dome_idle": {
+  "frame": "moss_seedpod_dome_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The complete building stands still. Only slow, quiet ambient life: a soft slow glow pulse in its windows, lights or crystals, a thin wisp of smoke from a chimney if it has one. Nothing is being built: no sparks, no scaffolding, no flashes. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "moss_seedpod_dome_construct": {
+  "frame": "moss_seedpod_dome_construct",
+  "faction": "sylvan_swarm",
+  "prompt": "The unfinished building stays half built and keeps its shape: construction continues slowly but never finishes (still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane). Construction activity only, nothing is produced or launched. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "tunnel_maw_dome_idle": {
+  "frame": "tunnel_maw_dome_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The complete building stands still. Only slow, quiet ambient life: a soft slow glow pulse in its windows, lights or crystals, a thin wisp of smoke from a chimney if it has one. Nothing is being built: no sparks, no scaffolding, no flashes. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "tunnel_maw_dome_construct": {
+  "frame": "tunnel_maw_dome_construct",
+  "faction": "sylvan_swarm",
+  "prompt": "The unfinished building stays half built and keeps its shape: construction continues slowly but never finishes (still growing out of a glistening green slimy cocoon of moss and roots, half of it covered in translucent membrane). Construction activity only, nothing is produced or launched. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "amber_ferry_cocoon_walk": {
+  "frame": "amber_ferry_cocoon_walk",
+  "faction": "sylvan_swarm",
+  "prompt": "The Amber Ferry Balloon Cocoon drifts slowly forward toward the lower right while holding its place in the frame, tilted slightly forward, swaying gently with a slow bob. No speed lines, no air streaks, no motion lines anywhere in the background. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "brood_lord_cocoon_walk": {
+  "frame": "brood_lord_cocoon_walk",
+  "faction": "sylvan_swarm",
+  "prompt": "The Spore Matriarch Cocoon drifts slowly forward toward the lower right while holding its place in the frame, tilted slightly forward, swaying gently with a slow bob. No speed lines, no air streaks, no motion lines anywhere in the background. It never fires: no flashes, no projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "nectar_worker_cast": {
+  "frame": "nectar_worker_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The Forager Ant gathers and builds at close range toward the lower right: its broad mandibles reach forward and work right in front of it, a soft acid-green glow flares between its mandibles with a few small specks of green light, pulses a few times, then it pulls back and gathers again. It never fires: no projectiles. The soft acid-green glow between its mandibles is the clearest thing in the clip. Every speck of light stays well inside the frame, far from the frame edges, and fades out completely. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "sky_leviathan_attack": {
+  "frame": "sky_leviathan_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The Sky Leviathan hovers and fires toward the lower right: within the first few frames a bright acid-green glowing spore shoots from its body and flies off toward the lower right, its wings beat once, then it fires again. It fires from range: the projectile leaves the frame cleanly toward the lower right. The bright acid-green spore is the clearest thing in the clip. Every flash and spark stays well inside the frame or leaves it cleanly toward the lower right. No speed lines, no air streaks, no motion lines anywhere in the background. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "burrow_scorpion_attack": {
+  "frame": "burrow_scorpion_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The Subterranean Ambush Scorpion strikes from range toward the lower right: within the first few frames it raises its tail and a straight row of sharp spines glowing acid-green shoots out from it toward the lower right, the row of spines runs on and leaves the frame cleanly toward the lower right, then it raises its tail and strikes again. The bright acid-green row of spines is the clearest thing in the clip. Every flash and spark stays well inside the frame or leaves it cleanly toward the lower right. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  }
 }
