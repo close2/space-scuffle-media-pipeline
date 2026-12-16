@@ -503,3 +503,4 @@ ok(redo) napalm_brawler_idle 437s
 ok(redo) napalm_brawler_walk 3081s
 ok(redo) star_dreadnought_idle 1209s
 ok(redo) star_dreadnought_walk 650s
+ok(redo) star_dreadnought_attack 5158s
