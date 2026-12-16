@@ -484,3 +484,8 @@ ok(redo) grave_cairn_idle 815s
 ok(redo) shadow_maw_idle 811s
 ok(redo) soul_ferry_walk 824s
 ok(redo) crypt_grub_walk 870s
+ok(redo) dread_nosferatu_shroud_walk 4045s
+ok(redo) soul_ferry_shroud_walk 822s
+ok(redo) grave_cairn_construct 852s
+ok(redo) shadow_maw_construct 848s
+REDO_DONE
