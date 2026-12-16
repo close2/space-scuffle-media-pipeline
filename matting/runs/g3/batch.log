@@ -507,3 +507,5 @@ ok(redo) star_dreadnought_attack 5158s
 ok(redo) twin_soul_avatar_idle 14439s
 ok(redo) twin_soul_avatar_walk 758s
 REDO_DONE
+ok(redo) napalm_brawler_attack 745s
+REDO_DONE
