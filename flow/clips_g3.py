@@ -3,7 +3,7 @@ import json, os, time
 exec(open('/home/cl/scratch/video-qa/flow-driver/lib.py').read())
 K = '/home/cl/scratch/video-qa/keyframes_g3/'
 V = '/home/cl/scratch/video-qa/videos_g3/'
-C = json.load(open(K + 'clips_g3.json'))
+C = json.load(open(os.environ.get('CLIPS', K + 'clips_g3.json')))
 only = os.environ.get('ONLY')
 names = [n for n in C if not os.path.exists(V + n + '.mp4') and os.path.exists(K + 'grey/' + C[n]['frame'] + '_grey.png')]
 if only: names = [n for n in names if n in only.split(',')]
