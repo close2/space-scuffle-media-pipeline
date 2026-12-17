@@ -1,0 +1,12 @@
+# redo13: twin_soul_avatar_attack and repair_shuttle_attack (seeded from the idle keyframe), and the mode clips of
+# railgun_crawler-siege_mode and burrow_scorpion-burrowed (seeded from each clip's start keyframe).
+twin_soul_avatar_attack raw/videos_g3/twin_soul_avatar_attack.mp4 raw/keyframes_g3/twin_soul_avatar_idle.png
+repair_shuttle_attack raw/videos_g3/repair_shuttle_attack.mp4 raw/keyframes_g3/repair_shuttle_idle.png
+railgun_crawler-siege_mode_enter raw/videos_g3/railgun_crawler-siege_mode_enter.mp4 raw/keyframes_g3/railgun_crawler-siege_mode_reframed_idle.png
+railgun_crawler-siege_mode_idle raw/videos_g3/railgun_crawler-siege_mode_idle.mp4 raw/keyframes_g3/railgun_crawler-siege_mode.png
+railgun_crawler-siege_mode_attack raw/videos_g3/railgun_crawler-siege_mode_attack.mp4 raw/keyframes_g3/railgun_crawler-siege_mode.png
+railgun_crawler-siege_mode_leave raw/videos_g3/railgun_crawler-siege_mode_leave.mp4 raw/keyframes_g3/railgun_crawler-siege_mode.png
+burrow_scorpion-burrowed_enter raw/videos_g3/burrow_scorpion-burrowed_enter.mp4 raw/keyframes_g3/burrow_scorpion_idle.png
+burrow_scorpion-burrowed_idle raw/videos_g3/burrow_scorpion-burrowed_idle.mp4 raw/keyframes_g3/burrow_scorpion-burrowed.png
+burrow_scorpion-burrowed_attack raw/videos_g3/burrow_scorpion-burrowed_attack.mp4 raw/keyframes_g3/burrow_scorpion-burrowed.png
+burrow_scorpion-burrowed_leave raw/videos_g3/burrow_scorpion-burrowed_leave.mp4 raw/keyframes_g3/burrow_scorpion-burrowed.png

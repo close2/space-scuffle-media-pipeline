@@ -527,3 +527,5 @@ ok(redo) star_dreadnought_damaged 479s
 ok(redo) tunnel_maw_dome_damaged 398s
 ok(redo) twin_soul_avatar_damaged 394s
 REDO_DONE
+ok(redo13) twin_soul_avatar_attack 939s
+ok(redo13) repair_shuttle_attack 403s
