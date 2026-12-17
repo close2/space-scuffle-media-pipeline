@@ -1,0 +1,5 @@
+# redo26: blighted_bloater-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+blighted_bloater-burrowed_enter raw/videos_g3/blighted_bloater-burrowed_enter.mp4 raw/keyframes_g3/blighted_bloater_idle.png
+blighted_bloater-burrowed_idle raw/videos_g3/blighted_bloater-burrowed_idle.mp4 raw/keyframes_g3/blighted_bloater-burrowed.png
+blighted_bloater-burrowed_attack raw/videos_g3/blighted_bloater-burrowed_attack.mp4 raw/keyframes_g3/blighted_bloater-burrowed.png
+blighted_bloater-burrowed_leave raw/videos_g3/blighted_bloater-burrowed_leave.mp4 raw/keyframes_g3/blighted_bloater-burrowed.png

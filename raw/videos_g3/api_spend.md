@@ -198,3 +198,5 @@ One line per started request, written when the request was sent (outcome updated
 | 2026-12-17T16:34:08Z | stealth_eye_orb-surveillance_enter | gemini-omni-1.2-flash | ChBmYTIyYzcxZGM4ZWEyMjdmEAgaAmM5KgRtYWlu | completed, downloaded (96 frames) | 0 | 4320 |
 | 2026-12-17T17:32:18Z | stag_behemoth-burrowed_leave | gemini-omni-1.2-flash | ChA4NmNlNzQyNDdmNjMwMzBiEAgaAjcyKgRtYWlu | started | 45 | 4365 |
 | 2026-12-17T17:33:34Z | stag_behemoth-burrowed_leave | gemini-omni-1.2-flash | ChA4NmNlNzQyNDdmNjMwMzBiEAgaAjcyKgRtYWlu | completed, downloaded (96 frames) | 0 | 4365 |
+| 2026-12-17T19:19:42Z | crypt_stalker-burrowed_leave | gemini-omni-1.2-flash | ChAzM2I5NjFiODFkMDVhYjZhEAgaAjRmKgRtYWlu | started | 45 | 4410 |
+| 2026-12-17T19:22:44Z | crypt_stalker-burrowed_leave | gemini-omni-1.2-flash | ChAzM2I5NjFiODFkMDVhYjZhEAgaAjRmKgRtYWlu | completed, downloaded (96 frames) | 0 | 4410 |

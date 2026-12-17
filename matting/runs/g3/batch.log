@@ -583,3 +583,8 @@ ok(redo24) ghoul_thrall-burrowed_attack 400s
 ok(redo24) ghoul_thrall-burrowed_cast 388s
 ok(redo24) ghoul_thrall-burrowed_leave 403s
 REDO24_DONE
+ok(redo26) blighted_bloater-burrowed_enter 393s
+ok(redo26) blighted_bloater-burrowed_idle 391s
+ok(redo26) blighted_bloater-burrowed_attack 388s
+ok(redo26) blighted_bloater-burrowed_leave 371s
+REDO26_DONE
