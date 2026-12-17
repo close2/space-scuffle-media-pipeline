@@ -22,6 +22,10 @@ the machine they ran on.
   - `run.py <snippet>`: runs a snippet against the Flow tab.
   - `kf_g3.py`, `kf_states.py`, `flatten_g3.py`, `clips_g3.py`: one step each.
   - `chain_g3.sh`: runs the steps in order. Every step skips files that already exist.
+  - `kf_v2.py`, `clips_v2.py` (2026-12-17): the same steps for Flow's new UI (an agent chat box; keyframes by
+    the `/image` command, clips by `/animate` with Start and End frames). They take a job file (`JOBS`), upload
+    pictures under content-addressed names, and refuse a grid tile seen before in the run or a download equal to an
+    earlier one (a stale tile once shifted keyframe names by one).
 - `matting/`: MatAnyone 2 scripts and the comparison report. The model weights are not included; MatAnyone 2 is
   licensed for non-commercial use only (`MatAnyone2-LICENSE.txt`).
 - `raw/keyframes_g3/`: generated keyframes (2K RGBA PNG) with the prompts used and the generation log.

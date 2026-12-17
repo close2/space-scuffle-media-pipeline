@@ -471,3 +471,32 @@ napalm_brawler_damaged.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | tex
 star_dreadnought_damaged.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + star_dreadnought_idle.png ingredient | 67s
 twin_soul_avatar_damaged.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + twin_soul_avatar_idle.png ingredient | 65s
 tunnel_maw_dome_damaged.png | Nano Banana 3 (Flow, 2K, x1, thinking medium) | text + tunnel_maw_dome_idle.png ingredient | 60s
+(2026-12-17: mode keyframes for the mode atlases of space-scuffle docs/media/missing-media.md §2, prompts/mode_additions_g3.py. Flow's UI changed on 2026-12-17 (an agent chat box; direct prompting by the /image and /animate commands); flow/kf_v2.py and flow/clips_v2.py drive it. railgun_crawler-siege_mode_reframed_idle.png is not generated: it is the RGBA twin of `asset_baker reframe-mode-picture` (700 per mille), see README_grey.md.)
+burrow_scorpion-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + burrow_scorpion_idle.png ingredient | about 60s | downloaded from its grid tile: the new Flow UI shows the result in a chat, where the old download step failed
+railgun_crawler-siege_mode.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + railgun_crawler-siege_mode_reframed_idle.png ingredient | about 60s | downloaded from its grid tile: the new Flow UI shows the result in a chat, where the old download step failed
+rhino_beetle-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + rhino_beetle_idle.png ingredient | 92s
+nectar_worker-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + nectar_worker_idle.png ingredient | 82s
+razor_mantis-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + razor_mantis_idle.png ingredient | 79s
+volatile_tick-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + volatile_tick_idle.png ingredient | 81s
+mortar_stag-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + mortar_stag_idle.png ingredient | 89s
+thorn_viper-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + thorn_viper_idle.png ingredient | 79s
+stag_behemoth-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + stag_behemoth_idle.png ingredient | 87s
+hive_matron-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + hive_matron_idle.png ingredient | 78s
+mycelium_shaman-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + mycelium_shaman_idle.png ingredient | 102s
+moss_seedpod_dome-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + moss_seedpod_dome_idle.png ingredient | 102s
+ghoul_thrall-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + ghoul_thrall_idle.png ingredient | 88s
+crypt_stalker-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + crypt_stalker_idle.png ingredient | 93s
+blighted_bloater-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + blighted_bloater_idle.png ingredient | 81s
+necro_mortar-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + necro_mortar_idle.png ingredient | 92s
+bone_juggernaut-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + bone_juggernaut_idle.png ingredient | 78s
+blood_spitter-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + blood_spitter_idle.png ingredient | 68s
+grave_burrower-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + grave_burrower_idle.png ingredient | 66s
+abomination_behemoth-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + abomination_behemoth_idle.png ingredient | 94s
+vampire_matriarch-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + vampire_matriarch_idle.png ingredient | 70s
+necro_acolyte-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + necro_acolyte_idle.png ingredient | 71s
+grave_cairn-burrowed.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + grave_cairn_idle.png ingredient | 89s
+colossus_mech-high_impact.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + colossus_mech_idle.png ingredient | 91s
+vector_interceptor-assault_mode.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + vector_interceptor_idle.png ingredient | 77s
+sky_bastion-defender_mode.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + sky_bastion_idle.png ingredient | 91s
+stealth_eye_orb-surveillance.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + stealth_eye_orb_idle.png ingredient | 84s
+(2026-12-17: the keyframe run above took stale grid tiles from bone_juggernaut-burrowed on: bone_juggernaut and blood_spitter got copies of crypt_stalker's and mortar_stag's pictures, and grave_burrower, vampire_matriarch and necro_acolyte got the picture generated for the job before them. The files were sorted by Flow's own tile captions: the pictures generated for bone_juggernaut, blood_spitter and vampire_matriarch were downloaded under the next job's name and renamed, and grave_burrower's and necro_acolyte's were downloaded from their tiles afterwards; each was checked by eye against its idle keyframe. The two stale copies were discarded. The times above are those of the job that downloaded the file. flow/kf_v2.py now refuses a tile seen before in the run and a download equal to an earlier one.)

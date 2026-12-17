@@ -2493,5 +2493,647 @@
   "frame": "twin_soul_avatar_damaged",
   "faction": "cosmic_enclave",
   "prompt": "The damaged Twin-Soul Avatar stays in place hovering. Small flickering fires burn, dark grey smoke rises, sparks and embers drift. It does not fire. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "railgun_crawler-siege_mode_enter": {
+  "frame": "railgun_crawler-siege_mode_reframed_idle",
+  "end_frame": "railgun_crawler-siege_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The Railgun Crawler deploys into artillery siege mode: four heavy hydraulic stabilizer legs swing out from the hull corners and brace down, the hull lowers and locks, and the twin rail barrels tilt up to a steep firing angle, glowing steadily blue, the muzzles inside the frame. The tank keeps its place, size and three-quarter facing. Nothing fires: no sparks, no lightning, no discharge. It ends fully deployed and still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "railgun_crawler-siege_mode_idle": {
+  "frame": "railgun_crawler-siege_mode",
+  "end_frame": "railgun_crawler-siege_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The deployed Railgun Crawler stands anchored on its four braced stabilizer legs with the long twin rail barrels raised, completely still; only the blue glow along the rails pulses slowly and thin smoke drifts from its stacks. It keeps the same size, pose and place in the frame from start to end. Nothing fires: no sparks, no lightning. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "railgun_crawler-siege_mode_attack": {
+  "frame": "railgun_crawler-siege_mode",
+  "end_frame": "railgun_crawler-siege_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The deployed Railgun Crawler fires one massive projectile shot: the twin rail barrels stay locked at their steep upward angle the whole time and never lower or turn; a short recoil runs along the barrels, a compact bright blue muzzle flash appears at their tips and stays inside the frame, a puff of smoke rises and fades, then the glow settles. The shell itself is not shown: no tracer, no trail. The tank keeps its place in the frame on its braced legs. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "railgun_crawler-siege_mode_leave": {
+  "frame": "railgun_crawler-siege_mode",
+  "end_frame": "railgun_crawler-siege_mode_reframed_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The deployed Railgun Crawler packs up for travel: the long twin rail barrels tilt down level, pointing forward, the hull rises, and the four stabilizer legs fold back into the hull corners. The tank keeps its place, size and three-quarter facing. Nothing fires. It ends still, ready to drive, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "burrow_scorpion-burrowed_enter": {
+  "frame": "burrow_scorpion_idle",
+  "end_frame": "burrow_scorpion-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Subterranean Ambush Scorpion digs straight down on the spot, staying one whole, intact body with every leg and claw attached: its legs and claws churn and fling loose dark earth that stays close to it, and it sinks into a growing mound of soil until only a low round mound of dark earth remains, the glowing amber bands of its back and the tip of its spined tail showing through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "burrow_scorpion-burrowed_idle": {
+  "frame": "burrow_scorpion-burrowed",
+  "end_frame": "burrow_scorpion-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Subterranean Ambush Scorpion: only the glowing amber bands of its back and the tip of its spined tail show through the soil, completely still, the amber glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "burrow_scorpion-burrowed_attack": {
+  "frame": "burrow_scorpion-burrowed",
+  "end_frame": "burrow_scorpion-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The buried Subterranean Ambush Scorpion attacks at range: the mound heaves and a short row of jagged bone spikes bursts up from the soil at the mound's front edge toward the lower right, stays close to the mound, well inside the frame, then the spikes sink away and the mound settles back to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "burrow_scorpion-burrowed_leave": {
+  "frame": "burrow_scorpion-burrowed",
+  "end_frame": "burrow_scorpion_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Subterranean Ambush Scorpion heaves itself up out of the soil, shaking off loose earth, unfolding its legs and claws and raising its spined tail; the soil falls away and vanishes until it crouches alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle-burrowed_idle": {
+  "frame": "rhino_beetle-burrowed",
+  "end_frame": "rhino_beetle-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Bombardier Rhino-Beetle: only the tip of its curved horn and the glowing green ridges of its shell show through the soil, completely still, the green glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle-burrowed_walk": {
+  "frame": "rhino_beetle-burrowed",
+  "end_frame": "rhino_beetle-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of loose dark earth hiding the buried Bombardier Rhino-Beetle tunnels forward toward the lower right while staying in place in the frame: the soil heaves and ripples along its front edge and settles behind it in a steady rhythm, and only the tip of its curved horn and the glowing green ridges of its shell show through. The mound keeps its size and place. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle-burrowed_attack": {
+  "frame": "rhino_beetle-burrowed",
+  "end_frame": "rhino_beetle-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The buried Bombardier Rhino-Beetle fires a projectile from inside the mound: its horned head pushes up through the soil and fires toward the lower right with a compact bright acid-green flash right at the mound's front edge, well inside the frame; the projectile itself is not shown, no trail. Then it sinks back and the mound settles to its starting look. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle-burrowed_enter": {
+  "frame": "rhino_beetle_idle",
+  "end_frame": "rhino_beetle-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Bombardier Rhino-Beetle digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the tip of its curved horn and the glowing green ridges of its shell show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle-burrowed_leave": {
+  "frame": "rhino_beetle-burrowed",
+  "end_frame": "rhino_beetle_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Bombardier Rhino-Beetle heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "nectar_worker-burrowed_idle": {
+  "frame": "nectar_worker-burrowed",
+  "end_frame": "nectar_worker-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Forager Ant: only its two antennae and the glowing amber sacs of its abdomen show through the soil, completely still, the amber glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "nectar_worker-burrowed_attack": {
+  "frame": "nectar_worker-burrowed",
+  "end_frame": "nectar_worker-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The buried Forager Ant strikes at close range: it lunges partly up out of the front of the mound toward the lower right with its mandibles, a bright acid-green impact flash right in front of the mound, well inside the frame, then it sinks back and the mound settles to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "nectar_worker-burrowed_cast": {
+  "frame": "nectar_worker-burrowed",
+  "end_frame": "nectar_worker-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The buried Forager Ant works from inside the mound: the soil churns and shifts as it digs, small clods of earth puff up and fall back onto the mound, and a soft acid-green glow pulses once through the soil. Nothing leaves the mound, and it settles to its starting look. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "nectar_worker-burrowed_enter": {
+  "frame": "nectar_worker_idle",
+  "end_frame": "nectar_worker-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Forager Ant digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only its two antennae and the glowing amber sacs of its abdomen show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "nectar_worker-burrowed_leave": {
+  "frame": "nectar_worker-burrowed",
+  "end_frame": "nectar_worker_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Forager Ant heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "razor_mantis-burrowed_idle": {
+  "frame": "razor_mantis-burrowed",
+  "end_frame": "razor_mantis-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Razor Mantis: only the tips of its two folded scythe forelegs and its antennae show through the soil, completely still, a faint green glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "razor_mantis-burrowed_attack": {
+  "frame": "razor_mantis-burrowed",
+  "end_frame": "razor_mantis-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The buried Razor Mantis strikes at close range: it lunges partly up out of the front of the mound toward the lower right with its two scythe forelegs, a bright acid-green impact flash right in front of the mound, well inside the frame, then it sinks back and the mound settles to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "razor_mantis-burrowed_enter": {
+  "frame": "razor_mantis_idle",
+  "end_frame": "razor_mantis-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Razor Mantis digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the tips of its two folded scythe forelegs and its antennae show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "razor_mantis-burrowed_leave": {
+  "frame": "razor_mantis-burrowed",
+  "end_frame": "razor_mantis_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Razor Mantis heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "volatile_tick-burrowed_idle": {
+  "frame": "volatile_tick-burrowed",
+  "end_frame": "volatile_tick-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Acid-Burst Beetle: only the top of its glowing acid-green blistered back show through the soil, completely still, the acid-green glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "volatile_tick-burrowed_attack": {
+  "frame": "volatile_tick-burrowed",
+  "end_frame": "volatile_tick-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The buried Acid-Burst Beetle strikes at close range: it lunges partly up out of the front of the mound toward the lower right with its glowing acid-green back, which bursts in a short spray of acid, a bright acid-green impact flash right in front of the mound, well inside the frame, then it sinks back and the mound settles to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "volatile_tick-burrowed_enter": {
+  "frame": "volatile_tick_idle",
+  "end_frame": "volatile_tick-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Acid-Burst Beetle digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the top of its glowing acid-green blistered back show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "volatile_tick-burrowed_leave": {
+  "frame": "volatile_tick-burrowed",
+  "end_frame": "volatile_tick_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Acid-Burst Beetle heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "mortar_stag-burrowed_idle": {
+  "frame": "mortar_stag-burrowed",
+  "end_frame": "mortar_stag-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Bile-Artillery Beetle: only the open mouth of the bark mortar tube on its back show through the soil, completely still, a faint green glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "mortar_stag-burrowed_attack": {
+  "frame": "mortar_stag-burrowed",
+  "end_frame": "mortar_stag-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The buried Bile-Artillery Beetle fires a projectile from inside the mound: the bark mortar tube on its back pushes up through the soil and fires toward the lower right with a compact bright acid-green flash right at the mound's front edge, well inside the frame; the projectile itself is not shown, no trail. Then it sinks back and the mound settles to its starting look. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "mortar_stag-burrowed_enter": {
+  "frame": "mortar_stag_idle",
+  "end_frame": "mortar_stag-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Bile-Artillery Beetle digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the open mouth of the bark mortar tube on its back show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "mortar_stag-burrowed_leave": {
+  "frame": "mortar_stag-burrowed",
+  "end_frame": "mortar_stag_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Bile-Artillery Beetle heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "thorn_viper-burrowed_idle": {
+  "frame": "thorn_viper-burrowed",
+  "end_frame": "thorn_viper-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Spine-Spitter Cobra: only the top of its hooded head and a few green dorsal spines show through the soil, completely still, the green glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "thorn_viper-burrowed_enter": {
+  "frame": "thorn_viper_idle",
+  "end_frame": "thorn_viper-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Spine-Spitter Cobra digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the top of its hooded head and a few green dorsal spines show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "thorn_viper-burrowed_leave": {
+  "frame": "thorn_viper-burrowed",
+  "end_frame": "thorn_viper_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Spine-Spitter Cobra heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "stag_behemoth-burrowed_idle": {
+  "frame": "stag_behemoth-burrowed",
+  "end_frame": "stag_behemoth-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Armored Stag Behemoth: only the tips of its scythe tusks and the mossy armored ridge of its back show through the soil, completely still, the green glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "stag_behemoth-burrowed_attack": {
+  "frame": "stag_behemoth-burrowed",
+  "end_frame": "stag_behemoth-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The buried Armored Stag Behemoth strikes at close range: it lunges partly up out of the front of the mound toward the lower right with its huge scythe tusks, a bright acid-green impact flash right in front of the mound, well inside the frame, then it sinks back and the mound settles to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "stag_behemoth-burrowed_enter": {
+  "frame": "stag_behemoth_idle",
+  "end_frame": "stag_behemoth-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Armored Stag Behemoth digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the tips of its scythe tusks and the mossy armored ridge of its back show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "stag_behemoth-burrowed_leave": {
+  "frame": "stag_behemoth-burrowed",
+  "end_frame": "stag_behemoth_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Armored Stag Behemoth heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "hive_matron-burrowed_idle": {
+  "frame": "hive_matron-burrowed",
+  "end_frame": "hive_matron-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Hive Matron: only the orange leafy crest of her head show through the soil, completely still, the orange glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "hive_matron-burrowed_enter": {
+  "frame": "hive_matron_idle",
+  "end_frame": "hive_matron-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Hive Matron digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the orange leafy crest of her head show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "hive_matron-burrowed_leave": {
+  "frame": "hive_matron-burrowed",
+  "end_frame": "hive_matron_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Hive Matron heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "mycelium_shaman-burrowed_idle": {
+  "frame": "mycelium_shaman-burrowed",
+  "end_frame": "mycelium_shaman-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Mycelium Shaman: only the mushroom caps and glowing green spots on its back show through the soil, completely still, the green glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "mycelium_shaman-burrowed_walk": {
+  "frame": "mycelium_shaman-burrowed",
+  "end_frame": "mycelium_shaman-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of loose dark earth hiding the buried Mycelium Shaman tunnels forward toward the lower right while staying in place in the frame: the soil heaves and ripples along its front edge and settles behind it in a steady rhythm, and only the mushroom caps and glowing green spots on its back show through. The mound keeps its size and place. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "mycelium_shaman-burrowed_enter": {
+  "frame": "mycelium_shaman_idle",
+  "end_frame": "mycelium_shaman-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Mycelium Shaman digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the mushroom caps and glowing green spots on its back show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "mycelium_shaman-burrowed_leave": {
+  "frame": "mycelium_shaman-burrowed",
+  "end_frame": "mycelium_shaman_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The mound of dark earth bursts open and the Mycelium Shaman heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "moss_seedpod_dome-burrowed_idle": {
+  "frame": "moss_seedpod_dome-burrowed",
+  "end_frame": "moss_seedpod_dome-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "A low round mound of loose dark earth hides the buried Moss Seedpod: only the mossy green top of the pod with its glowing green core show through the soil, completely still, the green core pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "moss_seedpod_dome-burrowed_enter": {
+  "frame": "moss_seedpod_dome_idle",
+  "end_frame": "moss_seedpod_dome-burrowed",
+  "faction": "sylvan_swarm",
+  "prompt": "The Moss Seedpod sinks slowly straight down into the ground on the spot, loose dark earth heaping up around it, until only the mossy green top of the pod with its glowing green core peek out of a low round mound of soil. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "moss_seedpod_dome-burrowed_leave": {
+  "frame": "moss_seedpod_dome-burrowed",
+  "end_frame": "moss_seedpod_dome_idle",
+  "faction": "sylvan_swarm",
+  "prompt": "The Moss Seedpod rises slowly straight up out of the ground on the spot, loose dark earth sliding off it, until it stands whole and still in empty space with no soil left, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "ghoul_thrall-burrowed_idle": {
+  "frame": "ghoul_thrall-burrowed",
+  "end_frame": "ghoul_thrall-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Ghoul Thrall: only its glowing red spiked scalp and the tips of its clawed fingers show through the soil, completely still, the red glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "ghoul_thrall-burrowed_attack": {
+  "frame": "ghoul_thrall-burrowed",
+  "end_frame": "ghoul_thrall-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The buried Ghoul Thrall strikes at close range: it lunges partly up out of the front of the mound toward the lower right with its claws, a bright blood-red impact flash right in front of the mound, well inside the frame, then it sinks back and the mound settles to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "ghoul_thrall-burrowed_cast": {
+  "frame": "ghoul_thrall-burrowed",
+  "end_frame": "ghoul_thrall-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The buried Ghoul Thrall works from inside the mound: the soil churns and shifts as it digs, small clods of earth puff up and fall back onto the mound, and a soft blood-red glow pulses once through the soil. Nothing leaves the mound, and it settles to its starting look. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "ghoul_thrall-burrowed_enter": {
+  "frame": "ghoul_thrall_idle",
+  "end_frame": "ghoul_thrall-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Ghoul Thrall digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only its glowing red spiked scalp and the tips of its clawed fingers show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "ghoul_thrall-burrowed_leave": {
+  "frame": "ghoul_thrall-burrowed",
+  "end_frame": "ghoul_thrall_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Ghoul Thrall heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "crypt_stalker-burrowed_idle": {
+  "frame": "crypt_stalker-burrowed",
+  "end_frame": "crypt_stalker-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Feral Ghoul: only its red hood and the tips of its bony claws show through the soil, completely still, a faint red glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "crypt_stalker-burrowed_attack": {
+  "frame": "crypt_stalker-burrowed",
+  "end_frame": "crypt_stalker-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The buried Feral Ghoul strikes at close range: it lunges partly up out of the front of the mound toward the lower right with its bony claws, a bright blood-red impact flash right in front of the mound, well inside the frame, then it sinks back and the mound settles to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "crypt_stalker-burrowed_enter": {
+  "frame": "crypt_stalker_idle",
+  "end_frame": "crypt_stalker-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Feral Ghoul digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only its red hood and the tips of its bony claws show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "crypt_stalker-burrowed_leave": {
+  "frame": "crypt_stalker-burrowed",
+  "end_frame": "crypt_stalker_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Feral Ghoul heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blighted_bloater-burrowed_idle": {
+  "frame": "blighted_bloater-burrowed",
+  "end_frame": "blighted_bloater-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Blighted Bloater: only the top of its swollen stitched belly with its glowing red boils show through the soil, completely still, the red boils pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blighted_bloater-burrowed_attack": {
+  "frame": "blighted_bloater-burrowed",
+  "end_frame": "blighted_bloater-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The buried Blighted Bloater strikes at close range: it lunges partly up out of the front of the mound toward the lower right with its swollen belly, which bursts in a short spray of blood-red bile, a bright blood-red impact flash right in front of the mound, well inside the frame, then it sinks back and the mound settles to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blighted_bloater-burrowed_enter": {
+  "frame": "blighted_bloater_idle",
+  "end_frame": "blighted_bloater-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Blighted Bloater digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the top of its swollen stitched belly with its glowing red boils show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blighted_bloater-burrowed_leave": {
+  "frame": "blighted_bloater-burrowed",
+  "end_frame": "blighted_bloater_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Blighted Bloater heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_mortar-burrowed_idle": {
+  "frame": "necro_mortar-burrowed",
+  "end_frame": "necro_mortar-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Plague Mortar: only the skull-rimmed muzzle of its bone mortar show through the soil, completely still, a faint red glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_mortar-burrowed_attack": {
+  "frame": "necro_mortar-burrowed",
+  "end_frame": "necro_mortar-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The buried Plague Mortar fires a projectile from inside the mound: its skull-rimmed bone mortar pushes up through the soil and fires toward the lower right with a compact bright blood-red flash right at the mound's front edge, well inside the frame; the projectile itself is not shown, no trail. Then it sinks back and the mound settles to its starting look. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_mortar-burrowed_enter": {
+  "frame": "necro_mortar_idle",
+  "end_frame": "necro_mortar-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Plague Mortar digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the skull-rimmed muzzle of its bone mortar show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_mortar-burrowed_leave": {
+  "frame": "necro_mortar-burrowed",
+  "end_frame": "necro_mortar_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Plague Mortar heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "bone_juggernaut-burrowed_idle": {
+  "frame": "bone_juggernaut-burrowed",
+  "end_frame": "bone_juggernaut-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Bone Juggernaut: only the horns of its helmet and the top edge of its shield show through the soil, completely still, a faint red glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "bone_juggernaut-burrowed_walk": {
+  "frame": "bone_juggernaut-burrowed",
+  "end_frame": "bone_juggernaut-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of loose dark earth hiding the buried Bone Juggernaut tunnels forward toward the lower right while staying in place in the frame: the soil heaves and ripples along its front edge and settles behind it in a steady rhythm, and only the horns of its helmet and the top edge of its shield show through. The mound keeps its size and place. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "bone_juggernaut-burrowed_attack": {
+  "frame": "bone_juggernaut-burrowed",
+  "end_frame": "bone_juggernaut-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The buried Bone Juggernaut fires a projectile from inside the mound: its horned helmeted head, spitting pushes up through the soil and fires toward the lower right with a compact bright blood-red flash right at the mound's front edge, well inside the frame; the projectile itself is not shown, no trail. Then it sinks back and the mound settles to its starting look. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "bone_juggernaut-burrowed_enter": {
+  "frame": "bone_juggernaut_idle",
+  "end_frame": "bone_juggernaut-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Bone Juggernaut digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the horns of its helmet and the top edge of its shield show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "bone_juggernaut-burrowed_leave": {
+  "frame": "bone_juggernaut-burrowed",
+  "end_frame": "bone_juggernaut_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Bone Juggernaut heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blood_spitter-burrowed_idle": {
+  "frame": "blood_spitter-burrowed",
+  "end_frame": "blood_spitter-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Gargoyle Fiend: only the tips of its folded bat wings and its horns show through the soil, completely still, a faint red glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blood_spitter-burrowed_enter": {
+  "frame": "blood_spitter_idle",
+  "end_frame": "blood_spitter-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Gargoyle Fiend digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the tips of its folded bat wings and its horns show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "blood_spitter-burrowed_leave": {
+  "frame": "blood_spitter-burrowed",
+  "end_frame": "blood_spitter_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Gargoyle Fiend heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_burrower-burrowed_idle": {
+  "frame": "grave_burrower-burrowed",
+  "end_frame": "grave_burrower-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Crypt Fiend: only its horned skull head and a few spined coils of its body show through the soil, completely still, the red glow of its eyes pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_burrower-burrowed_attack": {
+  "frame": "grave_burrower-burrowed",
+  "end_frame": "grave_burrower-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The buried Crypt Fiend attacks at range: the mound heaves and a short row of jagged bone spikes with a blood-red glow bursts up from the soil at the mound's front edge toward the lower right, stays close to the mound, well inside the frame, then the spikes sink away and the mound settles back to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_burrower-burrowed_enter": {
+  "frame": "grave_burrower_idle",
+  "end_frame": "grave_burrower-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Crypt Fiend digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only its horned skull head and a few spined coils of its body show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_burrower-burrowed_leave": {
+  "frame": "grave_burrower-burrowed",
+  "end_frame": "grave_burrower_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Crypt Fiend heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "abomination_behemoth-burrowed_idle": {
+  "frame": "abomination_behemoth-burrowed",
+  "end_frame": "abomination_behemoth-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Abomination Behemoth: only its bony spined back and the tips of its tusks show through the soil, completely still, a faint red glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "abomination_behemoth-burrowed_attack": {
+  "frame": "abomination_behemoth-burrowed",
+  "end_frame": "abomination_behemoth-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The buried Abomination Behemoth strikes at close range: it lunges partly up out of the front of the mound toward the lower right with its tusks, a bright blood-red impact flash right in front of the mound, well inside the frame, then it sinks back and the mound settles to its starting look. No projectiles. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "abomination_behemoth-burrowed_enter": {
+  "frame": "abomination_behemoth_idle",
+  "end_frame": "abomination_behemoth-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Abomination Behemoth digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only its bony spined back and the tips of its tusks show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "abomination_behemoth-burrowed_leave": {
+  "frame": "abomination_behemoth-burrowed",
+  "end_frame": "abomination_behemoth_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Abomination Behemoth heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vampire_matriarch-burrowed_idle": {
+  "frame": "vampire_matriarch-burrowed",
+  "end_frame": "vampire_matriarch-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Vampire Matriarch: only the tips of her folded red wings and her horned crown show through the soil, completely still, a faint red glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vampire_matriarch-burrowed_enter": {
+  "frame": "vampire_matriarch_idle",
+  "end_frame": "vampire_matriarch-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Vampire Matriarch digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the tips of her folded red wings and her horned crown show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vampire_matriarch-burrowed_leave": {
+  "frame": "vampire_matriarch-burrowed",
+  "end_frame": "vampire_matriarch_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Vampire Matriarch heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_acolyte-burrowed_idle": {
+  "frame": "necro_acolyte-burrowed",
+  "end_frame": "necro_acolyte-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Necromancer Acolyte: only the top of its dark hood and the skull at the top of its staff show through the soil, completely still, the red glow of the skull pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_acolyte-burrowed_walk": {
+  "frame": "necro_acolyte-burrowed",
+  "end_frame": "necro_acolyte-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of loose dark earth hiding the buried Necromancer Acolyte tunnels forward toward the lower right while staying in place in the frame: the soil heaves and ripples along its front edge and settles behind it in a steady rhythm, and only the top of its dark hood and the skull at the top of its staff show through. The mound keeps its size and place. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_acolyte-burrowed_enter": {
+  "frame": "necro_acolyte_idle",
+  "end_frame": "necro_acolyte-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Necromancer Acolyte digs straight down on the spot, staying one whole, intact body: it churns and flings loose dark earth that stays close to it, and it sinks into a growing mound of soil until only the top of its dark hood and the skull at the top of its staff show through. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "necro_acolyte-burrowed_leave": {
+  "frame": "necro_acolyte-burrowed",
+  "end_frame": "necro_acolyte_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The mound of dark earth bursts open and the Necromancer Acolyte heaves itself up out of the soil, shaking off loose earth; the soil falls away and vanishes until it stands alone and still in empty space, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_cairn-burrowed_idle": {
+  "frame": "grave_cairn-burrowed",
+  "end_frame": "grave_cairn-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "A low round mound of loose dark earth hides the buried Grave Cairn: only the topmost skulls and bones of the cairn with their red glow show through the soil, completely still, the red glow pulsing softly. The mound keeps the same size and place in the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_cairn-burrowed_enter": {
+  "frame": "grave_cairn_idle",
+  "end_frame": "grave_cairn-burrowed",
+  "faction": "nocturne_coven",
+  "prompt": "The Grave Cairn sinks slowly straight down into the ground on the spot, loose dark earth heaping up around it, until only the topmost skulls and bones of the cairn with their red glow peek out of a low round mound of soil. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "grave_cairn-burrowed_leave": {
+  "frame": "grave_cairn-burrowed",
+  "end_frame": "grave_cairn_idle",
+  "faction": "nocturne_coven",
+  "prompt": "The Grave Cairn rises slowly straight up out of the ground on the spot, loose dark earth sliding off it, until it stands whole and still in empty space with no soil left, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "colossus_mech-high_impact_idle": {
+  "frame": "colossus_mech-high_impact",
+  "end_frame": "colossus_mech-high_impact",
+  "faction": "automaton_directorate",
+  "prompt": "The Titan AA-Walker stands still in high-impact mode with its two long shoulder cannons raised; only a faint cyan glow along the cannons pulses slowly. It keeps the same size, pose and place in the frame. Nothing fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "colossus_mech-high_impact_walk": {
+  "frame": "colossus_mech-high_impact",
+  "end_frame": "colossus_mech-high_impact",
+  "faction": "automaton_directorate",
+  "prompt": "The Titan AA-Walker in high-impact mode moves forward toward the lower right while walking in place: heavy stomping strides, the body rocking with each step, the two long shoulder cannons staying raised. It keeps its size and place in the frame. Nothing fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "colossus_mech-high_impact_attack": {
+  "frame": "colossus_mech-high_impact",
+  "end_frame": "colossus_mech-high_impact",
+  "faction": "automaton_directorate",
+  "prompt": "The Titan AA-Walker in high-impact mode fires a projectile from each raised shoulder cannon, one after the other: a short recoil, a compact bright electric cyan-white muzzle flash at each tip that stays inside the frame, a puff of smoke, then the glow settles. The shells themselves are not shown: no tracer, no trail. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "colossus_mech-high_impact_enter": {
+  "frame": "colossus_mech_idle",
+  "end_frame": "colossus_mech-high_impact",
+  "faction": "automaton_directorate",
+  "prompt": "The Titan AA-Walker reconfigures its shoulder weapons: the rocket pods on its shoulders unlock and fold open into two long heavy cannons that tilt up to a steep angle, the muzzles inside the frame. It keeps its place, size and three-quarter facing. Nothing fires. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "colossus_mech-high_impact_leave": {
+  "frame": "colossus_mech-high_impact",
+  "end_frame": "colossus_mech_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Titan AA-Walker folds its two long shoulder cannons back down and closes them into rocket pods on its shoulders. It keeps its place, size and three-quarter facing. Nothing fires. It ends still, exactly as the end frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vector_interceptor-assault_mode_idle": {
+  "frame": "vector_interceptor-assault_mode",
+  "end_frame": "vector_interceptor-assault_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The landed Vector Interceptor stands on its two armored legs in assault mode, completely still; only its cyan engine lights pulse slowly. It keeps the same size, pose and place in the frame. Nothing fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vector_interceptor-assault_mode_walk": {
+  "frame": "vector_interceptor-assault_mode",
+  "end_frame": "vector_interceptor-assault_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The landed Vector Interceptor moves forward toward the lower right while walking in place on its two armored legs: a clear striding mech gait, the body bobbing with each step, wings folded on its back. It keeps its size and place in the frame. Nothing fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vector_interceptor-assault_mode_attack": {
+  "frame": "vector_interceptor-assault_mode",
+  "end_frame": "vector_interceptor-assault_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The landed Vector Interceptor fires a burst of projectiles from its twin-barrelled gun toward the lower right: rapid compact electric cyan-white muzzle flashes right at the barrels, well inside the frame, the barrels spinning; the bullets themselves are not shown, no tracers, no trails. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vector_interceptor-assault_mode_enter": {
+  "frame": "vector_interceptor_idle",
+  "end_frame": "vector_interceptor-assault_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The Vector Interceptor lands and transforms on the spot: its wings fold up against its back, two sturdy armored legs unfold from beneath the fuselage and plant on the ground, and a twin-barrelled gun swings down under its nose. It keeps its place, size and three-quarter facing. Nothing fires. It ends still, standing, exactly as the end frame. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "vector_interceptor-assault_mode_leave": {
+  "frame": "vector_interceptor-assault_mode",
+  "end_frame": "vector_interceptor_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The landed Vector Interceptor transforms back into a jet on the spot: the twin-barrelled gun swings up, the two legs fold back into the fuselage, and the wings unfold out to the sides as it lifts into a hover. It keeps its place, size and three-quarter facing. Nothing fires. It ends still, hovering, exactly as the end frame. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "sky_bastion-defender_mode_idle": {
+  "frame": "sky_bastion-defender_mode",
+  "end_frame": "sky_bastion-defender_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The Sky Bastion hovers in place in defender mode with its belly cannon pointing straight down, a slight slow bob, the small cyan ring at the muzzle pulsing slowly. It keeps the same size, pose and place in the frame. Nothing fires. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "sky_bastion-defender_mode_attack": {
+  "frame": "sky_bastion-defender_mode",
+  "end_frame": "sky_bastion-defender_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The Sky Bastion in defender mode fires a projectile straight down from its belly cannon: a short recoil and a compact bright electric cyan-white muzzle flash just below the cannon, well inside the frame, then the glow settles. The shell itself is not shown: no tracer, no trail. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "sky_bastion-defender_mode_enter": {
+  "frame": "sky_bastion_idle",
+  "end_frame": "sky_bastion-defender_mode",
+  "faction": "automaton_directorate",
+  "prompt": "The Sky Bastion deploys into defender mode while hovering in place: a heavy cannon unfolds from its belly and swings to point straight down below it, and a small ring of cyan light lights up at its muzzle. It keeps its place, size and three-quarter facing. Nothing fires. It ends still, exactly as the end frame. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "sky_bastion-defender_mode_leave": {
+  "frame": "sky_bastion-defender_mode",
+  "end_frame": "sky_bastion_idle",
+  "faction": "automaton_directorate",
+  "prompt": "The Sky Bastion leaves defender mode while hovering in place: the cyan ring at the muzzle goes out and the belly cannon folds back up into its hull. It keeps its place, size and three-quarter facing. Nothing fires. It ends still, exactly as the end frame. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "stealth_eye_orb-surveillance_idle": {
+  "frame": "stealth_eye_orb-surveillance",
+  "end_frame": "stealth_eye_orb-surveillance",
+  "faction": "cosmic_enclave",
+  "prompt": "The Stealth Eye Orb hovers perfectly still in surveillance mode, its ring of sensor vanes spread around it; only the violet lens pulses slowly. It keeps the same size, pose and place in the frame. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "stealth_eye_orb-surveillance_enter": {
+  "frame": "stealth_eye_orb_idle",
+  "end_frame": "stealth_eye_orb-surveillance",
+  "faction": "cosmic_enclave",
+  "prompt": "The Stealth Eye Orb enters surveillance mode while hovering in place: its silver outer ring opens out into a wider ring of thin sensor vanes around the orb, and its violet lens brightens. It keeps its place, size and three-quarter facing. It ends still, exactly as the end frame. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "stealth_eye_orb-surveillance_leave": {
+  "frame": "stealth_eye_orb-surveillance",
+  "end_frame": "stealth_eye_orb_idle",
+  "faction": "cosmic_enclave",
+  "prompt": "The Stealth Eye Orb leaves surveillance mode while hovering in place: its ring of sensor vanes folds back into its silver outer ring, and its violet lens dims to its normal glow. It keeps its place, size and three-quarter facing. It ends still, exactly as the end frame. No speed lines, no air streaks, no motion lines. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
  }
 }
