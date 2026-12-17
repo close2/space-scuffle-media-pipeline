@@ -593,3 +593,9 @@ ok(redo27) necro_mortar-burrowed_idle 401s
 ok(redo27) necro_mortar-burrowed_attack 396s
 ok(redo27) necro_mortar-burrowed_leave 383s
 REDO27_DONE
+ok(redo28) bone_juggernaut-burrowed_enter 427s
+ok(redo28) bone_juggernaut-burrowed_idle 387s
+ok(redo28) bone_juggernaut-burrowed_walk 405s
+ok(redo28) bone_juggernaut-burrowed_attack 383s
+ok(redo28) bone_juggernaut-burrowed_leave 378s
+REDO28_DONE
