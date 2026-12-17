@@ -627,3 +627,8 @@ ok(redo34) colossus_mech-high_impact_walk 404s
 ok(redo34) colossus_mech-high_impact_attack 384s
 ok(redo34) colossus_mech-high_impact_leave 369s
 REDO34_DONE
+ok(redo35) grave_burrower-burrowed_enter 421s
+ok(redo35) grave_burrower-burrowed_idle 399s
+ok(redo35) grave_burrower-burrowed_attack 419s
+ok(redo35) grave_burrower-burrowed_leave 386s
+REDO35_DONE
