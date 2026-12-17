@@ -612,3 +612,8 @@ ok(redo31) abomination_behemoth-burrowed_idle 386s
 ok(redo31) abomination_behemoth-burrowed_attack 408s
 ok(redo31) abomination_behemoth-burrowed_leave 391s
 REDO31_DONE
+ok(redo32) necro_acolyte-burrowed_enter 431s
+ok(redo32) necro_acolyte-burrowed_idle 380s
+ok(redo32) necro_acolyte-burrowed_walk 385s
+ok(redo32) necro_acolyte-burrowed_leave 387s
+REDO32_DONE

@@ -1,0 +1,5 @@
+# redo32: necro_acolyte-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+necro_acolyte-burrowed_enter raw/videos_g3/necro_acolyte-burrowed_enter.mp4 raw/keyframes_g3/necro_acolyte_idle.png
+necro_acolyte-burrowed_idle raw/videos_g3/necro_acolyte-burrowed_idle.mp4 raw/keyframes_g3/necro_acolyte-burrowed.png
+necro_acolyte-burrowed_walk raw/videos_g3/necro_acolyte-burrowed_walk.mp4 raw/keyframes_g3/necro_acolyte-burrowed.png
+necro_acolyte-burrowed_leave raw/videos_g3/necro_acolyte-burrowed_leave.mp4 raw/keyframes_g3/necro_acolyte-burrowed.png
