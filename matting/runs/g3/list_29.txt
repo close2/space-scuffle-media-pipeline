@@ -1,0 +1,4 @@
+# redo29: blood_spitter-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+blood_spitter-burrowed_enter raw/videos_g3/blood_spitter-burrowed_enter.mp4 raw/keyframes_g3/blood_spitter_idle.png
+blood_spitter-burrowed_idle raw/videos_g3/blood_spitter-burrowed_idle.mp4 raw/keyframes_g3/blood_spitter-burrowed.png
+blood_spitter-burrowed_leave raw/videos_g3/blood_spitter-burrowed_leave.mp4 raw/keyframes_g3/blood_spitter-burrowed.png

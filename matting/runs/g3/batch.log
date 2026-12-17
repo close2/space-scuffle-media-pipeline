@@ -599,3 +599,7 @@ ok(redo28) bone_juggernaut-burrowed_walk 405s
 ok(redo28) bone_juggernaut-burrowed_attack 383s
 ok(redo28) bone_juggernaut-burrowed_leave 378s
 REDO28_DONE
+ok(redo29) blood_spitter-burrowed_enter 416s
+ok(redo29) blood_spitter-burrowed_idle 395s
+ok(redo29) blood_spitter-burrowed_leave 409s
+REDO29_DONE
