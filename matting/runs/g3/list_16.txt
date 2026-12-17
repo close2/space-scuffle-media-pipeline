@@ -1,0 +1,5 @@
+# redo16: razor_mantis-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+razor_mantis-burrowed_enter raw/videos_g3/razor_mantis-burrowed_enter.mp4 raw/keyframes_g3/razor_mantis_idle.png
+razor_mantis-burrowed_idle raw/videos_g3/razor_mantis-burrowed_idle.mp4 raw/keyframes_g3/razor_mantis-burrowed.png
+razor_mantis-burrowed_attack raw/videos_g3/razor_mantis-burrowed_attack.mp4 raw/keyframes_g3/razor_mantis-burrowed.png
+razor_mantis-burrowed_leave raw/videos_g3/razor_mantis-burrowed_leave.mp4 raw/keyframes_g3/razor_mantis-burrowed.png

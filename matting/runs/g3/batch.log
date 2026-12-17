@@ -550,3 +550,8 @@ ok(redo15) nectar_worker-burrowed_attack 372s
 ok(redo15) nectar_worker-burrowed_cast 389s
 ok(redo15) nectar_worker-burrowed_leave 372s
 REDO15_DONE
+ok(redo16) razor_mantis-burrowed_enter 413s
+ok(redo16) razor_mantis-burrowed_idle 474s
+ok(redo16) razor_mantis-burrowed_attack 438s
+ok(redo16) razor_mantis-burrowed_leave 413s
+REDO16_DONE

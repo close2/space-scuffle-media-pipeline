@@ -26,6 +26,11 @@ the machine they ran on.
     the `/image` command, clips by `/animate` with Start and End frames). They take a job file (`JOBS`), upload
     pictures under content-addressed names, and refuse a grid tile seen before in the run or a download equal to an
     earlier one (a stale tile once shifted keyframe names by one).
+  - `omni_api.py` (2026-12-17): the same clips without Flow, while Flow had no credits: Omni 1.2 Flash on Vertex
+    AI's Interactions API (OAuth through gcloud), sending exactly the request of the game repository's
+    `crates/asset_baker/src/omni_client.rs` with the same prompt and grey start/end pictures Flow gets. It takes
+    the same job file as `clips_v2.py`, checks every download with ffprobe, and writes one line per started
+    (paid) request to `raw/videos_g3/api_spend.md`. Several workers may share a job file (claim files).
 - `matting/`: MatAnyone 2 scripts and the comparison report. The model weights are not included; MatAnyone 2 is
   licensed for non-commercial use only (`MatAnyone2-LICENSE.txt`).
 - `raw/keyframes_g3/`: generated keyframes (2K RGBA PNG) with the prompts used and the generation log.
