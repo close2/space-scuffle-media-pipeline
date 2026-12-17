@@ -573,3 +573,7 @@ ok(redo22) mycelium_shaman-burrowed_idle 382s
 ok(redo22) mycelium_shaman-burrowed_walk 375s
 ok(redo22) mycelium_shaman-burrowed_leave 385s
 REDO22_DONE
+ok(redo23) moss_seedpod_dome-burrowed_enter 417s
+ok(redo23) moss_seedpod_dome-burrowed_idle 404s
+ok(redo23) moss_seedpod_dome-burrowed_leave 386s
+REDO23_DONE
