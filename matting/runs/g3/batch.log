@@ -621,3 +621,9 @@ ok(redo33) grave_cairn-burrowed_enter 448s
 ok(redo33) grave_cairn-burrowed_idle 394s
 ok(redo33) grave_cairn-burrowed_leave 393s
 REDO33_DONE
+ok(redo34) colossus_mech-high_impact_enter 407s
+ok(redo34) colossus_mech-high_impact_idle 398s
+ok(redo34) colossus_mech-high_impact_walk 404s
+ok(redo34) colossus_mech-high_impact_attack 384s
+ok(redo34) colossus_mech-high_impact_leave 369s
+REDO34_DONE

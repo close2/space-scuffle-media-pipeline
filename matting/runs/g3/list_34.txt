@@ -1,0 +1,6 @@
+# redo34: colossus_mech-high_impact (missing-media.md §2), seeded from each clip's start keyframe.
+colossus_mech-high_impact_enter raw/videos_g3/colossus_mech-high_impact_enter.mp4 raw/keyframes_g3/colossus_mech_idle.png
+colossus_mech-high_impact_idle raw/videos_g3/colossus_mech-high_impact_idle.mp4 raw/keyframes_g3/colossus_mech-high_impact.png
+colossus_mech-high_impact_walk raw/videos_g3/colossus_mech-high_impact_walk.mp4 raw/keyframes_g3/colossus_mech-high_impact.png
+colossus_mech-high_impact_attack raw/videos_g3/colossus_mech-high_impact_attack.mp4 raw/keyframes_g3/colossus_mech-high_impact.png
+colossus_mech-high_impact_leave raw/videos_g3/colossus_mech-high_impact_leave.mp4 raw/keyframes_g3/colossus_mech-high_impact.png
