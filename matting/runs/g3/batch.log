@@ -577,3 +577,9 @@ ok(redo23) moss_seedpod_dome-burrowed_enter 417s
 ok(redo23) moss_seedpod_dome-burrowed_idle 404s
 ok(redo23) moss_seedpod_dome-burrowed_leave 386s
 REDO23_DONE
+ok(redo24) ghoul_thrall-burrowed_enter 408s
+ok(redo24) ghoul_thrall-burrowed_idle 387s
+ok(redo24) ghoul_thrall-burrowed_attack 400s
+ok(redo24) ghoul_thrall-burrowed_cast 388s
+ok(redo24) ghoul_thrall-burrowed_leave 403s
+REDO24_DONE

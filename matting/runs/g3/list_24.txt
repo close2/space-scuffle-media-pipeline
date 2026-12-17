@@ -1,0 +1,6 @@
+# redo24: ghoul_thrall-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+ghoul_thrall-burrowed_enter raw/videos_g3/ghoul_thrall-burrowed_enter.mp4 raw/keyframes_g3/ghoul_thrall_idle.png
+ghoul_thrall-burrowed_idle raw/videos_g3/ghoul_thrall-burrowed_idle.mp4 raw/keyframes_g3/ghoul_thrall-burrowed.png
+ghoul_thrall-burrowed_attack raw/videos_g3/ghoul_thrall-burrowed_attack.mp4 raw/keyframes_g3/ghoul_thrall-burrowed.png
+ghoul_thrall-burrowed_cast raw/videos_g3/ghoul_thrall-burrowed_cast.mp4 raw/keyframes_g3/ghoul_thrall-burrowed.png
+ghoul_thrall-burrowed_leave raw/videos_g3/ghoul_thrall-burrowed_leave.mp4 raw/keyframes_g3/ghoul_thrall-burrowed.png
