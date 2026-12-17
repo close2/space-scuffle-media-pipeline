@@ -555,3 +555,8 @@ ok(redo16) razor_mantis-burrowed_idle 474s
 ok(redo16) razor_mantis-burrowed_attack 438s
 ok(redo16) razor_mantis-burrowed_leave 413s
 REDO16_DONE
+ok(redo17) volatile_tick-burrowed_enter 527s
+ok(redo17) volatile_tick-burrowed_idle 440s
+ok(redo17) volatile_tick-burrowed_attack 444s
+ok(redo17) volatile_tick-burrowed_leave 419s
+REDO17_DONE

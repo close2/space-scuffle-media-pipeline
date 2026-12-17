@@ -115,3 +115,39 @@ One line per started request, written when the request was sent (outcome updated
 | 2026-12-17T15:26:02Z | blood_spitter-burrowed_leave | gemini-omni-1.2-flash | ChA4MTFhZGM5OWUwZmMxZTRlEAgaAjdjKgRtYWlu | started | 45 | 2520 |
 | 2026-12-17T15:27:29Z | blood_spitter-burrowed_idle | gemini-omni-1.2-flash | ChA4MTc0ZjNjZDI0Yjk2MGI1EAgaAjYxKgRtYWlu | completed, downloaded (96 frames) | 0 | 2520 |
 | 2026-12-17T15:27:33Z | grave_burrower-burrowed_idle | gemini-omni-1.2-flash | ChBjNzJmMTUwMGQ5NWYxNmRkEAgaAmJlKgRtYWlu | started | 45 | 2565 |
+| 2026-12-17T15:28:19Z | blood_spitter-burrowed_enter | gemini-omni-1.2-flash | ChA4YjM4YTlkNjRkZTNmZjUwEAgaAjUwKgRtYWlu | completed, downloaded (96 frames) | 0 | 2565 |
+| 2026-12-17T15:28:22Z | grave_burrower-burrowed_attack | gemini-omni-1.2-flash | ChA2MDczYmMwZDExNzMxZjQ3EAgaAjJiKgRtYWlu | started | 45 | 2610 |
+| 2026-12-17T15:30:26Z | blood_spitter-burrowed_leave | gemini-omni-1.2-flash | ChA4MTFhZGM5OWUwZmMxZTRlEAgaAjdjKgRtYWlu | completed, downloaded (96 frames) | 0 | 2610 |
+| 2026-12-17T15:30:29Z | grave_burrower-burrowed_enter | gemini-omni-1.2-flash | ChBmMTkyYzdiYmMzM2M5MTAyEAgaAjA0KgRtYWlu | started | 45 | 2655 |
+| 2026-12-17T15:34:12Z | grave_burrower-burrowed_attack | gemini-omni-1.2-flash | ChA2MDczYmMwZDExNzMxZjQ3EAgaAjJiKgRtYWlu | completed, downloaded (96 frames) | 0 | 2655 |
+| 2026-12-17T15:34:15Z | grave_burrower-burrowed_leave | gemini-omni-1.2-flash | ChBhMDUzMGE1NTRjZjU2ZjczEAgaAjI1KgRtYWlu | started | 45 | 2700 |
+| 2026-12-17T15:34:43Z | grave_burrower-burrowed_idle | gemini-omni-1.2-flash | ChBjNzJmMTUwMGQ5NWYxNmRkEAgaAmJlKgRtYWlu | completed, downloaded (96 frames) | 0 | 2700 |
+| 2026-12-17T15:34:47Z | abomination_behemoth-burrowed_idle | gemini-omni-1.2-flash | ChBmY2Q5NDczOGIyNzU4YTJiEAgaAjA1KgRtYWlu | started | 45 | 2745 |
+| 2026-12-17T15:37:46Z | grave_burrower-burrowed_enter | gemini-omni-1.2-flash | ChBmMTkyYzdiYmMzM2M5MTAyEAgaAjA0KgRtYWlu | completed, downloaded (96 frames) | 0 | 2745 |
+| 2026-12-17T15:37:49Z | abomination_behemoth-burrowed_attack | gemini-omni-1.2-flash | ChBhNDI5MTgxODkwOWYxNGRkEAgaAmY1KgRtYWlu | started | 45 | 2790 |
+| 2026-12-17T15:42:25Z | abomination_behemoth-burrowed_idle | gemini-omni-1.2-flash | ChBmY2Q5NDczOGIyNzU4YTJiEAgaAjA1KgRtYWlu | completed, downloaded (96 frames) | 0 | 2790 |
+| 2026-12-17T15:42:29Z | abomination_behemoth-burrowed_enter | gemini-omni-1.2-flash | ChBmOTkyYWEzY2I3MGI3OTZlEAgaAmIwKgRtYWlu | started | 45 | 2835 |
+| 2026-12-17T15:43:13Z | abomination_behemoth-burrowed_attack | gemini-omni-1.2-flash | ChBhNDI5MTgxODkwOWYxNGRkEAgaAmY1KgRtYWlu | completed, downloaded (96 frames) | 0 | 2835 |
+| 2026-12-17T15:43:17Z | abomination_behemoth-burrowed_leave | gemini-omni-1.2-flash | ChAyNWQyZjZmMjE5YWFjYTY4EAgaAjIwKgRtYWlu | started | 45 | 2880 |
+| 2026-12-17T15:44:24Z | grave_burrower-burrowed_leave | gemini-omni-1.2-flash | ChBhMDUzMGE1NTRjZjU2ZjczEAgaAjI1KgRtYWlu | failed: status failed "" | 0 | 2880 |
+| 2026-12-17T15:44:27Z | vampire_matriarch-burrowed_idle | gemini-omni-1.2-flash | ChBhMjUwNDU0ZmJkZTFmYzU3EAgaAjE5KgRtYWlu | started | 45 | 2925 |
+| 2026-12-17T15:47:09Z | vampire_matriarch-burrowed_idle | gemini-omni-1.2-flash | ChBhMjUwNDU0ZmJkZTFmYzU3EAgaAjE5KgRtYWlu | completed, downloaded (96 frames) | 0 | 2925 |
+| 2026-12-17T15:47:12Z | vampire_matriarch-burrowed_enter | gemini-omni-1.2-flash | ChBhZWFhNTc4NjE5MzBmZTY0EAgaAmNkKgRtYWlu | started | 45 | 2970 |
+| 2026-12-17T15:48:43Z | abomination_behemoth-burrowed_enter | gemini-omni-1.2-flash | ChBmOTkyYWEzY2I3MGI3OTZlEAgaAmIwKgRtYWlu | completed, downloaded (96 frames) | 0 | 2970 |
+| 2026-12-17T15:48:46Z | vampire_matriarch-burrowed_leave | gemini-omni-1.2-flash | ChA0ZTBjYzcyNzI3NTAzMzUyEAgaAmE0KgRtYWlu | started | 45 | 3015 |
+| 2026-12-17T15:48:52Z | abomination_behemoth-burrowed_leave | gemini-omni-1.2-flash | ChAyNWQyZjZmMjE5YWFjYTY4EAgaAjIwKgRtYWlu | completed, downloaded (96 frames) | 0 | 3015 |
+| 2026-12-17T15:48:55Z | necro_acolyte-burrowed_idle | gemini-omni-1.2-flash | ChBmZTlkZWZiMGEyMjEyMTUxEAgaAmZlKgRtYWlu | started | 45 | 3060 |
+| 2026-12-17T15:50:52Z | vampire_matriarch-burrowed_enter | gemini-omni-1.2-flash | ChBhZWFhNTc4NjE5MzBmZTY0EAgaAmNkKgRtYWlu | completed, downloaded (96 frames) | 0 | 3060 |
+| 2026-12-17T15:50:55Z | necro_acolyte-burrowed_walk | gemini-omni-1.2-flash | ChBkYjgxZGIzYjU1ZjRlMWUzEAgaAjc4KgRtYWlu | started | 45 | 3105 |
+| 2026-12-17T15:53:41Z | vampire_matriarch-burrowed_leave | gemini-omni-1.2-flash | ChA0ZTBjYzcyNzI3NTAzMzUyEAgaAmE0KgRtYWlu | completed, downloaded (96 frames) | 0 | 3105 |
+| 2026-12-17T15:53:44Z | necro_acolyte-burrowed_enter | gemini-omni-1.2-flash | ChA0YmYxYTcxOGUxOGVlNjVmEAgaAjcyKgRtYWlu | started | 45 | 3150 |
+| 2026-12-17T15:54:10Z | necro_acolyte-burrowed_idle | gemini-omni-1.2-flash | ChBmZTlkZWZiMGEyMjEyMTUxEAgaAmZlKgRtYWlu | completed, downloaded (96 frames) | 0 | 3150 |
+| 2026-12-17T15:54:13Z | necro_acolyte-burrowed_leave | gemini-omni-1.2-flash | ChBhMzdkYTU1ZjlkMzI1NDgyEAgaAmM1KgRtYWlu | started | 45 | 3195 |
+| 2026-12-17T15:55:20Z | necro_acolyte-burrowed_walk | gemini-omni-1.2-flash | ChBkYjgxZGIzYjU1ZjRlMWUzEAgaAjc4KgRtYWlu | completed, downloaded (96 frames) | 0 | 3195 |
+| 2026-12-17T15:55:22Z | grave_cairn-burrowed_idle | gemini-omni-1.2-flash | ChBlZjEzNTRmMTkyMDhjOTgwEAgaAmQyKgRtYWlu | started | 45 | 3240 |
+| 2026-12-17T15:58:56Z | grave_cairn-burrowed_idle | gemini-omni-1.2-flash | ChBlZjEzNTRmMTkyMDhjOTgwEAgaAmQyKgRtYWlu | completed, downloaded (96 frames) | 0 | 3240 |
+| 2026-12-17T15:59:00Z | grave_cairn-burrowed_enter | gemini-omni-1.2-flash | ChA4NmFjODJkZTI3OGZiY2VjEAgaAjZkKgRtYWlu | started | 45 | 3285 |
+| 2026-12-17T15:59:59Z | necro_acolyte-burrowed_leave | gemini-omni-1.2-flash | ChBhMzdkYTU1ZjlkMzI1NDgyEAgaAmM1KgRtYWlu | completed, downloaded (96 frames) | 0 | 3285 |
+| 2026-12-17T16:00:02Z | grave_cairn-burrowed_leave | gemini-omni-1.2-flash | ChAwMmJkOGUzNDA5OGY2OTM3EAgaAmY0KgRtYWlu | started | 45 | 3330 |
+| 2026-12-17T16:00:30Z | necro_acolyte-burrowed_enter | gemini-omni-1.2-flash | ChA0YmYxYTcxOGUxOGVlNjVmEAgaAjcyKgRtYWlu | completed, downloaded (96 frames) | 0 | 3330 |
+| 2026-12-17T16:00:34Z | colossus_mech-high_impact_idle | gemini-omni-1.2-flash | ChBiMDMxNTA0MzhiNjc4ZWFkEAgaAmFkKgRtYWlu | started | 45 | 3375 |
