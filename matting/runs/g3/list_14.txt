@@ -1,0 +1,6 @@
+# redo14: rhino_beetle-burrowed (missing-media.md §2 row 3), seeded from each clip's start keyframe.
+rhino_beetle-burrowed_enter raw/videos_g3/rhino_beetle-burrowed_enter.mp4 raw/keyframes_g3/rhino_beetle_idle.png
+rhino_beetle-burrowed_idle raw/videos_g3/rhino_beetle-burrowed_idle.mp4 raw/keyframes_g3/rhino_beetle-burrowed.png
+rhino_beetle-burrowed_walk raw/videos_g3/rhino_beetle-burrowed_walk.mp4 raw/keyframes_g3/rhino_beetle-burrowed.png
+rhino_beetle-burrowed_attack raw/videos_g3/rhino_beetle-burrowed_attack.mp4 raw/keyframes_g3/rhino_beetle-burrowed.png
+rhino_beetle-burrowed_leave raw/videos_g3/rhino_beetle-burrowed_leave.mp4 raw/keyframes_g3/rhino_beetle-burrowed.png

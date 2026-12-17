@@ -538,3 +538,9 @@ ok(redo13) burrow_scorpion-burrowed_idle 372s
 ok(redo13) burrow_scorpion-burrowed_attack 381s
 ok(redo13) burrow_scorpion-burrowed_leave 382s
 REDO13_DONE
+ok(redo14) rhino_beetle-burrowed_enter 433s
+ok(redo14) rhino_beetle-burrowed_idle 401s
+ok(redo14) rhino_beetle-burrowed_walk 389s
+ok(redo14) rhino_beetle-burrowed_attack 385s
+ok(redo14) rhino_beetle-burrowed_leave 399s
+REDO14_DONE
