@@ -1,0 +1,4 @@
+# redo33: grave_cairn-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+grave_cairn-burrowed_enter raw/videos_g3/grave_cairn-burrowed_enter.mp4 raw/keyframes_g3/grave_cairn_idle.png
+grave_cairn-burrowed_idle raw/videos_g3/grave_cairn-burrowed_idle.mp4 raw/keyframes_g3/grave_cairn-burrowed.png
+grave_cairn-burrowed_leave raw/videos_g3/grave_cairn-burrowed_leave.mp4 raw/keyframes_g3/grave_cairn-burrowed.png

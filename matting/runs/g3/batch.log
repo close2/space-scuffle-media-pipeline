@@ -617,3 +617,7 @@ ok(redo32) necro_acolyte-burrowed_idle 380s
 ok(redo32) necro_acolyte-burrowed_walk 385s
 ok(redo32) necro_acolyte-burrowed_leave 387s
 REDO32_DONE
+ok(redo33) grave_cairn-burrowed_enter 448s
+ok(redo33) grave_cairn-burrowed_idle 394s
+ok(redo33) grave_cairn-burrowed_leave 393s
+REDO33_DONE
