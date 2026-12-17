@@ -533,3 +533,8 @@ ok(redo13) railgun_crawler-siege_mode_enter 1109s
 ok(redo13) railgun_crawler-siege_mode_idle 355s
 ok(redo13) railgun_crawler-siege_mode_attack 379s
 ok(redo13) railgun_crawler-siege_mode_leave 366s
+ok(redo13) burrow_scorpion-burrowed_enter 401s
+ok(redo13) burrow_scorpion-burrowed_idle 372s
+ok(redo13) burrow_scorpion-burrowed_attack 381s
+ok(redo13) burrow_scorpion-burrowed_leave 382s
+REDO13_DONE
