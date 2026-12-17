@@ -568,3 +568,8 @@ ok(redo20) hive_matron-burrowed_enter 421s
 ok(redo20) hive_matron-burrowed_idle 399s
 ok(redo20) hive_matron-burrowed_leave 393s
 REDO20_DONE
+ok(redo22) mycelium_shaman-burrowed_enter 384s
+ok(redo22) mycelium_shaman-burrowed_idle 382s
+ok(redo22) mycelium_shaman-burrowed_walk 375s
+ok(redo22) mycelium_shaman-burrowed_leave 385s
+REDO22_DONE

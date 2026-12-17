@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.30 s/step
+matanyone2_haze: step 12/202, 1.47 s/step
+matanyone2_haze: step 24/202, 1.55 s/step
+matanyone2_haze: step 36/202, 1.60 s/step
+matanyone2_haze: step 48/202, 1.63 s/step
+matanyone2_haze: step 60/202, 1.67 s/step
+matanyone2_haze: step 72/202, 1.71 s/step
+matanyone2_haze: step 84/202, 1.71 s/step
+matanyone2_haze: step 96/202, 1.72 s/step
+matanyone2_haze: step 108/202, 1.72 s/step
+matanyone2_haze: step 120/202, 1.72 s/step
+matanyone2_haze: step 132/202, 1.73 s/step
+matanyone2_haze: step 144/202, 1.74 s/step
+matanyone2_haze: step 156/202, 1.74 s/step
+matanyone2_haze: step 168/202, 1.74 s/step
+matanyone2_haze: step 180/202, 1.74 s/step
+matanyone2_haze: step 192/202, 1.74 s/step
+P-1 and P-2 pass: plate set bec5e47d9516fba9 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [130, 131, 131], tool [131, 131, 131]; decoded_sha256 34fd97cf697c3a67fe6efab995a7a7f921f99dcbbb68a7137e30ac052fc76c71.
+P-3 backdrop delta 1 sRGB steps, noise 2 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 205..294 per mille, P-9 core hole 2 frames at frames 39..=40, 236..308 px, x 371..=445, y 424..=496; diagnostics: far transparent 32 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 293357, >10m 16621, >20m 1695, >30m 255, >50m 32, >80m 16, >120m 11, >200m 4
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/mycelium_shaman-burrowed_enter/bec5e47d9516fba9
+preview: /home/cl/scratch/matting-env/work/mycelium_shaman-burrowed_enter/preview/mycelium_shaman-burrowed_enter_bec5e47d9516fba9_sheet.png

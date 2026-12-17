@@ -1,0 +1,5 @@
+# redo22: mycelium_shaman-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+mycelium_shaman-burrowed_enter raw/videos_g3/mycelium_shaman-burrowed_enter.mp4 raw/keyframes_g3/mycelium_shaman_idle.png
+mycelium_shaman-burrowed_idle raw/videos_g3/mycelium_shaman-burrowed_idle.mp4 raw/keyframes_g3/mycelium_shaman-burrowed.png
+mycelium_shaman-burrowed_walk raw/videos_g3/mycelium_shaman-burrowed_walk.mp4 raw/keyframes_g3/mycelium_shaman-burrowed.png
+mycelium_shaman-burrowed_leave raw/videos_g3/mycelium_shaman-burrowed_leave.mp4 raw/keyframes_g3/mycelium_shaman-burrowed.png
