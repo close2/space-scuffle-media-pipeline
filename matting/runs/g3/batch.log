@@ -544,3 +544,9 @@ ok(redo14) rhino_beetle-burrowed_walk 389s
 ok(redo14) rhino_beetle-burrowed_attack 385s
 ok(redo14) rhino_beetle-burrowed_leave 399s
 REDO14_DONE
+ok(redo15) nectar_worker-burrowed_enter 416s
+ok(redo15) nectar_worker-burrowed_idle 392s
+ok(redo15) nectar_worker-burrowed_attack 372s
+ok(redo15) nectar_worker-burrowed_cast 389s
+ok(redo15) nectar_worker-burrowed_leave 372s
+REDO15_DONE

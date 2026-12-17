@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.24 s/step
+matanyone2_haze: step 12/202, 1.44 s/step
+matanyone2_haze: step 24/202, 1.47 s/step
+matanyone2_haze: step 36/202, 1.53 s/step
+matanyone2_haze: step 48/202, 1.58 s/step
+matanyone2_haze: step 60/202, 1.60 s/step
+matanyone2_haze: step 72/202, 1.62 s/step
+matanyone2_haze: step 84/202, 1.64 s/step
+matanyone2_haze: step 96/202, 1.65 s/step
+matanyone2_haze: step 108/202, 1.66 s/step
+matanyone2_haze: step 120/202, 1.66 s/step
+matanyone2_haze: step 132/202, 1.66 s/step
+matanyone2_haze: step 144/202, 1.67 s/step
+matanyone2_haze: step 156/202, 1.68 s/step
+matanyone2_haze: step 168/202, 1.68 s/step
+matanyone2_haze: step 180/202, 1.68 s/step
+matanyone2_haze: step 192/202, 1.68 s/step
+P-1 and P-2 pass: plate set 4eb5c7c082d1ca60 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [131, 132, 132]; decoded_sha256 3a0e148a876e8ddcf7e752fb515d6ca55c3f86d7d39154d230347794340dba31.
+P-3 backdrop delta 1 sRGB steps, noise 2 milli, P-5 cut subject 11 ppm at frame 60, x 349..=1051, y 527..=613, P-6 stray veil 21 ppm at frame 76, x 409..=458, y 364..=417, P-7 coverage 180..419 per mille, P-9 core hole 4 frames at frames 64..=67, 293..977 px, x 876..=910, y 371..=444; diagnostics: far transparent 18 ppm, kept backdrop 151 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 147594, >10m 26002, >20m 5959, >30m 1442, >50m 18, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/nectar_worker-burrowed_leave/4eb5c7c082d1ca60
+preview: /home/cl/scratch/matting-env/work/nectar_worker-burrowed_leave/preview/nectar_worker-burrowed_leave_4eb5c7c082d1ca60_sheet.png
