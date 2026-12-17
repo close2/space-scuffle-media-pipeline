@@ -607,3 +607,8 @@ ok(redo30) vampire_matriarch-burrowed_enter 411s
 ok(redo30) vampire_matriarch-burrowed_idle 385s
 ok(redo30) vampire_matriarch-burrowed_leave 392s
 REDO30_DONE
+ok(redo31) abomination_behemoth-burrowed_enter 428s
+ok(redo31) abomination_behemoth-burrowed_idle 386s
+ok(redo31) abomination_behemoth-burrowed_attack 408s
+ok(redo31) abomination_behemoth-burrowed_leave 391s
+REDO31_DONE
