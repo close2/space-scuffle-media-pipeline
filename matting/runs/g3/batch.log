@@ -588,3 +588,8 @@ ok(redo26) blighted_bloater-burrowed_idle 391s
 ok(redo26) blighted_bloater-burrowed_attack 388s
 ok(redo26) blighted_bloater-burrowed_leave 371s
 REDO26_DONE
+ok(redo27) necro_mortar-burrowed_enter 434s
+ok(redo27) necro_mortar-burrowed_idle 401s
+ok(redo27) necro_mortar-burrowed_attack 396s
+ok(redo27) necro_mortar-burrowed_leave 383s
+REDO27_DONE
