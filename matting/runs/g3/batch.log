@@ -603,3 +603,7 @@ ok(redo29) blood_spitter-burrowed_enter 416s
 ok(redo29) blood_spitter-burrowed_idle 395s
 ok(redo29) blood_spitter-burrowed_leave 409s
 REDO29_DONE
+ok(redo30) vampire_matriarch-burrowed_enter 411s
+ok(redo30) vampire_matriarch-burrowed_idle 385s
+ok(redo30) vampire_matriarch-burrowed_leave 392s
+REDO30_DONE

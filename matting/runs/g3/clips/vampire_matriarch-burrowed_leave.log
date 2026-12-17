@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.35 s/step
+matanyone2_haze: step 12/202, 1.58 s/step
+matanyone2_haze: step 24/202, 1.59 s/step
+matanyone2_haze: step 36/202, 1.63 s/step
+matanyone2_haze: step 48/202, 1.68 s/step
+matanyone2_haze: step 60/202, 1.70 s/step
+matanyone2_haze: step 72/202, 1.71 s/step
+matanyone2_haze: step 84/202, 1.73 s/step
+matanyone2_haze: step 96/202, 1.75 s/step
+matanyone2_haze: step 108/202, 1.75 s/step
+matanyone2_haze: step 120/202, 1.76 s/step
+matanyone2_haze: step 132/202, 1.77 s/step
+matanyone2_haze: step 144/202, 1.77 s/step
+matanyone2_haze: step 156/202, 1.78 s/step
+matanyone2_haze: step 168/202, 1.78 s/step
+matanyone2_haze: step 180/202, 1.79 s/step
+matanyone2_haze: step 192/202, 1.79 s/step
+P-1 and P-2 pass: plate set ad0962663cd2f72b (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [131, 132, 131], tool [131, 132, 131]; decoded_sha256 8d2acae67b70b4dcfd41e8339529fd6414a6315b7d191ad9a106235e853a641e.
+P-3 backdrop delta 0 sRGB steps, noise 2 milli, P-5 cut subject 8 ppm at frame 75, x 308..=352, y 629..=646, P-6 stray veil 0 ppm, P-7 coverage 170..329 per mille, P-9 core hole 4 frames at frames 50..=53, 244..515 px, x 743..=918, y 299..=402; diagnostics: far transparent 9 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 326693, >10m 35668, >20m 4975, >30m 1250, >50m 9, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/vampire_matriarch-burrowed_leave/ad0962663cd2f72b
+preview: /home/cl/scratch/matting-env/work/vampire_matriarch-burrowed_leave/preview/vampire_matriarch-burrowed_leave_ad0962663cd2f72b_sheet.png

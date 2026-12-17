@@ -1,0 +1,4 @@
+# redo30: vampire_matriarch-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+vampire_matriarch-burrowed_enter raw/videos_g3/vampire_matriarch-burrowed_enter.mp4 raw/keyframes_g3/vampire_matriarch_idle.png
+vampire_matriarch-burrowed_idle raw/videos_g3/vampire_matriarch-burrowed_idle.mp4 raw/keyframes_g3/vampire_matriarch-burrowed.png
+vampire_matriarch-burrowed_leave raw/videos_g3/vampire_matriarch-burrowed_leave.mp4 raw/keyframes_g3/vampire_matriarch-burrowed.png
