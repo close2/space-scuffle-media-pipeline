@@ -564,3 +564,7 @@ ok(redo19) thorn_viper-burrowed_enter 433s
 ok(redo19) thorn_viper-burrowed_idle 419s
 ok(redo19) thorn_viper-burrowed_leave 400s
 REDO19_DONE
+ok(redo20) hive_matron-burrowed_enter 421s
+ok(redo20) hive_matron-burrowed_idle 399s
+ok(redo20) hive_matron-burrowed_leave 393s
+REDO20_DONE
