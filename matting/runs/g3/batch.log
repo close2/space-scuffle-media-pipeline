@@ -509,3 +509,21 @@ ok(redo) twin_soul_avatar_walk 758s
 REDO_DONE
 ok(redo) napalm_brawler_attack 745s
 REDO_DONE
+FAIL(redo) blighted_bloater_shroud_damaged 380s
+== baker swapped to a build of main 3c65d190 (PLATES_ALGORITHM_VERSION 5) 2026-12-17T08:08+01:00: the 2026-12-14 binary could not parse main's media_style.ron, which failed the line above (kept as asset_baker.2026-12-14)
+ok(redo) blighted_bloater_shroud_damaged 366s
+ok(redo) burial_shroud_damaged 423s
+ok(redo) crypt_grub_damaged 417s
+ok(redo) dread_nosferatu_shroud_damaged 396s
+ok(redo) grave_burrower_shroud_damaged 401s
+ok(redo) grave_cairn_damaged 404s
+ok(redo) moss_seedpod_dome_damaged 416s
+ok(redo) napalm_brawler_damaged 433s
+ok(redo) necro_mortar_shroud_damaged 460s
+ok(redo) shadow_maw_damaged 462s
+ok(redo) soul_ferry_damaged 474s
+ok(redo) soul_ferry_shroud_damaged 476s
+ok(redo) star_dreadnought_damaged 479s
+ok(redo) tunnel_maw_dome_damaged 398s
+ok(redo) twin_soul_avatar_damaged 394s
+REDO_DONE
