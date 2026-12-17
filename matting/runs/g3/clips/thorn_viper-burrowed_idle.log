@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.19 s/step
+matanyone2_haze: step 12/202, 1.45 s/step
+matanyone2_haze: step 24/202, 1.48 s/step
+matanyone2_haze: step 36/202, 1.54 s/step
+matanyone2_haze: step 48/202, 1.58 s/step
+matanyone2_haze: step 60/202, 1.63 s/step
+matanyone2_haze: step 72/202, 1.66 s/step
+matanyone2_haze: step 84/202, 1.67 s/step
+matanyone2_haze: step 96/202, 1.69 s/step
+matanyone2_haze: step 108/202, 1.83 s/step
+matanyone2_haze: step 120/202, 1.94 s/step
+matanyone2_haze: step 132/202, 1.94 s/step
+matanyone2_haze: step 144/202, 1.93 s/step
+matanyone2_haze: step 156/202, 1.92 s/step
+matanyone2_haze: step 168/202, 1.92 s/step
+matanyone2_haze: step 180/202, 1.92 s/step
+matanyone2_haze: step 192/202, 1.91 s/step
+P-1 and P-2 pass: plate set 1e606c5502c91f69 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [130, 130, 130], tool [130, 130, 130]; decoded_sha256 e9a669268309433e3504c556189ed93e131875ab80aa5f6ce1ccb76d7463981d.
+P-3 backdrop delta 0 sRGB steps, noise 0 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 219..222 per mille, P-9 core hole none; diagnostics: far transparent 27 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 191653, >10m 8242, >20m 1498, >30m 459, >50m 27, >80m 0, >120m 0, >200m 0
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/thorn_viper-burrowed_idle/1e606c5502c91f69
+preview: /home/cl/scratch/matting-env/work/thorn_viper-burrowed_idle/preview/thorn_viper-burrowed_idle_1e606c5502c91f69_sheet.png

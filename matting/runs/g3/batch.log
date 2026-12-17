@@ -560,3 +560,7 @@ ok(redo17) volatile_tick-burrowed_idle 440s
 ok(redo17) volatile_tick-burrowed_attack 444s
 ok(redo17) volatile_tick-burrowed_leave 419s
 REDO17_DONE
+ok(redo19) thorn_viper-burrowed_enter 433s
+ok(redo19) thorn_viper-burrowed_idle 419s
+ok(redo19) thorn_viper-burrowed_leave 400s
+REDO19_DONE

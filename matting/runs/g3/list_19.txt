@@ -1,0 +1,4 @@
+# redo19: thorn_viper-burrowed (missing-media.md §2), seeded from each clip's start keyframe.
+thorn_viper-burrowed_enter raw/videos_g3/thorn_viper-burrowed_enter.mp4 raw/keyframes_g3/thorn_viper_idle.png
+thorn_viper-burrowed_idle raw/videos_g3/thorn_viper-burrowed_idle.mp4 raw/keyframes_g3/thorn_viper-burrowed.png
+thorn_viper-burrowed_leave raw/videos_g3/thorn_viper-burrowed_leave.mp4 raw/keyframes_g3/thorn_viper-burrowed.png

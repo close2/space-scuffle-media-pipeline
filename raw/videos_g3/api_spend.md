@@ -151,3 +151,48 @@ One line per started request, written when the request was sent (outcome updated
 | 2026-12-17T16:00:02Z | grave_cairn-burrowed_leave | gemini-omni-1.2-flash | ChAwMmJkOGUzNDA5OGY2OTM3EAgaAmY0KgRtYWlu | started | 45 | 3330 |
 | 2026-12-17T16:00:30Z | necro_acolyte-burrowed_enter | gemini-omni-1.2-flash | ChA0YmYxYTcxOGUxOGVlNjVmEAgaAjcyKgRtYWlu | completed, downloaded (96 frames) | 0 | 3330 |
 | 2026-12-17T16:00:34Z | colossus_mech-high_impact_idle | gemini-omni-1.2-flash | ChBiMDMxNTA0MzhiNjc4ZWFkEAgaAmFkKgRtYWlu | started | 45 | 3375 |
+| 2026-12-17T16:02:34Z | grave_burrower-burrowed_leave | gemini-omni-1.2-flash | ChA0ZGY3ODQyODk4NDlkNjE2EAgaAjAzKgRtYWlu | started | 45 | 3420 |
+| 2026-12-17T16:03:27Z | abomination_behemoth-burrowed_attack | gemini-omni-1.2-flash | ChA2NjM0MjFlNDZiOGE1OGYzEAgaAjc1KgRtYWlu | started | 45 | 3465 |
+| 2026-12-17T16:03:28Z | necro_acolyte-burrowed_walk | gemini-omni-1.2-flash | ChBkZjhhYzQzZDJkMWEzZmQ2EAgaAmQ3KgRtYWlu | started | 45 | 3510 |
+| 2026-12-17T16:04:39Z | grave_cairn-burrowed_enter | gemini-omni-1.2-flash | ChA4NmFjODJkZTI3OGZiY2VjEAgaAjZkKgRtYWlu | completed, downloaded (96 frames) | 0 | 3510 |
+| 2026-12-17T16:04:39Z | grave_cairn-burrowed_leave | gemini-omni-1.2-flash | ChAwMmJkOGUzNDA5OGY2OTM3EAgaAmY0KgRtYWlu | completed, downloaded (96 frames) | 0 | 3510 |
+| 2026-12-17T16:04:42Z | colossus_mech-high_impact_walk | gemini-omni-1.2-flash | ChBkZDRlODA5ZTVhNzU3MjhlEAgaAmU4KgRtYWlu | started | 45 | 3555 |
+| 2026-12-17T16:04:44Z | colossus_mech-high_impact_attack | gemini-omni-1.2-flash | ChA1YzVlOTA5YmM2ZGE0YmQ4EAgaAmFlKgRtYWlu | started | 45 | 3600 |
+| 2026-12-17T16:06:23Z | colossus_mech-high_impact_idle | gemini-omni-1.2-flash | ChBiMDMxNTA0MzhiNjc4ZWFkEAgaAmFkKgRtYWlu | completed, downloaded (96 frames) | 0 | 3600 |
+| 2026-12-17T16:06:26Z | colossus_mech-high_impact_enter | gemini-omni-1.2-flash | ChBjNmRmODYzNjE1YTk1NDEzEAgaAmE2KgRtYWlu | started | 45 | 3645 |
+| 2026-12-17T16:06:43Z | grave_burrower-burrowed_leave | gemini-omni-1.2-flash | ChA0ZGY3ODQyODk4NDlkNjE2EAgaAjAzKgRtYWlu | completed, downloaded (96 frames) | 0 | 3645 |
+| 2026-12-17T16:07:10Z | abomination_behemoth-burrowed_attack | gemini-omni-1.2-flash | ChA2NjM0MjFlNDZiOGE1OGYzEAgaAjc1KgRtYWlu | completed, downloaded (96 frames) | 0 | 3645 |
+| 2026-12-17T16:10:00Z | necro_acolyte-burrowed_walk | gemini-omni-1.2-flash | ChBkZjhhYzQzZDJkMWEzZmQ2EAgaAmQ3KgRtYWlu | completed, downloaded (96 frames) | 0 | 3645 |
+| 2026-12-17T16:10:23Z | colossus_mech-high_impact_walk | gemini-omni-1.2-flash | ChBkZDRlODA5ZTVhNzU3MjhlEAgaAmU4KgRtYWlu | completed, downloaded (96 frames) | 0 | 3645 |
+| 2026-12-17T16:10:26Z | colossus_mech-high_impact_leave | gemini-omni-1.2-flash | ChAwMjFjM2I2MmQ0M2FiOGVhEAgaAjI5KgRtYWlu | started | 45 | 3690 |
+| 2026-12-17T16:11:57Z | colossus_mech-high_impact_enter | gemini-omni-1.2-flash | ChBjNmRmODYzNjE1YTk1NDEzEAgaAmE2KgRtYWlu | completed, downloaded (96 frames) | 0 | 3690 |
+| 2026-12-17T16:12:00Z | vector_interceptor-assault_mode_idle | gemini-omni-1.2-flash | ChBmYjIxNjZhZWMzMTc4ZmRjEAgaAjY3KgRtYWlu | started | 45 | 3735 |
+| 2026-12-17T16:12:06Z | colossus_mech-high_impact_attack | gemini-omni-1.2-flash | ChA1YzVlOTA5YmM2ZGE0YmQ4EAgaAmFlKgRtYWlu | completed, downloaded (96 frames) | 0 | 3735 |
+| 2026-12-17T16:12:10Z | vector_interceptor-assault_mode_walk | gemini-omni-1.2-flash | ChA2YzdkMjgzMDBjOGU2NzA5EAgaAjNkKgRtYWlu | started | 45 | 3780 |
+| 2026-12-17T16:15:08Z | grave_burrower-burrowed_leave | gemini-omni-1.2-flash | ChA4MWY4MWNkM2Y2ZTU3ZmQxEAgaAmQ0KgRtYWlu | started | 45 | 3825 |
+| 2026-12-17T16:15:10Z | colossus_mech-high_impact_leave | gemini-omni-1.2-flash | ChAwMjFjM2I2MmQ0M2FiOGVhEAgaAjI5KgRtYWlu | completed, downloaded (96 frames) | 0 | 3825 |
+| 2026-12-17T16:15:14Z | vector_interceptor-assault_mode_attack | gemini-omni-1.2-flash | ChAzODFjOTc0Njk0ZWZhYzFhEAgaAjk5KgRtYWlu | started | 45 | 3870 |
+| 2026-12-17T16:18:55Z | vector_interceptor-assault_mode_walk | gemini-omni-1.2-flash | ChA2YzdkMjgzMDBjOGU2NzA5EAgaAjNkKgRtYWlu | completed, downloaded (96 frames) | 0 | 3870 |
+| 2026-12-17T16:18:59Z | vector_interceptor-assault_mode_enter | gemini-omni-1.2-flash | ChA2ZWM3MWEyMDU2MGQ4ZDc4EAgaAjNiKgRtYWlu | started | 45 | 3915 |
+| 2026-12-17T16:19:08Z | vector_interceptor-assault_mode_idle | gemini-omni-1.2-flash | ChBmYjIxNjZhZWMzMTc4ZmRjEAgaAjY3KgRtYWlu | completed, downloaded (96 frames) | 0 | 3915 |
+| 2026-12-17T16:19:12Z | vector_interceptor-assault_mode_leave | gemini-omni-1.2-flash | ChA1MzEwNWJmOWUxM2MxNTJjEAgaAjdiKgRtYWlu | started | 45 | 3960 |
+| 2026-12-17T16:19:29Z | vector_interceptor-assault_mode_attack | gemini-omni-1.2-flash | ChAzODFjOTc0Njk0ZWZhYzFhEAgaAjk5KgRtYWlu | completed, downloaded (96 frames) | 0 | 3960 |
+| 2026-12-17T16:19:32Z | sky_bastion-defender_mode_idle | gemini-omni-1.2-flash | ChAzNDgzZjQ4YWQxZjg4NGFlEAgaAjQxKgRtYWlu | started | 45 | 4005 |
+| 2026-12-17T16:21:08Z | vector_interceptor-assault_mode_leave | gemini-omni-1.2-flash | ChA1MzEwNWJmOWUxM2MxNTJjEAgaAjdiKgRtYWlu | completed, downloaded (96 frames) | 0 | 4005 |
+| 2026-12-17T16:21:11Z | sky_bastion-defender_mode_attack | gemini-omni-1.2-flash | ChA1ZWVjYzc1NTZjYTdjMWFmEAgaAmZmKgRtYWlu | started | 45 | 4050 |
+| 2026-12-17T16:21:32Z | grave_burrower-burrowed_leave | gemini-omni-1.2-flash | ChA4MWY4MWNkM2Y2ZTU3ZmQxEAgaAmQ0KgRtYWlu | completed, downloaded (96 frames) | 0 | 4050 |
+| 2026-12-17T16:24:18Z | sky_bastion-defender_mode_idle | gemini-omni-1.2-flash | ChAzNDgzZjQ4YWQxZjg4NGFlEAgaAjQxKgRtYWlu | completed, downloaded (96 frames) | 0 | 4050 |
+| 2026-12-17T16:24:21Z | sky_bastion-defender_mode_enter | gemini-omni-1.2-flash | ChBiNDkwMGU4Zjg3ZmU5ZGRmEAgaAjBlKgRtYWlu | started | 45 | 4095 |
+| 2026-12-17T16:25:31Z | mortar_stag-burrowed_leave | gemini-omni-1.2-flash | ChA3NTIzZDZhNDJjOTc1NjZhEAgaAmY2KgRtYWlu | started | 45 | 4140 |
+| 2026-12-17T16:25:41Z | vector_interceptor-assault_mode_enter | gemini-omni-1.2-flash | ChA2ZWM3MWEyMDU2MGQ4ZDc4EAgaAjNiKgRtYWlu | completed, downloaded (96 frames) | 0 | 4140 |
+| 2026-12-17T16:25:44Z | sky_bastion-defender_mode_leave | gemini-omni-1.2-flash | ChA1ZDJiMGIxZjU3N2NmZDU1EAgaAmU0KgRtYWlu | started | 45 | 4185 |
+| 2026-12-17T16:26:58Z | sky_bastion-defender_mode_attack | gemini-omni-1.2-flash | ChA1ZWVjYzc1NTZjYTdjMWFmEAgaAmZmKgRtYWlu | completed, downloaded (96 frames) | 0 | 4185 |
+| 2026-12-17T16:27:01Z | stealth_eye_orb-surveillance_idle | gemini-omni-1.2-flash | ChA0ZTBjYTU2YzAyZDMxMmVjEAgaAmRkKgRtYWlu | started | 45 | 4230 |
+| 2026-12-17T16:29:01Z | mortar_stag-burrowed_leave | gemini-omni-1.2-flash | ChA3NTIzZDZhNDJjOTc1NjZhEAgaAmY2KgRtYWlu | completed, downloaded (96 frames) | 0 | 4230 |
+| 2026-12-17T16:29:22Z | sky_bastion-defender_mode_leave | gemini-omni-1.2-flash | ChA1ZDJiMGIxZjU3N2NmZDU1EAgaAmU0KgRtYWlu | completed, downloaded (96 frames) | 0 | 4230 |
+| 2026-12-17T16:29:25Z | stealth_eye_orb-surveillance_enter | gemini-omni-1.2-flash | ChBmYTIyYzcxZGM4ZWEyMjdmEAgaAmM5KgRtYWlu | started | 45 | 4275 |
+| 2026-12-17T16:29:58Z | sky_bastion-defender_mode_enter | gemini-omni-1.2-flash | ChBiNDkwMGU4Zjg3ZmU5ZGRmEAgaAjBlKgRtYWlu | completed, downloaded (96 frames) | 0 | 4275 |
+| 2026-12-17T16:30:01Z | stealth_eye_orb-surveillance_leave | gemini-omni-1.2-flash | ChA0OTc4OTllYzJiYWJhNWRhEAgaAmRhKgRtYWlu | started | 45 | 4320 |
+| 2026-12-17T16:30:52Z | stealth_eye_orb-surveillance_idle | gemini-omni-1.2-flash | ChA0ZTBjYTU2YzAyZDMxMmVjEAgaAmRkKgRtYWlu | completed, downloaded (96 frames) | 0 | 4320 |
+| 2026-12-17T16:34:08Z | stealth_eye_orb-surveillance_leave | gemini-omni-1.2-flash | ChA0OTc4OTllYzJiYWJhNWRhEAgaAmRhKgRtYWlu | completed, downloaded (96 frames) | 0 | 4320 |
+| 2026-12-17T16:34:08Z | stealth_eye_orb-surveillance_enter | gemini-omni-1.2-flash | ChBmYTIyYzcxZGM4ZWEyMjdmEAgaAmM5KgRtYWlu | completed, downloaded (96 frames) | 0 | 4320 |
