@@ -529,3 +529,7 @@ ok(redo) twin_soul_avatar_damaged 394s
 REDO_DONE
 ok(redo13) twin_soul_avatar_attack 939s
 ok(redo13) repair_shuttle_attack 403s
+ok(redo13) railgun_crawler-siege_mode_enter 1109s
+ok(redo13) railgun_crawler-siege_mode_idle 355s
+ok(redo13) railgun_crawler-siege_mode_attack 379s
+ok(redo13) railgun_crawler-siege_mode_leave 366s
