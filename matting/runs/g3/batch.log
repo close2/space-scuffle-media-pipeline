@@ -643,3 +643,7 @@ ok(redo37) sky_bastion-defender_mode_idle 371s
 ok(redo37) sky_bastion-defender_mode_attack 417s
 ok(redo37) sky_bastion-defender_mode_leave 435s
 REDO37_DONE
+ok(redo38) stealth_eye_orb-surveillance_enter 396s
+ok(redo38) stealth_eye_orb-surveillance_idle 389s
+ok(redo38) stealth_eye_orb-surveillance_leave 400s
+REDO38_DONE
