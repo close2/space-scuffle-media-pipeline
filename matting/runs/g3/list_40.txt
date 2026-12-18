@@ -1,0 +1,2 @@
+# redo40: stag_behemoth-burrowed_leave regenerated after matting refused it, seeded from its start keyframe.
+stag_behemoth-burrowed_leave raw/videos_g3/stag_behemoth-burrowed_leave.mp4 raw/keyframes_g3/stag_behemoth-burrowed.png

@@ -654,3 +654,10 @@ FAIL(redo18) mortar_stag-burrowed_leave 408s
 REDO18_DONE
 ok(redo39) mortar_stag-burrowed_leave 415s
 REDO39_DONE
+ok(redo21) stag_behemoth-burrowed_enter 421s
+ok(redo21) stag_behemoth-burrowed_idle 371s
+ok(redo21) stag_behemoth-burrowed_attack 359s
+FAIL(redo21) stag_behemoth-burrowed_leave 383s
+REDO21_DONE
+ok(redo40) stag_behemoth-burrowed_leave 406s
+REDO40_DONE
