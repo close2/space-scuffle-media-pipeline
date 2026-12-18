@@ -647,3 +647,10 @@ ok(redo38) stealth_eye_orb-surveillance_enter 396s
 ok(redo38) stealth_eye_orb-surveillance_idle 389s
 ok(redo38) stealth_eye_orb-surveillance_leave 400s
 REDO38_DONE
+ok(redo18) mortar_stag-burrowed_enter 418s
+ok(redo18) mortar_stag-burrowed_idle 444s
+ok(redo18) mortar_stag-burrowed_attack 433s
+FAIL(redo18) mortar_stag-burrowed_leave 408s
+REDO18_DONE
+ok(redo39) mortar_stag-burrowed_leave 415s
+REDO39_DONE

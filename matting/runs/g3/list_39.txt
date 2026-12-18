@@ -1,0 +1,2 @@
+# redo39: mortar_stag-burrowed_leave regenerated after redo18 refused it (P-6), seeded from its start keyframe.
+mortar_stag-burrowed_leave raw/videos_g3/mortar_stag-burrowed_leave.mp4 raw/keyframes_g3/mortar_stag-burrowed.png
