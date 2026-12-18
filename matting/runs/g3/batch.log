@@ -632,3 +632,9 @@ ok(redo35) grave_burrower-burrowed_idle 399s
 ok(redo35) grave_burrower-burrowed_attack 419s
 ok(redo35) grave_burrower-burrowed_leave 386s
 REDO35_DONE
+ok(redo36) vector_interceptor-assault_mode_enter 418s
+ok(redo36) vector_interceptor-assault_mode_idle 381s
+ok(redo36) vector_interceptor-assault_mode_walk 387s
+ok(redo36) vector_interceptor-assault_mode_attack 389s
+ok(redo36) vector_interceptor-assault_mode_leave 371s
+REDO36_DONE
