@@ -661,3 +661,10 @@ FAIL(redo21) stag_behemoth-burrowed_leave 383s
 REDO21_DONE
 ok(redo40) stag_behemoth-burrowed_leave 406s
 REDO40_DONE
+ok(redo25) crypt_stalker-burrowed_enter 441s
+ok(redo25) crypt_stalker-burrowed_idle 389s
+ok(redo25) crypt_stalker-burrowed_attack 387s
+FAIL(redo25) crypt_stalker-burrowed_leave 389s
+REDO25_DONE
+ok(redo41) crypt_stalker-burrowed_leave 405s
+REDO41_DONE
