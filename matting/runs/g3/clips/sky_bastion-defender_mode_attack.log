@@ -1,0 +1,24 @@
+matanyone2_haze: step 0/202, 2.36 s/step
+matanyone2_haze: step 12/202, 1.52 s/step
+matanyone2_haze: step 24/202, 1.54 s/step
+matanyone2_haze: step 36/202, 1.61 s/step
+matanyone2_haze: step 48/202, 1.74 s/step
+matanyone2_haze: step 60/202, 1.79 s/step
+matanyone2_haze: step 72/202, 1.78 s/step
+matanyone2_haze: step 84/202, 1.81 s/step
+matanyone2_haze: step 96/202, 1.81 s/step
+matanyone2_haze: step 108/202, 1.80 s/step
+matanyone2_haze: step 120/202, 1.80 s/step
+matanyone2_haze: step 132/202, 1.80 s/step
+matanyone2_haze: step 144/202, 1.80 s/step
+matanyone2_haze: step 156/202, 1.81 s/step
+matanyone2_haze: step 168/202, 1.82 s/step
+matanyone2_haze: step 180/202, 1.86 s/step
+matanyone2_haze: step 192/202, 1.88 s/step
+P-1 and P-2 pass: plate set be2bce2377124f85 (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [130, 130, 130], tool [130, 130, 130]; decoded_sha256 7546ef8fe2177540403755068f507725bb45683c7ee4a9e02a65b6039cb7f339.
+P-3 backdrop delta 0 sRGB steps, noise 5 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 316..324 per mille, P-9 core hole none; diagnostics: far transparent 25 ppm, kept backdrop 1 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 62026, >10m 9255, >20m 1433, >30m 472, >50m 25, >80m 17, >120m 13, >200m 9
+Every check passes.
+plate set: /home/cl/scratch/media-plates/g3/sky_bastion-defender_mode_attack/be2bce2377124f85
+preview: /home/cl/scratch/matting-env/work/sky_bastion-defender_mode_attack/preview/sky_bastion-defender_mode_attack_be2bce2377124f85_sheet.png

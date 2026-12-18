@@ -1,0 +1,5 @@
+# redo37: sky_bastion-defender_mode (missing-media.md §2), seeded from each clip's start keyframe.
+sky_bastion-defender_mode_enter raw/videos_g3/sky_bastion-defender_mode_enter.mp4 raw/keyframes_g3/sky_bastion_idle.png
+sky_bastion-defender_mode_idle raw/videos_g3/sky_bastion-defender_mode_idle.mp4 raw/keyframes_g3/sky_bastion-defender_mode.png
+sky_bastion-defender_mode_attack raw/videos_g3/sky_bastion-defender_mode_attack.mp4 raw/keyframes_g3/sky_bastion-defender_mode.png
+sky_bastion-defender_mode_leave raw/videos_g3/sky_bastion-defender_mode_leave.mp4 raw/keyframes_g3/sky_bastion-defender_mode.png
