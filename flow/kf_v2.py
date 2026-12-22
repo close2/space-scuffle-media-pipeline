@@ -1,6 +1,6 @@
 # State/mode keyframes through Flow's /image command (Flow UI of 2026-12-17), Nano Banana 3, 2K, thinking Medium, x1,
 # the reference picture as an ingredient (as flow/kf_states.py did). Exec'd by run.py with `page` in scope.
-# Env: JOBS = JSON {name: {"ref": png, "prompt": str}}; OUTDIR = where <name>.png goes; LOG = log.md; ONLY optional.
+# Env: JOBS = JSON {name: {"ref": png or list of png, "prompt": str}}; OUTDIR = where <name>.png goes; LOG = log.md; ONLY optional.
 # The reference is uploaded under a content-addressed name (<base>_<sha8>.png) so a same-name asset is never picked.
 import json, os, time, hashlib, shutil, re
 import numpy as np
@@ -86,10 +86,12 @@ done_hashes = {hashlib.sha256(open(os.path.join(OUT, f), 'rb').read()).hexdigest
 for n in names:
     c = J[n]; t0 = time.time()
     try:
-        ref = upname(c['ref'])
+        srcs = c['ref'] if isinstance(c['ref'], list) else [c['ref']]
+        refs = [upname(q) for q in srcs]
         page.goto(PROJECT); page.wait_for_timeout(4000)
         seen |= {base(t[0]) for t in tiles()}
-        image_mode(); add_ref(ref); page.wait_for_timeout(3000)
+        image_mode()
+        for q in refs: add_ref(q); page.wait_for_timeout(3000)
         page.locator('[aria-label="Describe the image"]').click()
         page.keyboard.insert_text(c['prompt']); page.wait_for_timeout(600)
         page.get_by_role("button", name="Start generation").click()
@@ -110,10 +112,10 @@ for n in names:
         done_hashes.add(h)
         im = Image.open(dst)
         a = np.asarray(im.convert('RGBA'))[..., 3]
-        if hashlib.sha256(open(dst, 'rb').read()).digest() == hashlib.sha256(open(ref, 'rb').read()).digest():
+        if h in {hashlib.sha256(open(q, 'rb').read()).hexdigest() for q in refs}:
             os.replace(dst, dst[:-4] + '.suspect.png'); raise RuntimeError('download is the reference itself')
         with open(LOG, 'a') as f:
-            f.write(f"{n}.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + {os.path.basename(c['ref'])} ingredient | {int(time.time()-t0)}s\n")
+            f.write(f"{n}.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + {' + '.join(os.path.basename(q) for q in srcs)} ingredient | {int(time.time()-t0)}s\n")
         print('done', n, int(time.time() - t0), im.size, im.mode, 'transparent share %.2f' % float((a < 16).mean()), flush=True)
     except Exception as ex:
         print('FAIL', n, repr(ex)[:300], flush=True)

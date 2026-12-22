@@ -96,6 +96,7 @@ for n in names:
             now = thumbs()
             fresh = [t for t in now if t not in seen]
             if fresh: break
+            if page.get_by_text('Something went wrong. Please try again.').count(): raise RuntimeError('Flow refused the request: something went wrong')
             if time.time() - t0 > 900: raise RuntimeError("no new video after 900 s")
         page.wait_for_timeout(6000)
         if len(fresh) > 1: raise RuntimeError('%d new video tiles, cannot tell which is this clip' % len(fresh))
