@@ -38,6 +38,7 @@ the machine they ran on.
 - `raw/videos_g3/`: generated clips (1280x720, 96 frames) with `log.md`. Clips that failed in the first run and
   were made later are listed in `redo_2026-12-11_resolved.md`. Clips regenerated after a refused matte are listed,
   with their old and new SHA-256 and the reason, in `replaced_<date>.md`; the old clips stay in history.
+- `compare/<date>-<name>/`: clips made only for the owner to compare, with their own `log.md`; never taken in by the game.
 - `plates/g3/`: the accepted alpha plate sets, one directory per set (see below).
 - `matting/runs/g3/`: the scripts and logs of the g3 matting run (see below).
 

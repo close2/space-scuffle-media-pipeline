@@ -1,6 +1,7 @@
 # Clips through Flow's /animate command (the Flow UI of 2026-12-17: agent chat box, "/" for direct prompting).
 # Omni 1.2 Flash, 16:9, 720p, 4 s, x1 (12 credits). Exec'd by run.py with `page` in scope.
-# Env: JOBS = JSON file {stem: {"start": png, "end": png, "prompt": str}}; OUTDIR = where <stem>.mp4 goes;
+# Env: JOBS = JSON file {stem: {"start": png, "end": png or null, "prompt": str, "mode": "animate" (default) or "video"}};
+#      no "end" = start picture only; "video" = Flow's /video command with the start picture as an ingredient; OUTDIR = where <stem>.mp4 goes;
 #      LOG = log.md to append to; ONLY = comma list (optional). Skips stems whose mp4 exists.
 # Frames are uploaded under content-addressed names (<base>_<sha8>.png) so a same-name asset is never picked.
 import json, os, time, hashlib, shutil, re, subprocess
@@ -41,14 +42,14 @@ def pick(slot, path):
     if page.get_by_role("button", name="Add to prompt").count():
         page.get_by_role("button", name="Add to prompt").click(); page.wait_for_timeout(1500)
 
-def animate_mode():
+def command_mode(cmd):
     if page.get_by_role("button", name="Remove command").count():
         page.get_by_role("button", name="Remove command").click(); page.wait_for_timeout(800)
     if page.get_by_role("button", name="Clear prompt").count():
         page.get_by_role("button", name="Clear prompt").click(); page.wait_for_timeout(800)
     page.locator('[aria-label="Describe your goal, @ to add media, / for direct prompting"]').click()
     page.wait_for_timeout(400); page.keyboard.type("/"); page.wait_for_timeout(1500)
-    page.get_by_text("/animate", exact=True).click(); page.wait_for_timeout(1500)
+    page.get_by_text("/" + cmd, exact=True).click(); page.wait_for_timeout(1500)
     st = page.locator('button[aria-label="Settings trigger"]:visible')
     s = st.inner_text().replace('\n', ' ')
     if not ('Omni 1.2 Flash' in s and '4s' in s and 'x1' in s): raise RuntimeError('settings: ' + s)
@@ -58,6 +59,9 @@ def animate_mode():
     txt = ov.inner_text()
     page.keyboard.press("Escape"); page.wait_for_timeout(600)
     if 'Generating will use 12 credits' not in txt: raise RuntimeError('cost not 12: ' + txt[-120:])
+
+def add_ingredient(path):
+    pick("Add ingredients to the prompt box", path)
 
 def first_frame_diff(mp4, png):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', mp4, '-vf', 'select=eq(n\\,0),scale=160:90', '-frames:v', '1',
@@ -74,10 +78,14 @@ done_hashes = {hashlib.sha256(open(os.path.join(OUT, f), 'rb').read()).hexdigest
 for n in names:
     c = J[n]; t0 = time.time()
     try:
-        s_up, e_up = upname(c['start']), upname(c['end'])
-        animate_mode()
+        mode = c.get('mode', 'animate')
+        s_up, e_up = upname(c['start']), upname(c['end']) if c.get('end') else None
+        command_mode(mode)
         seen |= set(thumbs())
-        pick("Start", s_up); pick("End", e_up)
+        if mode == 'video': add_ingredient(s_up)
+        else:
+            pick("Start", s_up)
+            if e_up: pick("End", e_up)
         page.locator('[aria-label="Describe the video"]').click()
         page.keyboard.insert_text(c['prompt']); page.wait_for_timeout(600)
         page.get_by_role("button", name="Start generation").click()
@@ -104,12 +112,14 @@ for n in names:
             os.replace(dst, dst[:-4] + '.suspect.mp4'); raise RuntimeError('download equals an earlier clip')
         done_hashes.add(h)
         diff = first_frame_diff(dst, c['start'])
-        if diff > 8:
+        if diff > 8 and mode != 'video':  # an ingredient does not pin the first frame
             os.replace(dst, dst[:-4] + '.suspect.mp4'); raise RuntimeError('download does not start on the start picture (%.1f)' % diff)
         kn = lambda q: 'grey/' + os.path.basename(q)[:-4].removesuffix('_grey') + '.png'
-        se = kn(c['start']) + ' start+end' if c['start'] == c['end'] else kn(c['start']) + ' start, ' + kn(c['end']) + ' end'
+        if mode == 'video': se = kn(c['start']) + ' ingredient'
+        elif not c.get('end'): se = kn(c['start']) + ' start only'
+        else: se = kn(c['start']) + ' start+end' if c['start'] == c['end'] else kn(c['start']) + ' start, ' + kn(c['end']) + ' end'
         with open(LOG, 'a') as f:
-            f.write(f"{n}.mp4 | Omni 1.2 Flash (Flow /animate, 720p, 4s, x1, 12 credits) | {se} | {int(time.time()-t0)}s | {now[0]}\n")
+            f.write(f"{n}.mp4 | Omni 1.2 Flash (Flow /{mode}, 720p, 4s, x1, 12 credits) | {se} | {int(time.time()-t0)}s | {now[0]}\n")
         print('done', n, int(time.time() - t0), flush=True)
     except Exception as ex:
         print('FAIL', n, repr(ex)[:300], flush=True)

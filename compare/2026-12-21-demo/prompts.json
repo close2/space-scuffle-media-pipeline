@@ -1,0 +1,134 @@
+{
+ "pulse_bot_attack_V1_take1": {
+  "start": "grey/pulse_bot_idle.png",
+  "end": "grey/pulse_bot_idle.png",
+  "flow": "animate",
+  "prompt": "The Aegis Pulse Bot fires exactly one shot, shown in slow motion. It snaps its rifle up to its shoulder with both hands at once. The barrel is level with the ground at chest height and points straight ahead, the way the robot faces, never down. A bright electric cyan-white muzzle flash bursts from the barrel right at the start, with a short glowing burst just in front of it that stays close to the muzzle and fades in the air. The recoil pushes the shoulder and upper body back, then it settles slowly into its starting pose and holds still until the end. Only one shot. Nothing hits or lands on the ground, and nothing reaches the edge of the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "pulse_bot_attack_V1_take2": {
+  "start": "grey/pulse_bot_idle.png",
+  "end": "grey/pulse_bot_idle.png",
+  "flow": "animate",
+  "prompt": "The Aegis Pulse Bot fires exactly one shot, shown in slow motion. It snaps its rifle up to its shoulder with both hands at once. The barrel is level with the ground at chest height and points straight ahead, the way the robot faces, never down. A bright electric cyan-white muzzle flash bursts from the barrel right at the start, with a short glowing burst just in front of it that stays close to the muzzle and fades in the air. The recoil pushes the shoulder and upper body back, then it settles slowly into its starting pose and holds still until the end. Only one shot. Nothing hits or lands on the ground, and nothing reaches the edge of the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_attack_V1_take1": {
+  "start": "grey/rhino_beetle_idle.png",
+  "end": "grey/rhino_beetle_idle.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle fires exactly one shot from its two back cannons, shown in slow motion. It raises both cannons at once. The barrels are level with the ground, above its head, and point straight ahead, the way the beetle faces, never down. A bright acid-green flash bursts from both muzzles right at the start, with a short glowing burst of acid just in front of them that stays close to the muzzles and fades in the air. The recoil rocks the heavy body back on its legs, then it settles slowly into its starting pose and holds still until the end. Only one shot. No drops, no puddles, nothing lands on the ground, and nothing reaches the edge of the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_attack_V1_take2": {
+  "start": "grey/rhino_beetle_idle.png",
+  "end": "grey/rhino_beetle_idle.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle fires exactly one shot from its two back cannons, shown in slow motion. It raises both cannons at once. The barrels are level with the ground, above its head, and point straight ahead, the way the beetle faces, never down. A bright acid-green flash bursts from both muzzles right at the start, with a short glowing burst of acid just in front of them that stays close to the muzzles and fades in the air. The recoil rocks the heavy body back on its legs, then it settles slowly into its starting pose and holds still until the end. Only one shot. No drops, no puddles, nothing lands on the ground, and nothing reaches the edge of the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "pulse_bot_attack_V2_take1": {
+  "start": "grey/K2_pulse_bot_aim.png",
+  "end": "grey/K2_pulse_bot_aim.png",
+  "flow": "animate",
+  "prompt": "The Aegis Pulse Bot fires exactly one shot, shown in slow motion. The barrel is level with the ground at chest height and points straight ahead, the way the robot faces, never down. A bright electric cyan-white muzzle flash bursts from the barrel right at the start, with a short glowing burst just in front of it that stays close to the muzzle and fades in the air. The recoil pushes the shoulder and upper body back, then it settles slowly into its starting pose and holds still until the end. Only one shot. Nothing hits or lands on the ground, and nothing reaches the edge of the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "pulse_bot_attack_V2_take2": {
+  "start": "grey/K2_pulse_bot_aim.png",
+  "end": "grey/K2_pulse_bot_aim.png",
+  "flow": "animate",
+  "prompt": "The Aegis Pulse Bot fires exactly one shot, shown in slow motion. The barrel is level with the ground at chest height and points straight ahead, the way the robot faces, never down. A bright electric cyan-white muzzle flash bursts from the barrel right at the start, with a short glowing burst just in front of it that stays close to the muzzle and fades in the air. The recoil pushes the shoulder and upper body back, then it settles slowly into its starting pose and holds still until the end. Only one shot. Nothing hits or lands on the ground, and nothing reaches the edge of the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_attack_V2_take1": {
+  "start": "grey/K3_rhino_beetle_aim_try2.png",
+  "end": "grey/K3_rhino_beetle_aim_try2.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle fires exactly one shot from its two back cannons, shown in slow motion. The barrels are level with the ground, above its head, and point straight ahead, the way the beetle faces, never down. A bright acid-green flash bursts from both muzzles right at the start, with a short glowing burst of acid just in front of them that stays close to the muzzles and fades in the air. The recoil rocks the heavy body back on its legs, then it settles slowly into its starting pose and holds still until the end. Only one shot. No drops, no puddles, nothing lands on the ground, and nothing reaches the edge of the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_attack_V2_take2": {
+  "start": "grey/K3_rhino_beetle_aim_try2.png",
+  "end": "grey/K3_rhino_beetle_aim_try2.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle fires exactly one shot from its two back cannons, shown in slow motion. The barrels are level with the ground, above its head, and point straight ahead, the way the beetle faces, never down. A bright acid-green flash bursts from both muzzles right at the start, with a short glowing burst of acid just in front of them that stays close to the muzzles and fades in the air. The recoil rocks the heavy body back on its legs, then it settles slowly into its starting pose and holds still until the end. Only one shot. No drops, no puddles, nothing lands on the ground, and nothing reaches the edge of the frame. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_B_take1": {
+  "start": "grey/rhino_beetle_walk.png",
+  "end": "grey/rhino_beetle_walk.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_B_take2": {
+  "start": "grey/rhino_beetle_walk.png",
+  "end": "grey/rhino_beetle_walk.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "razor_mantis_walk_B_take1": {
+  "start": "grey/razor_mantis_walk.png",
+  "end": "grey/razor_mantis_walk.png",
+  "flow": "animate",
+  "prompt": "The mantis dashes at full speed on the spot, as if on a fast treadmill, toward the lower right, its body low and stretched forward. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its running legs gallop: they reach far forward, hit the ground and kick back hard, while its blade arms stay folded, ready to strike. Every stride is large and clearly visible from far away, and the slender body bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "razor_mantis_walk_B_take2": {
+  "start": "grey/razor_mantis_walk.png",
+  "end": "grey/razor_mantis_walk.png",
+  "flow": "animate",
+  "prompt": "The mantis dashes at full speed on the spot, as if on a fast treadmill, toward the lower right, its body low and stretched forward. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its running legs gallop: they reach far forward, hit the ground and kick back hard, while its blade arms stay folded, ready to strike. Every stride is large and clearly visible from far away, and the slender body bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_C_take1": {
+  "start": "grey/rhino_beetle_walk.png",
+  "end": null,
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_C_take2": {
+  "start": "grey/rhino_beetle_walk.png",
+  "end": null,
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_D_take1": {
+  "start": "grey/K1_rhino_beetle_midstride_try2.png",
+  "end": "grey/K1_rhino_beetle_midstride_try2.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_D_take2": {
+  "start": "grey/K1_rhino_beetle_midstride_try2.png",
+  "end": "grey/K1_rhino_beetle_midstride_try2.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_E_take1": {
+  "start": "grey/rhino_beetle_walk.png",
+  "end": "grey/rhino_beetle_walk.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: twelve full strides in the clip, three every second, a frantic sprint, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_E_take2": {
+  "start": "grey/rhino_beetle_walk.png",
+  "end": "grey/rhino_beetle_walk.png",
+  "flow": "animate",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: twelve full strides in the clip, three every second, a frantic sprint, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "razor_mantis_walk_E_take1": {
+  "start": "grey/razor_mantis_walk.png",
+  "end": "grey/razor_mantis_walk.png",
+  "flow": "animate",
+  "prompt": "The mantis dashes at full speed on the spot, as if on a fast treadmill, toward the lower right, its body low and stretched forward. This is a run, never a walk: twelve full strides in the clip, three every second, a frantic sprint, at an even pace from the first frame to the last. Its running legs gallop: they reach far forward, hit the ground and kick back hard, while its blade arms stay folded, ready to strike. Every stride is large and clearly visible from far away, and the slender body bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "razor_mantis_walk_E_take2": {
+  "start": "grey/razor_mantis_walk.png",
+  "end": "grey/razor_mantis_walk.png",
+  "flow": "animate",
+  "prompt": "The mantis dashes at full speed on the spot, as if on a fast treadmill, toward the lower right, its body low and stretched forward. This is a run, never a walk: twelve full strides in the clip, three every second, a frantic sprint, at an even pace from the first frame to the last. Its running legs gallop: they reach far forward, hit the ground and kick back hard, while its blade arms stay folded, ready to strike. Every stride is large and clearly visible from far away, and the slender body bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_F-video_take1": {
+  "start": "grey/rhino_beetle_walk.png",
+  "end": null,
+  "flow": "video",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ },
+ "rhino_beetle_walk_F-video_take2": {
+  "start": "grey/rhino_beetle_walk.png",
+  "end": null,
+  "flow": "video",
+  "prompt": "The Bombardier Rhino-Beetle runs at full charge on the spot, as if on a fast treadmill, toward the lower right. This is a run, never a walk: eight full strides in the clip, two every second, at an even pace from the first frame to the last. Its six legs move in two groups of three: while one group lifts high off the ground and swings far forward, the other group kicks back hard. Every stride is large and clearly visible from far away, and the heavy shell bounces with it. Almost no dust. It never fires. Static locked-off camera, no camera movement, no zoom, no cuts. The background stays a perfectly flat uniform neutral mid-grey (#808080) throughout: no floor, no shadows, no gradient, no lighting changes. The subject stays in place, keeps its size and its 3/4 view toward the lower right. Stylized hand-painted game art exactly like the start frame. Seamless loop: the last frame matches the first."
+ }
+}
