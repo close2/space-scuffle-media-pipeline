@@ -668,3 +668,12 @@ FAIL(redo25) crypt_stalker-burrowed_leave 389s
 REDO25_DONE
 ok(redo41) crypt_stalker-burrowed_leave 405s
 REDO41_DONE
+FAIL(redo42) rhino_beetle_walk 349s
+FAIL(redo42) razor_mantis_walk 356s
+FAIL(redo42) pulse_bot_attack 369s
+FAIL(redo42) rhino_beetle_attack 368s
+FAIL(redo42) spore_matriarch_idle 366s
+FAIL(redo42) spore_matriarch_walk 373s
+FAIL(redo42) spore_matriarch_attack 368s
+REDO42_DONE
+(redo42: matting itself finished for all seven; the FAILs are the last step, an asset_baker of 2026-12-17 that could not read the current media_style.ron. The staged sets were then checked with asset_baker built from space-scuffle adc254ca9, every check passed, and they were copied from staging unchanged.)

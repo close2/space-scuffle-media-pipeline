@@ -1,24 +1,30 @@
-matanyone2_haze: step 0/202, 2.17 s/step
-matanyone2_haze: step 12/202, 1.55 s/step
-matanyone2_haze: step 24/202, 1.57 s/step
-matanyone2_haze: step 36/202, 1.61 s/step
-matanyone2_haze: step 48/202, 1.64 s/step
-matanyone2_haze: step 60/202, 1.67 s/step
-matanyone2_haze: step 72/202, 1.67 s/step
-matanyone2_haze: step 84/202, 1.68 s/step
-matanyone2_haze: step 96/202, 1.69 s/step
-matanyone2_haze: step 108/202, 1.70 s/step
-matanyone2_haze: step 120/202, 1.72 s/step
-matanyone2_haze: step 132/202, 1.72 s/step
-matanyone2_haze: step 144/202, 1.73 s/step
-matanyone2_haze: step 156/202, 1.73 s/step
-matanyone2_haze: step 168/202, 1.73 s/step
-matanyone2_haze: step 180/202, 1.73 s/step
-matanyone2_haze: step 192/202, 1.73 s/step
-P-1 and P-2 pass: plate set fe62f8cf7b63c46b (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
-Backdrop: baker [131, 132, 132], tool [132, 132, 132]; decoded_sha256 ff7e03075f14bd4ac9edb2d30c17c52dd66e3bdebdda8df2dcece571848037f3.
-P-3 backdrop delta 1 sRGB steps, noise 2 milli, P-5 cut subject 23 ppm at frame 32, x 350..=592, y 538..=621, P-6 stray veil 0 ppm, P-7 coverage 275..289 per mille, P-9 core hole none; diagnostics: far transparent 29 ppm, kept backdrop 0 ppm
-Transparent pixels beyond OKLab distance (milli: ppm): >5m 181223, >10m 35453, >20m 9905, >30m 3860, >50m 29, >80m 10, >120m 4, >200m 0
+matanyone2_haze: step 0/202, 2.37 s/step
+matanyone2_haze: step 12/202, 1.44 s/step
+matanyone2_haze: step 24/202, 1.42 s/step
+matanyone2_haze: step 36/202, 1.50 s/step
+matanyone2_haze: step 48/202, 1.53 s/step
+matanyone2_haze: step 60/202, 1.54 s/step
+matanyone2_haze: step 72/202, 1.56 s/step
+matanyone2_haze: step 84/202, 1.57 s/step
+matanyone2_haze: step 96/202, 1.58 s/step
+matanyone2_haze: step 108/202, 1.59 s/step
+matanyone2_haze: step 120/202, 1.59 s/step
+matanyone2_haze: step 132/202, 1.60 s/step
+matanyone2_haze: step 144/202, 1.60 s/step
+matanyone2_haze: step 156/202, 1.60 s/step
+matanyone2_haze: step 168/202, 1.61 s/step
+matanyone2_haze: step 180/202, 1.61 s/step
+matanyone2_haze: step 192/202, 1.61 s/step
+matting: error: asset_baker refused the plate set '/home/cl/scratch/matting-env/work/rhino_beetle_walk/staging/rhino_beetle_walk/13be775049dc644b':
+/home/cl/scratch/matting-env/bin/asset_baker --assets /home/cl/projects/space-scuffle/assets plates verify --clip /home/cl/scratch/media-pipeline/raw/videos_g3/rhino_beetle_walk.mp4 --plates /home/cl/scratch/matting-env/work/rhino_beetle_walk/staging/rhino_beetle_walk/13be775049dc644b exited with status 1
+--- stdout ---
+--- stderr ---
+Error: invalid data file '/home/cl/projects/space-scuffle/assets/catalog/media_style.ron': 1137:11: Unexpected field named `stills`in `MediaStyle`, expected one of `style`, `pin_text`, `actions`, `max_prompt_chars`, `deny_list`, `placeholder_markers`, `framing`, `loops`, `matte`, `plates`, `routes`, `effect_element`, `modes` instead
+
+
+--- plates verify, rebuilt asset_baker
+P-1 and P-2 pass: plate set 13be775049dc644b (96 frames of 1280x720) from tool space-scuffle-matting 1.0.0 with alpha source matanyone2_haze.
+Backdrop: baker [132, 132, 132], tool [132, 132, 132]; decoded_sha256 ef570bb4ae11d54d3ee308b9ae4f9aeecbbe4f739ab686d5ed505999d904a1e3.
+P-3 backdrop delta 0 sRGB steps, noise 1 milli, P-5 cut subject 0 ppm, P-6 stray veil 0 ppm, P-7 coverage 266..288 per mille, P-9 core hole none; diagnostics: far transparent 1 ppm, kept backdrop 0 ppm
+Transparent pixels beyond OKLab distance (milli: ppm): >5m 144487, >10m 21378, >20m 1768, >30m 158, >50m 1, >80m 0, >120m 0, >200m 0
 Every check passes.
-plate set: /home/cl/scratch/media-plates/g3/rhino_beetle_walk/fe62f8cf7b63c46b
-preview: /home/cl/scratch/matting-env/work/rhino_beetle_walk/preview/rhino_beetle_walk_fe62f8cf7b63c46b_sheet.png
