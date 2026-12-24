@@ -677,3 +677,12 @@ FAIL(redo42) spore_matriarch_walk 373s
 FAIL(redo42) spore_matriarch_attack 368s
 REDO42_DONE
 (redo42: matting itself finished for all seven; the FAILs are the last step, an asset_baker of 2026-12-17 that could not read the current media_style.ron. The staged sets were then checked with asset_baker built from space-scuffle adc254ca9, every check passed, and they were copied from staging unchanged.)
+ok(redo43) welder_drone-minerals_walk 584s
+ok(redo43) welder_drone-gas_walk 476s
+ok(redo43) grav_harvester-minerals_walk 452s
+ok(redo43) grav_harvester-gas_walk 438s
+ok(redo43) nectar_worker-minerals_walk 454s
+ok(redo43) nectar_worker-gas_walk 450s
+ok(redo43) ghoul_thrall-minerals_walk 398s
+ok(redo43) ghoul_thrall-gas_walk 368s
+REDO43_DONE

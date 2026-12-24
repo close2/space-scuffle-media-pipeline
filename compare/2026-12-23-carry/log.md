@@ -1,7 +1,10 @@
 # Workers that carry minerals or gas, 2026-12-23
 
 Request: the game repository's `docs/media/missing-media.md` §0.7 (blob `71b191ff`). Google Flow only: 16 clips at 12 credits = 192
-credits, 10 keyframes at 0 credits, no API spend. Nothing is matted. Waiting for the owner's choice.
+credits, 10 keyframes at 0 credits, no API spend.
+
+**Owner's choice, 2026-12-24** (minerals, gas): `welder_drone` take 1, take 2; `grav_harvester` take 2, take 2; `nectar_worker` take 1, take 2, double
+speed; `ghoul_thrall` take 2, take 2, double speed. Matted and delivered under `raw/videos_g3/<slug>-minerals_walk` and `<slug>-gas_walk`.
 
 Look at `carry_compare_<slug>.mp4` first (`compare.py` renders them): today's walk, minerals and gas side by side, at half clip size
 and with the worker about 50 px high. For the two runners (`nectar_worker`, `ghoul_thrall`) both parts follow again at double speed,

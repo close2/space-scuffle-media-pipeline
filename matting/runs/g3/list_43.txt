@@ -1,0 +1,9 @@
+# redo43: the owner's choices of 2026-12-24 from compare/2026-12-23-carry (workers with a load).
+welder_drone-minerals_walk raw/videos_g3/welder_drone-minerals_walk.mp4 raw/keyframes_g3/welder_drone-minerals.png
+welder_drone-gas_walk raw/videos_g3/welder_drone-gas_walk.mp4 raw/keyframes_g3/welder_drone-gas.png
+grav_harvester-minerals_walk raw/videos_g3/grav_harvester-minerals_walk.mp4 raw/keyframes_g3/grav_harvester-minerals.png
+grav_harvester-gas_walk raw/videos_g3/grav_harvester-gas_walk.mp4 raw/keyframes_g3/grav_harvester-gas.png
+nectar_worker-minerals_walk raw/videos_g3/nectar_worker-minerals_walk.mp4 raw/keyframes_g3/nectar_worker-minerals.png
+nectar_worker-gas_walk raw/videos_g3/nectar_worker-gas_walk.mp4 raw/keyframes_g3/nectar_worker-gas.png
+ghoul_thrall-minerals_walk raw/videos_g3/ghoul_thrall-minerals_walk.mp4 raw/keyframes_g3/ghoul_thrall-minerals.png
+ghoul_thrall-gas_walk raw/videos_g3/ghoul_thrall-gas_walk.mp4 raw/keyframes_g3/ghoul_thrall-gas.png

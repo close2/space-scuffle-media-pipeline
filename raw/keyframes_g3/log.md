@@ -505,3 +505,12 @@ pulse_bot_attack.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | te
 rhino_beetle_attack.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + rhino_beetle_idle.png ingredient | 69s | from compare/2026-12-21-demo/keyframes/K3_rhino_beetle_aim_try2.png
 spore_matriarch_idle.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + spore_matriarch_idle.png + brood_mite_idle.png ingredient | 88s | from compare/2026-12-22-brood/keyframes/spore_matriarch_idle_strings.png
 spore_matriarch_walk.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + spore_matriarch_walk.png + brood_mite_idle.png + spore_matriarch_idle_strings.png ingredient | 124s | from compare/2026-12-22-brood/keyframes/spore_matriarch_walk_front.png
+(2026-12-24: workers carrying a load, copied from compare/2026-12-23-carry; prompts are in that folder's log.md.)
+welder_drone-minerals.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + welder_drone_walk.png ingredient | 75s | from compare/2026-12-23-carry/keyframes/welder_drone-minerals.png
+welder_drone-gas.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + welder_drone_walk.png ingredient | 69s | from compare/2026-12-23-carry/keyframes/welder_drone-gas.png
+grav_harvester-minerals.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + grav_harvester_walk.png ingredient | 69s | from compare/2026-12-23-carry/keyframes/grav_harvester-minerals.png
+grav_harvester-gas.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + grav_harvester_walk.png ingredient | 70s | from compare/2026-12-23-carry/keyframes/grav_harvester-gas.png
+nectar_worker-minerals.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + nectar_worker_walk.png ingredient | 90s | from compare/2026-12-23-carry/keyframes/nectar_worker-minerals.png
+nectar_worker-gas.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + nectar_worker_walk.png ingredient | 79s | from compare/2026-12-23-carry/keyframes/nectar_worker-gas.png
+ghoul_thrall-minerals.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + ghoul_thrall_walk.png ingredient | 59s | from compare/2026-12-23-carry/keyframes/ghoul_thrall-minerals.png
+ghoul_thrall-gas.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + ghoul_thrall_walk.png ingredient | 59s | from compare/2026-12-23-carry/keyframes/ghoul_thrall-gas.png
