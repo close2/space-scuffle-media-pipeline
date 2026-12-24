@@ -1,0 +1,3 @@
+# redo44: grav_harvester's two loads again, chosen 2026-12-25 from compare/2026-12-24-carry-grav. Matted there as <stem>_take<n>.
+grav_harvester-minerals_walk raw/videos_g3/grav_harvester-minerals_walk.mp4 raw/keyframes_g3/grav_harvester-minerals.png
+grav_harvester-gas_walk raw/videos_g3/grav_harvester-gas_walk.mp4 raw/keyframes_g3/grav_harvester-gas.png

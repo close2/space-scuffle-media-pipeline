@@ -3,7 +3,8 @@
 Request: the game repository's `docs/media/missing-media.md` §0.7 (blob `c0612199`). Google Flow only: 4 clips at 12 credits = 48 credits,
 4 keyframes at 0 credits, no API spend.
 
-**Waiting for the owner's choice.** Our suggestion: minerals take 2, gas take 1. Look at `carry_compare_grav_harvester.mp4` first
+**Chosen, 2026-12-25** (the owner leaves the choice to the media agent): minerals take 2 (no bubble), gas take 1 (best loop). Delivered under
+`raw/videos_g3/grav_harvester-<load>_walk`. Look at `carry_compare_grav_harvester.mp4` first
 (`compare.py` renders it). All clips are 1280x720, 24 fps, 96 frames, with sound; nothing touches a frame edge.
 
 **How far out the load is.** The page allows 1,000 px from the centre of the 2720x1530 keyframe, but the refused loads of 2026-12-23 were
@@ -11,8 +12,8 @@ already inside that (minerals about 970 px, gas about 760). The game commit `2c6
 512 px frame, which is about 717 keyframe px (240 x 1530 / 512, if the frame is the keyframe's full height). The new loads stay within
 about 565 px in the keyframes, and their coloured parts within about 545 px in every frame of the clips (measured by colour).
 
-**Matting tried in advance.** All four takes pass every plate check (P-1 to P-9). The sets are not committed; they wait in
-`/home/cl/scratch/media-plates/g3/grav_harvester-<load>_walk/` for the choice:
+**Matting tried in advance.** All four takes pass every plate check (P-1 to P-9). The two chosen sets are committed under
+`plates/g3/`; all four are in `/home/cl/scratch/media-plates/g3/grav_harvester-<load>_walk/`:
 
 | Take | Plate set |
 |---|---|

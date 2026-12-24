@@ -686,3 +686,8 @@ ok(redo43) nectar_worker-gas_walk 450s
 ok(redo43) ghoul_thrall-minerals_walk 398s
 ok(redo43) ghoul_thrall-gas_walk 368s
 REDO43_DONE
+ok(redo44) grav_harvester-minerals_walk_take1 379s
+ok(redo44) grav_harvester-minerals_walk_take2 440s
+ok(redo44) grav_harvester-gas_walk_take1 413s
+ok(redo44) grav_harvester-gas_walk_take2 379s
+REDO44_DONE

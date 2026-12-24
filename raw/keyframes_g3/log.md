@@ -514,3 +514,6 @@ nectar_worker-minerals.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium
 nectar_worker-gas.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + nectar_worker_walk.png ingredient | 79s | from compare/2026-12-23-carry/keyframes/nectar_worker-gas.png
 ghoul_thrall-minerals.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + ghoul_thrall_walk.png ingredient | 59s | from compare/2026-12-23-carry/keyframes/ghoul_thrall-minerals.png
 ghoul_thrall-gas.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + ghoul_thrall_walk.png ingredient | 59s | from compare/2026-12-23-carry/keyframes/ghoul_thrall-gas.png
+(2026-12-25: grav_harvester's loads in front of the eye, copied from compare/2026-12-24-carry-grav, replacing the keyframes of 2026-12-24; prompts are in that folder's log.md.)
+grav_harvester-minerals.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + grav_harvester_walk.png ingredient | 80s | from compare/2026-12-24-carry-grav/keyframes/grav_harvester-minerals.png
+grav_harvester-gas.png | Nano Banana 3 (Flow /image, 2K, x1, thinking medium) | text + grav_harvester_walk.png ingredient | 90s | from compare/2026-12-24-carry-grav/keyframes/grav_harvester-gas.png
