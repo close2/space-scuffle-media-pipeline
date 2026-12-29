@@ -2,7 +2,7 @@
 """Run a Playwright snippet in a tab of its own in the owner's debug Chrome (CDP on :9222).
 
 Usage: audio-venv/bin/python flow_run.py <snippet.py | -> [--shot out.png] [--url URL]
-In scope of the snippet: `page`, `context`, `browser`.
+In scope of the snippet: `page`, `context`, `browser`. The first page is --url, else $FLOW_PROJECT_URL, else Flow's home.
 
 Other agents share the Chrome, and their driver takes the FIRST Flow tab it finds, also one of ours. So `own_tab` holds
 their lock file (and waits for the media-watch pid lock) while the tab exists, and closes the tab before it lets go.
@@ -11,6 +11,7 @@ their lock file (and waits for the media-watch pid lock) while the tab exists, a
 import contextlib
 import fcntl
 import os
+import signal
 import sys
 import time
 import traceback
@@ -18,6 +19,7 @@ import traceback
 from playwright.sync_api import Error, sync_playwright
 
 LOCK = "/home/cl/scratch/blender/kit/.flow.lock"
+HOME = "https://flow.google.com/"
 WATCH = "/home/cl/scratch/media-watch/lock"
 
 
@@ -55,12 +57,15 @@ def own_tab(playwright, url):
 if __name__ == "__main__":
     arg = lambda k, d=None: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else d
     src = sys.stdin.read() if sys.argv[1] == "-" else open(sys.argv[1]).read()
-    with sync_playwright() as p, own_tab(p, arg("--url", "https://flow.google.com/")) as page:
-        try:
-            exec(src, {"page": page, "context": page.context, "browser": page.context.browser})
-        except Exception:
-            traceback.print_exc()
-            sys.exit(1)
-        finally:
-            if arg("--shot"):
-                page.screenshot(path=arg("--shot"))
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))  # `timeout` and `kill` still close the tab
+    try:
+        with sync_playwright() as p, own_tab(p, arg("--url", os.environ.get("FLOW_PROJECT_URL", HOME))) as page:
+            try:
+                exec(src, {"page": page, "context": page.context, "browser": page.context.browser})
+            finally:
+                if arg("--shot"):
+                    page.screenshot(path=arg("--shot"))
+    except Exception as ex:
+        traceback.print_exc()
+        print("FAIL: snippet or Chrome/Flow:", repr(ex)[:300], flush=True)
+        sys.exit(1)
